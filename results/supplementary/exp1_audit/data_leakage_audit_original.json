@@ -1,0 +1,590 @@
+{
+  "unsw_nb15": {
+    "dataset": "unsw_nb15",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 29.218,
+      "test_in_train_pct": 27.651,
+      "test_in_val_pct": 23.135,
+      "test_benign_in_train_pct": 29.734,
+      "test_mal_in_train_pct": 6.685
+    },
+    "global_strict_chrono": true,
+    "per_attack_chrono": {
+      "Analysis": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 03:44:35 UTC",
+        "te_min_utc": "2015-02-18 05:42:26 UTC"
+      },
+      "Backdoor": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:03:24 UTC",
+        "te_min_utc": "2015-02-18 04:59:08 UTC"
+      },
+      "DoS": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:06 UTC",
+        "te_min_utc": "2015-02-18 04:58:22 UTC"
+      },
+      "Exploits": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:05 UTC",
+        "te_min_utc": "2015-02-18 04:58:18 UTC"
+      },
+      "Fuzzers": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:07 UTC",
+        "te_min_utc": "2015-02-18 04:58:17 UTC"
+      },
+      "Generic": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:07 UTC",
+        "te_min_utc": "2015-02-18 04:58:21 UTC"
+      },
+      "Reconnaissance": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:05 UTC",
+        "te_min_utc": "2015-02-18 04:58:18 UTC"
+      },
+      "Shellcode": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 04:05:01 UTC",
+        "te_min_utc": "2015-02-18 04:58:44 UTC"
+      },
+      "Worms": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2015-02-18 03:58:40 UTC",
+        "te_min_utc": "2015-02-18 04:58:42 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 360000,
+        "mal_rate": 0.0902,
+        "min_ts": 1424219036788,
+        "max_ts": 1424232307402,
+        "min_utc": "2015-02-18 00:23:56 UTC",
+        "max_utc": "2015-02-18 04:05:07 UTC",
+        "attacks": {
+          "Analysis": 248,
+          "Backdoor": 3137,
+          "Benign": 327531,
+          "DoS": 1517,
+          "Exploits": 9964,
+          "Fuzzers": 7757,
+          "Generic": 4862,
+          "Reconnaissance": 4092,
+          "Shellcode": 849,
+          "Worms": 43
+        }
+      },
+      "val": {
+        "n_flows": 90000,
+        "mal_rate": 0.1026,
+        "min_ts": 1424232307420,
+        "max_ts": 1424235496747,
+        "min_utc": "2015-02-18 04:05:07 UTC",
+        "max_utc": "2015-02-18 04:58:16 UTC",
+        "attacks": {
+          "Analysis": 131,
+          "Backdoor": 26,
+          "Benign": 80770,
+          "DoS": 783,
+          "Exploits": 3176,
+          "Fuzzers": 2597,
+          "Generic": 1065,
+          "Reconnaissance": 1251,
+          "Shellcode": 193,
+          "Worms": 8
+        }
+      },
+      "test": {
+        "n_flows": 150000,
+        "mal_rate": 0.0903,
+        "min_ts": 1424235496750,
+        "max_ts": 1424240767619,
+        "min_utc": "2015-02-18 04:58:16 UTC",
+        "max_utc": "2015-02-18 06:26:07 UTC",
+        "attacks": {
+          "Analysis": 136,
+          "Backdoor": 39,
+          "Benign": 136448,
+          "DoS": 600,
+          "Exploits": 4855,
+          "Fuzzers": 3024,
+          "Generic": 2830,
+          "Reconnaissance": 1783,
+          "Shellcode": 267,
+          "Worms": 18
+        }
+      }
+    }
+  },
+  "ton_iot": {
+    "dataset": "ton_iot",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 63.213,
+      "test_in_train_pct": 53.499,
+      "test_in_val_pct": 44.874,
+      "test_benign_in_train_pct": 60.678,
+      "test_mal_in_train_pct": 50.577
+    },
+    "global_strict_chrono": false,
+    "per_attack_chrono": {
+      "Backdoor": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-28 21:26:55 UTC",
+        "te_min_utc": "2019-04-29 01:10:47 UTC"
+      },
+      "ddos": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-25 23:51:25 UTC",
+        "te_min_utc": "2019-04-26 01:35:29 UTC"
+      },
+      "dos": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-24 23:03:34 UTC",
+        "te_min_utc": "2019-04-25 00:03:07 UTC"
+      },
+      "injection": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-25 08:31:09 UTC",
+        "te_min_utc": "2019-04-25 08:57:27 UTC"
+      },
+      "password": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-26 21:45:39 UTC",
+        "te_min_utc": "2019-04-26 23:36:14 UTC"
+      },
+      "scanning": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-24 03:30:55 UTC",
+        "te_min_utc": "2019-04-24 05:18:02 UTC"
+      },
+      "xss": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2019-04-27 08:53:02 UTC",
+        "te_min_utc": "2019-04-27 10:13:38 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 308000,
+        "mal_rate": 0.4207,
+        "min_ts": 1556028913005,
+        "max_ts": 1556486815820,
+        "min_utc": "2019-04-23 14:15:13 UTC",
+        "max_utc": "2019-04-28 21:26:55 UTC",
+        "attacks": {
+          "Backdoor": 14968,
+          "Benign": 178416,
+          "ddos": 21666,
+          "dos": 19994,
+          "injection": 21019,
+          "password": 17742,
+          "scanning": 16953,
+          "xss": 17242
+        }
+      },
+      "val": {
+        "n_flows": 84000,
+        "mal_rate": 0.5097,
+        "min_ts": 1556076655011,
+        "max_ts": 1556500245308,
+        "min_utc": "2019-04-24 03:30:55 UTC",
+        "max_utc": "2019-04-29 01:10:45 UTC",
+        "attacks": {
+          "Backdoor": 7174,
+          "Benign": 41185,
+          "ddos": 5696,
+          "dos": 4901,
+          "injection": 6314,
+          "password": 5387,
+          "scanning": 5776,
+          "xss": 7567
+        }
+      },
+      "test": {
+        "n_flows": 112000,
+        "mal_rate": 0.7107,
+        "min_ts": 1556083082418,
+        "max_ts": 1556526189217,
+        "min_utc": "2019-04-24 05:18:02 UTC",
+        "max_utc": "2019-04-29 08:23:09 UTC",
+        "attacks": {
+          "Backdoor": 13858,
+          "Benign": 32399,
+          "ddos": 8638,
+          "dos": 11105,
+          "injection": 8667,
+          "password": 12871,
+          "scanning": 13271,
+          "xss": 11191
+        }
+      }
+    }
+  },
+  "cic_ids2018": {
+    "dataset": "cic_ids2018",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.002,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 28.225,
+      "test_in_train_pct": 27.838,
+      "test_in_val_pct": 21.276,
+      "test_benign_in_train_pct": 20.45,
+      "test_mal_in_train_pct": 34.205
+    },
+    "global_strict_chrono": false,
+    "per_attack_chrono": {
+      "Bot": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-03-02 16:56:44 UTC",
+        "te_min_utc": "2018-03-02 16:58:53 UTC"
+      },
+      "DDOS_attack-HOIC": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-21 18:25:56 UTC",
+        "te_min_utc": "2018-02-21 18:26:22 UTC"
+      },
+      "DDoS_attacks-LOIC-HTTP": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-20 14:40:43 UTC",
+        "te_min_utc": "2018-02-20 14:42:24 UTC"
+      },
+      "DoS_attacks-GoldenEye": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-15 13:50:19 UTC",
+        "te_min_utc": "2018-02-15 13:52:05 UTC"
+      },
+      "DoS_attacks-Hulk": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-16 17:49:33 UTC",
+        "te_min_utc": "2018-02-16 17:50:46 UTC"
+      },
+      "DoS_attacks-SlowHTTPTest": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-16 14:38:12 UTC",
+        "te_min_utc": "2018-02-16 14:40:26 UTC"
+      },
+      "FTP-BruteForce": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-14 15:18:55 UTC",
+        "te_min_utc": "2018-02-14 15:20:38 UTC"
+      },
+      "SSH-Bruteforce": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-02-14 18:47:07 UTC",
+        "te_min_utc": "2018-02-14 18:49:46 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 376000,
+        "mal_rate": 0.5037,
+        "min_ts": 1518621119299,
+        "max_ts": 1520009804711,
+        "min_utc": "2018-02-14 15:11:59 UTC",
+        "max_utc": "2018-03-02 16:56:44 UTC",
+        "attacks": {
+          "Benign": 186595,
+          "Bot": 4476,
+          "DDOS_attack-HOIC": 42815,
+          "DDoS_attacks-LOIC-HTTP": 30279,
+          "DoS_attacks-GoldenEye": 7950,
+          "DoS_attacks-Hulk": 36661,
+          "DoS_attacks-SlowHTTPTest": 18890,
+          "FTP-BruteForce": 27620,
+          "SSH-Bruteforce": 20714
+        }
+      },
+      "val": {
+        "n_flows": 92000,
+        "mal_rate": 0.5579,
+        "min_ts": 1518621535133,
+        "max_ts": 1520009932732,
+        "min_utc": "2018-02-14 15:18:55 UTC",
+        "max_utc": "2018-03-02 16:58:52 UTC",
+        "attacks": {
+          "Benign": 40670,
+          "Bot": 828,
+          "DDOS_attack-HOIC": 10528,
+          "DDoS_attacks-LOIC-HTTP": 7821,
+          "DoS_attacks-GoldenEye": 7197,
+          "DoS_attacks-Hulk": 8176,
+          "DoS_attacks-SlowHTTPTest": 4440,
+          "FTP-BruteForce": 6878,
+          "SSH-Bruteforce": 5462
+        }
+      },
+      "test": {
+        "n_flows": 156000,
+        "mal_rate": 0.5371,
+        "min_ts": 1518621638470,
+        "max_ts": 1520010228860,
+        "min_utc": "2018-02-14 15:20:38 UTC",
+        "max_utc": "2018-03-02 17:03:48 UTC",
+        "attacks": {
+          "Benign": 72209,
+          "Bot": 1908,
+          "DDOS_attack-HOIC": 18336,
+          "DDoS_attacks-LOIC-HTTP": 12992,
+          "DoS_attacks-GoldenEye": 9109,
+          "DoS_attacks-Hulk": 13668,
+          "DoS_attacks-SlowHTTPTest": 6531,
+          "FTP-BruteForce": 12482,
+          "SSH-Bruteforce": 8765
+        }
+      }
+    }
+  },
+  "bot_iot": {
+    "dataset": "bot_iot",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 43.3,
+      "test_in_train_pct": 35.048,
+      "test_in_val_pct": 28.45,
+      "test_benign_in_train_pct": 88.615,
+      "test_mal_in_train_pct": 24.291
+    },
+    "global_strict_chrono": false,
+    "per_attack_chrono": {
+      "DDoS": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-06-04 07:24:41 UTC",
+        "te_min_utc": "2018-06-04 08:02:01 UTC"
+      },
+      "DoS": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-06-04 03:35:45 UTC",
+        "te_min_utc": "2018-06-04 04:07:27 UTC"
+      },
+      "Reconnaissance": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-05-21 12:42:59 UTC",
+        "te_min_utc": "2018-05-22 01:52:00 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 112000,
+        "mal_rate": 0.4764,
+        "min_ts": 1526351917696,
+        "max_ts": 1528097081441,
+        "min_utc": "2018-05-15 02:38:37 UTC",
+        "max_utc": "2018-06-04 07:24:41 UTC",
+        "attacks": {
+          "Benign": 58647,
+          "DDoS": 16137,
+          "DoS": 15852,
+          "Reconnaissance": 21364
+        }
+      },
+      "val": {
+        "n_flows": 28000,
+        "mal_rate": 0.7447,
+        "min_ts": 1526906775670,
+        "max_ts": 1528099321784,
+        "min_utc": "2018-05-21 12:46:15 UTC",
+        "max_utc": "2018-06-04 08:02:01 UTC",
+        "attacks": {
+          "Benign": 7149,
+          "DDoS": 6667,
+          "DoS": 6952,
+          "Reconnaissance": 7232
+        }
+      },
+      "test": {
+        "n_flows": 52000,
+        "mal_rate": 0.8328,
+        "min_ts": 1526953407931,
+        "max_ts": 1528101341050,
+        "min_utc": "2018-05-22 01:43:27 UTC",
+        "max_utc": "2018-06-04 08:35:41 UTC",
+        "attacks": {
+          "Benign": 8696,
+          "DDoS": 15950,
+          "DoS": 15950,
+          "Reconnaissance": 11404
+        }
+      }
+    }
+  },
+  "cic_infiltration": {
+    "dataset": "cic_infiltration",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 20.291,
+      "test_in_train_pct": 27.33,
+      "test_in_val_pct": 27.703,
+      "test_benign_in_train_pct": 12.439,
+      "test_mal_in_train_pct": 44.547
+    },
+    "global_strict_chrono": true,
+    "per_attack_chrono": {
+      "Infilteration": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-03-01 14:17:30 UTC",
+        "te_min_utc": "2018-03-01 15:52:52 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 265000,
+        "mal_rate": 0.3839,
+        "min_ts": 1519820525767,
+        "max_ts": 1519913850141,
+        "min_utc": "2018-02-28 12:22:05 UTC",
+        "max_utc": "2018-03-01 14:17:30 UTC",
+        "attacks": {
+          "Benign": 163259,
+          "Infilteration": 101741
+        }
+      },
+      "val": {
+        "n_flows": 65000,
+        "mal_rate": 0.5084,
+        "min_ts": 1519913850311,
+        "max_ts": 1519919569393,
+        "min_utc": "2018-03-01 14:17:30 UTC",
+        "max_utc": "2018-03-01 15:52:49 UTC",
+        "attacks": {
+          "Benign": 31954,
+          "Infilteration": 33046
+        }
+      },
+      "test": {
+        "n_flows": 115000,
+        "mal_rate": 0.4638,
+        "min_ts": 1519919569532,
+        "max_ts": 1519939818111,
+        "min_utc": "2018-03-01 15:52:49 UTC",
+        "max_utc": "2018-03-01 21:30:18 UTC",
+        "attacks": {
+          "Benign": 61668,
+          "Infilteration": 53332
+        }
+      }
+    }
+  },
+  "ton_iot_crossday": {
+    "dataset": "ton_iot_crossday",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.001,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 43.176,
+      "test_in_train_pct": 0.362,
+      "test_in_val_pct": 0.148,
+      "test_benign_in_train_pct": 0.773,
+      "test_mal_in_train_pct": 0.0
+    },
+    "global_strict_chrono": true,
+    "per_attack_chrono": {},
+    "splits": {
+      "train": {
+        "n_flows": 360000,
+        "mal_rate": 0.3921,
+        "min_ts": 1556076390997,
+        "max_ts": 1556247139425,
+        "min_utc": "2019-04-24 03:26:30 UTC",
+        "max_utc": "2019-04-26 02:52:19 UTC",
+        "attacks": {
+          "Benign": 218839,
+          "ddos": 95977,
+          "dos": 34190,
+          "scanning": 10994
+        }
+      },
+      "val": {
+        "n_flows": 90000,
+        "mal_rate": 0.6691,
+        "min_ts": 1556247139425,
+        "max_ts": 1556304961282,
+        "min_utc": "2019-04-26 02:52:19 UTC",
+        "max_utc": "2019-04-26 18:56:01 UTC",
+        "attacks": {
+          "Benign": 29779,
+          "ddos": 19109,
+          "password": 41112
+        }
+      },
+      "test": {
+        "n_flows": 150000,
+        "mal_rate": 0.532,
+        "min_ts": 1556345582636,
+        "max_ts": 1556542541821,
+        "min_utc": "2019-04-27 06:13:02 UTC",
+        "max_utc": "2019-04-29 12:55:41 UTC",
+        "attacks": {
+          "Benign": 70205,
+          "mitm": 2,
+          "xss": 79793
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "name": "bot_iot_strict",
+    "n_flows": 140000,
+    "n_graphs": 70,
+    "graph_size": 2000,
+    "n_unique_ips": 277,
+    "split_graphs": {
+      "train": 41,
+      "val": 11,
+      "test": 18
+    },
+    "mal_rate": {
+      "overall": 0.6696857142857143,
+      "train": 0.6461951219512195,
+      "val": 0.6680909090909091,
+      "test": 0.7241666666666666
+    },
+    "benign_counts": {
+      "train": 29012,
+      "val": 7302,
+      "test": 9930
+    },
+    "attacks": [
+      "Benign",
+      "DDoS",
+      "DoS",
+      "Reconnaissance"
+    ]
+  },
+  "audit": {
+    "dataset": "bot_iot_strict",
+    "exact_row_dup_with_ts": {
+      "val_in_train_pct": 0.0,
+      "test_in_train_pct": 0.0,
+      "test_in_val_pct": 0.0,
+      "test_benign_in_train_pct": 0.0,
+      "test_mal_in_train_pct": 0.0
+    },
+    "feature_row_dup_no_ts": {
+      "val_in_train_pct": 60.082,
+      "test_in_train_pct": 50.753,
+      "test_in_val_pct": 36.847,
+      "test_benign_in_train_pct": 72.487,
+      "test_mal_in_train_pct": 42.474
+    },
+    "global_strict_chrono": false,
+    "per_attack_chrono": {
+      "DDoS": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-06-04 08:02:01 UTC",
+        "te_min_utc": "2018-06-04 08:10:25 UTC"
+      },
+      "DoS": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-06-04 04:08:34 UTC",
+        "te_min_utc": "2018-06-04 04:20:11 UTC"
+      },
+      "Reconnaissance": {
+        "tr_max_le_te_min": true,
+        "strict_tr_va_te": true,
+        "tr_max_utc": "2018-05-21 12:11:22 UTC",
+        "te_min_utc": "2018-05-22 01:52:01 UTC"
+      }
+    },
+    "splits": {
+      "train": {
+        "n_flows": 82000,
+        "mal_rate": 0.6462,
+        "min_ts": 1526344332972,
+        "max_ts": 1528099321838,
+        "min_utc": "2018-05-15 00:32:12 UTC",
+        "max_utc": "2018-06-04 08:02:01 UTC",
+        "attacks": {
+          "Benign": 29012,
+          "DDoS": 13378,
+          "DoS": 15315,
+          "Reconnaissance": 24295
+        }
+      },
+      "val": {
+        "n_flows": 22000,
+        "mal_rate": 0.6681,
+        "min_ts": 1526905138411,
+        "max_ts": 1528099825387,
+        "min_utc": "2018-05-21 12:18:58 UTC",
+        "max_utc": "2018-06-04 08:10:25 UTC",
+        "attacks": {
+          "Benign": 7302,
+          "DDoS": 3779,
+          "DoS": 3797,
+          "Reconnaissance": 7122
+        }
+      },
+      "test": {
+        "n_flows": 36000,
+        "mal_rate": 0.7242,
+        "min_ts": 1526953664963,
+        "max_ts": 1528101558377,
+        "min_utc": "2018-05-22 01:47:44 UTC",
+        "max_utc": "2018-06-04 08:39:18 UTC",
+        "attacks": {
+          "Benign": 9930,
+          "DDoS": 5656,
+          "DoS": 7552,
+          "Reconnaissance": 12862
+        }
+      }
+    }
+  }
+}
