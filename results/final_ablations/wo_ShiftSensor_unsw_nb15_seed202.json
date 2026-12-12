@@ -1,0 +1,85 @@
+{
+  "wo_ShiftSensor": {
+    "P0_IID": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9998,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9998,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9998,
+      "mal_f1": 0.9997,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.9996,
+      "mal_f1": 0.9992,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9996
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.9905,
+      "mal_f1": 0.9828,
+      "acc": 0.9968,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9997
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.9999,
+      "MalMoE_drift_macro_f1": 0.9999,
+      "Unseen_drift_macro_f1": 0.9967,
+      "All_drift_macro_f1": 0.9983,
+      "Overall_macro_f1": 0.9985,
+      "IID_mal_f1": 0.9998,
+      "All_drift_mal_f1": 0.9968,
+      "Overall_mal_f1": 0.9972,
+      "All_drift_acc": 0.9994,
+      "Overall_acc": 0.9995
+    },
+    "train_time_s": 149.45,
+    "params": 199693,
+    "val_f1s": [
+      0.9994,
+      0.9993,
+      0.9998,
+      1.0
+    ],
+    "val_prior": [
+      -0.296,
+      0.099,
+      0.099,
+      0.099
+    ],
+    "expert_temps": [
+      1.03,
+      1.046,
+      1.174,
+      0.5
+    ]
+  }
+}

@@ -1,6 +1,15 @@
 data/
+docs/
 logs/
 __pycache__/
 *.pyc
 *.pt
 *.pth
+**/ckpts/
+results/invmoe_v1/
+results/invmoe_v2/
+results/invmoe_v3/
+results/invmoe_v3_1/
+results/sense_final_cand/
+results/sense_v3_1_logit/
+results/sense_v3_2/

@@ -1,0 +1,417 @@
+{
+  "SENSE_MoE": {
+    "P0_IID": {
+      "macro_f1": 0.9728,
+      "mal_f1": 0.9706,
+      "acc": 0.973,
+      "roc_auc": 0.9949,
+      "pr_auc": 0.9928
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9737,
+      "mal_f1": 0.9716,
+      "acc": 0.9739,
+      "roc_auc": 0.9944,
+      "pr_auc": 0.9916
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9438,
+      "mal_f1": 0.9381,
+      "acc": 0.9443,
+      "roc_auc": 0.9876,
+      "pr_auc": 0.9859
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9416,
+      "mal_f1": 0.9356,
+      "acc": 0.9422,
+      "roc_auc": 0.9851,
+      "pr_auc": 0.9828
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.973,
+      "mal_f1": 0.9707,
+      "acc": 0.9731,
+      "roc_auc": 0.9948,
+      "pr_auc": 0.9924
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.787,
+      "mal_f1": 0.7307,
+      "acc": 0.8019,
+      "roc_auc": 0.9585,
+      "pr_auc": 0.9568
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.7615,
+      "mal_f1": 0.6785,
+      "acc": 0.7903,
+      "roc_auc": 0.9546,
+      "pr_auc": 0.9474
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.9728,
+      "MalMoE_drift_macro_f1": 0.953,
+      "Unseen_drift_macro_f1": 0.8405,
+      "All_drift_macro_f1": 0.8968,
+      "Overall_macro_f1": 0.9076,
+      "IID_mal_f1": 0.9706,
+      "All_drift_mal_f1": 0.8709,
+      "Overall_mal_f1": 0.8851,
+      "All_drift_acc": 0.9043,
+      "Overall_acc": 0.9141
+    },
+    "train_time_s": 87.43,
+    "params": 199693,
+    "val_f1s": [
+      0.7742,
+      0.9061,
+      0.9248,
+      0.9683
+    ],
+    "val_prior": [
+      -0.492,
+      -0.04,
+      0.041,
+      0.491
+    ],
+    "expert_temps": [
+      0.753,
+      1.502,
+      1.129,
+      1.145
+    ]
+  },
+  "SENSE_MoE_Flow": {
+    "P0_IID": {
+      "macro_f1": 0.5928,
+      "mal_f1": 0.4434,
+      "acc": 0.6477,
+      "roc_auc": 0.7918,
+      "pr_auc": 0.7684
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.5753,
+      "mal_f1": 0.425,
+      "acc": 0.6285,
+      "roc_auc": 0.7368,
+      "pr_auc": 0.7212
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.585,
+      "mal_f1": 0.4302,
+      "acc": 0.6428,
+      "roc_auc": 0.7914,
+      "pr_auc": 0.7654
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.5707,
+      "mal_f1": 0.4326,
+      "acc": 0.6151,
+      "roc_auc": 0.7071,
+      "pr_auc": 0.6794
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.5855,
+      "mal_f1": 0.439,
+      "acc": 0.6372,
+      "roc_auc": 0.7542,
+      "pr_auc": 0.7371
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.5928,
+      "mal_f1": 0.4434,
+      "acc": 0.6477,
+      "roc_auc": 0.7918,
+      "pr_auc": 0.7684
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.551,
+      "mal_f1": 0.3673,
+      "acc": 0.6263,
+      "roc_auc": 0.7253,
+      "pr_auc": 0.6446
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.5928,
+      "MalMoE_drift_macro_f1": 0.577,
+      "Unseen_drift_macro_f1": 0.5764,
+      "All_drift_macro_f1": 0.5767,
+      "Overall_macro_f1": 0.579,
+      "IID_mal_f1": 0.4434,
+      "All_drift_mal_f1": 0.4229,
+      "Overall_mal_f1": 0.4258,
+      "All_drift_acc": 0.6329,
+      "Overall_acc": 0.635
+    },
+    "train_time_s": 87.43,
+    "params": 199693,
+    "val_f1s": [
+      0.7742,
+      0.9061,
+      0.9248,
+      0.9683
+    ],
+    "val_prior": [
+      -0.492,
+      -0.04,
+      0.041,
+      0.491
+    ],
+    "expert_temps": [
+      0.753,
+      1.502,
+      1.129,
+      1.145
+    ]
+  },
+  "SENSE_MoE_Phys": {
+    "P0_IID": {
+      "macro_f1": 0.9155,
+      "mal_f1": 0.9075,
+      "acc": 0.9163,
+      "roc_auc": 0.9782,
+      "pr_auc": 0.9727
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.7707,
+      "mal_f1": 0.7207,
+      "acc": 0.7816,
+      "roc_auc": 0.9008,
+      "pr_auc": 0.8915
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8788,
+      "mal_f1": 0.8721,
+      "acc": 0.8791,
+      "roc_auc": 0.9513,
+      "pr_auc": 0.942
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.7326,
+      "mal_f1": 0.6928,
+      "acc": 0.7385,
+      "roc_auc": 0.8407,
+      "pr_auc": 0.8115
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.7987,
+      "mal_f1": 0.7652,
+      "acc": 0.8042,
+      "roc_auc": 0.8748,
+      "pr_auc": 0.8766
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.8509,
+      "mal_f1": 0.8274,
+      "acc": 0.8545,
+      "roc_auc": 0.9437,
+      "pr_auc": 0.9395
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.704,
+      "mal_f1": 0.6088,
+      "acc": 0.7345,
+      "roc_auc": 0.8766,
+      "pr_auc": 0.8346
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.9155,
+      "MalMoE_drift_macro_f1": 0.794,
+      "Unseen_drift_macro_f1": 0.7845,
+      "All_drift_macro_f1": 0.7893,
+      "Overall_macro_f1": 0.8073,
+      "IID_mal_f1": 0.9075,
+      "All_drift_mal_f1": 0.7478,
+      "Overall_mal_f1": 0.7706,
+      "All_drift_acc": 0.7987,
+      "Overall_acc": 0.8155
+    },
+    "train_time_s": 87.43,
+    "params": 199693,
+    "val_f1s": [
+      0.7742,
+      0.9061,
+      0.9248,
+      0.9683
+    ],
+    "val_prior": [
+      -0.492,
+      -0.04,
+      0.041,
+      0.491
+    ],
+    "expert_temps": [
+      0.753,
+      1.502,
+      1.129,
+      1.145
+    ]
+  },
+  "SENSE_MoE_Rel": {
+    "P0_IID": {
+      "macro_f1": 0.9046,
+      "mal_f1": 0.8935,
+      "acc": 0.9059,
+      "roc_auc": 0.9766,
+      "pr_auc": 0.9711
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.8494,
+      "mal_f1": 0.83,
+      "acc": 0.8519,
+      "roc_auc": 0.9391,
+      "pr_auc": 0.9249
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.881,
+      "mal_f1": 0.8662,
+      "acc": 0.8828,
+      "roc_auc": 0.9606,
+      "pr_auc": 0.9537
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.8367,
+      "mal_f1": 0.8132,
+      "acc": 0.8401,
+      "roc_auc": 0.9365,
+      "pr_auc": 0.923
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.8893,
+      "mal_f1": 0.8757,
+      "acc": 0.8909,
+      "roc_auc": 0.9669,
+      "pr_auc": 0.9587
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.783,
+      "mal_f1": 0.7338,
+      "acc": 0.7942,
+      "roc_auc": 0.9207,
+      "pr_auc": 0.9142
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.7674,
+      "mal_f1": 0.6992,
+      "acc": 0.7874,
+      "roc_auc": 0.9136,
+      "pr_auc": 0.8883
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.9046,
+      "MalMoE_drift_macro_f1": 0.8557,
+      "Unseen_drift_macro_f1": 0.8132,
+      "All_drift_macro_f1": 0.8345,
+      "Overall_macro_f1": 0.8445,
+      "IID_mal_f1": 0.8935,
+      "All_drift_mal_f1": 0.803,
+      "Overall_mal_f1": 0.8159,
+      "All_drift_acc": 0.8412,
+      "Overall_acc": 0.8505
+    },
+    "train_time_s": 87.43,
+    "params": 199693,
+    "val_f1s": [
+      0.7742,
+      0.9061,
+      0.9248,
+      0.9683
+    ],
+    "val_prior": [
+      -0.492,
+      -0.04,
+      0.041,
+      0.491
+    ],
+    "expert_temps": [
+      0.753,
+      1.502,
+      1.129,
+      1.145
+    ]
+  },
+  "SENSE_MoE_Topo": {
+    "P0_IID": {
+      "macro_f1": 0.9784,
+      "mal_f1": 0.9769,
+      "acc": 0.9785,
+      "roc_auc": 0.9951,
+      "pr_auc": 0.9932
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9784,
+      "mal_f1": 0.9769,
+      "acc": 0.9785,
+      "roc_auc": 0.9951,
+      "pr_auc": 0.9932
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.95,
+      "mal_f1": 0.9453,
+      "acc": 0.9504,
+      "roc_auc": 0.9873,
+      "pr_auc": 0.9861
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9513,
+      "mal_f1": 0.947,
+      "acc": 0.9517,
+      "roc_auc": 0.9853,
+      "pr_auc": 0.9839
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9784,
+      "mal_f1": 0.9769,
+      "acc": 0.9785,
+      "roc_auc": 0.9951,
+      "pr_auc": 0.9932
+    },
+    "P5_Unseen_ScaleUp": {
+      "macro_f1": 0.7226,
+      "mal_f1": 0.6367,
+      "acc": 0.7492,
+      "roc_auc": 0.918,
+      "pr_auc": 0.9189
+    },
+    "P6_Unseen_Compound": {
+      "macro_f1": 0.7573,
+      "mal_f1": 0.6733,
+      "acc": 0.7863,
+      "roc_auc": 0.9262,
+      "pr_auc": 0.9194
+    },
+    "SUMMARY": {
+      "IID_macro_f1": 0.9784,
+      "MalMoE_drift_macro_f1": 0.9599,
+      "Unseen_drift_macro_f1": 0.8194,
+      "All_drift_macro_f1": 0.8897,
+      "Overall_macro_f1": 0.9023,
+      "IID_mal_f1": 0.9769,
+      "All_drift_mal_f1": 0.8594,
+      "Overall_mal_f1": 0.8761,
+      "All_drift_acc": 0.8991,
+      "Overall_acc": 0.9104
+    },
+    "train_time_s": 87.43,
+    "params": 199693,
+    "val_f1s": [
+      0.7742,
+      0.9061,
+      0.9248,
+      0.9683
+    ],
+    "val_prior": [
+      -0.492,
+      -0.04,
+      0.041,
+      0.491
+    ],
+    "expert_temps": [
+      0.753,
+      1.502,
+      1.129,
+      1.145
+    ]
+  }
+}
