@@ -1,0 +1,62 @@
+{
+  "MalMoE": {
+    "params": 117510,
+    "win_5000": {
+      "ms_per_window": 1.169,
+      "flows_per_sec": 4277873,
+      "peak_delta_vram_mb": 15.75,
+      "gb_per_mflow": 3.076
+    },
+    "win_50000": {
+      "ms_per_window": 6.507,
+      "flows_per_sec": 7684406,
+      "peak_delta_vram_mb": 148.44,
+      "gb_per_mflow": 2.899
+    }
+  },
+  "E_GraphSAGE": {
+    "params": 94466,
+    "win_5000": {
+      "ms_per_window": 0.741,
+      "flows_per_sec": 6749171,
+      "peak_delta_vram_mb": 14.73,
+      "gb_per_mflow": 2.876
+    },
+    "win_50000": {
+      "ms_per_window": 4.193,
+      "flows_per_sec": 11923220,
+      "peak_delta_vram_mb": 133.84,
+      "gb_per_mflow": 2.614
+    }
+  },
+  "SoftMoE_GraphMETRO": {
+    "params": 151689,
+    "win_5000": {
+      "ms_per_window": 1.31,
+      "flows_per_sec": 3816419,
+      "peak_delta_vram_mb": 13.94,
+      "gb_per_mflow": 2.723
+    },
+    "win_50000": {
+      "ms_per_window": 8.182,
+      "flows_per_sec": 6111004,
+      "peak_delta_vram_mb": 123.02,
+      "gb_per_mflow": 2.403
+    }
+  },
+  "SENSE_MoE": {
+    "params": 199693,
+    "win_5000": {
+      "ms_per_window": 7.023,
+      "flows_per_sec": 711992,
+      "peak_delta_vram_mb": 16.99,
+      "gb_per_mflow": 3.317
+    },
+    "win_50000": {
+      "ms_per_window": 20.202,
+      "flows_per_sec": 2474947,
+      "peak_delta_vram_mb": 167.48,
+      "gb_per_mflow": 3.271
+    }
+  }
+}

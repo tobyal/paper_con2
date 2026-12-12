@@ -1,0 +1,382 @@
+{
+  "cic_infiltration": {
+    "Full": {
+      "n": 3,
+      "IID": 0.9748,
+      "MalDrift": 0.9569,
+      "Unseen": 0.8561,
+      "Overall": 0.9162,
+      "Overall_std": 0.0076
+    },
+    "wo_Flow": {
+      "n": 3,
+      "IID": 0.9771,
+      "MalDrift": 0.9587,
+      "Unseen": 0.8598,
+      "Overall": 0.919,
+      "Overall_std": 0.0079
+    },
+    "wo_Phys": {
+      "n": 3,
+      "IID": 0.9741,
+      "MalDrift": 0.957,
+      "Unseen": 0.8448,
+      "Overall": 0.9113,
+      "Overall_std": 0.0091
+    },
+    "wo_Rel": {
+      "n": 3,
+      "IID": 0.9794,
+      "MalDrift": 0.9609,
+      "Unseen": 0.8194,
+      "Overall": 0.9029,
+      "Overall_std": 0.0071
+    },
+    "wo_Topo": {
+      "n": 3,
+      "IID": 0.9232,
+      "MalDrift": 0.8668,
+      "Unseen": 0.8326,
+      "Overall": 0.8602,
+      "Overall_std": 0.0101
+    },
+    "wo_ShiftSensor": {
+      "n": 3,
+      "IID": 0.9771,
+      "MalDrift": 0.9551,
+      "Unseen": 0.8381,
+      "Overall": 0.9081,
+      "Overall_std": 0.0051
+    },
+    "wo_EdgeOOD": {
+      "n": 3,
+      "IID": 0.9741,
+      "MalDrift": 0.9559,
+      "Unseen": 0.8564,
+      "Overall": 0.9159,
+      "Overall_std": 0.0083
+    },
+    "wo_ValPrior": {
+      "n": 3,
+      "IID": 0.9659,
+      "MalDrift": 0.9477,
+      "Unseen": 0.8562,
+      "Overall": 0.9111,
+      "Overall_std": 0.0074
+    },
+    "wo_TempCal": {
+      "n": 3,
+      "IID": 0.9738,
+      "MalDrift": 0.9557,
+      "Unseen": 0.8579,
+      "Overall": 0.9164,
+      "Overall_std": 0.0063
+    },
+    "wo_S1Aug": {
+      "n": 3,
+      "IID": 0.9719,
+      "MalDrift": 0.948,
+      "Unseen": 0.8453,
+      "Overall": 0.9074,
+      "Overall_std": 0.0027
+    }
+  },
+  "bot_iot": {
+    "Full": {
+      "n": 3,
+      "IID": 0.748,
+      "MalDrift": 0.8348,
+      "Unseen": 0.8157,
+      "Overall": 0.8142,
+      "Overall_std": 0.0895
+    },
+    "wo_Flow": {
+      "n": 3,
+      "IID": 0.7358,
+      "MalDrift": 0.8382,
+      "Unseen": 0.8143,
+      "Overall": 0.8133,
+      "Overall_std": 0.078
+    },
+    "wo_Phys": {
+      "n": 3,
+      "IID": 0.8095,
+      "MalDrift": 0.8572,
+      "Unseen": 0.8204,
+      "Overall": 0.8346,
+      "Overall_std": 0.0271
+    },
+    "wo_Rel": {
+      "n": 3,
+      "IID": 0.6983,
+      "MalDrift": 0.6615,
+      "Unseen": 0.6651,
+      "Overall": 0.6683,
+      "Overall_std": 0.1361
+    },
+    "wo_Topo": {
+      "n": 3,
+      "IID": 0.3563,
+      "MalDrift": 0.5393,
+      "Unseen": 0.631,
+      "Overall": 0.5525,
+      "Overall_std": 0.0525
+    },
+    "wo_ShiftSensor": {
+      "n": 3,
+      "IID": 0.5911,
+      "MalDrift": 0.6824,
+      "Unseen": 0.6427,
+      "Overall": 0.6524,
+      "Overall_std": 0.1487
+    },
+    "wo_EdgeOOD": {
+      "n": 3,
+      "IID": 0.7473,
+      "MalDrift": 0.8343,
+      "Unseen": 0.8155,
+      "Overall": 0.8138,
+      "Overall_std": 0.0902
+    },
+    "wo_ValPrior": {
+      "n": 3,
+      "IID": 0.8123,
+      "MalDrift": 0.8598,
+      "Unseen": 0.83,
+      "Overall": 0.8403,
+      "Overall_std": 0.0586
+    },
+    "wo_TempCal": {
+      "n": 3,
+      "IID": 0.6026,
+      "MalDrift": 0.7702,
+      "Unseen": 0.7891,
+      "Overall": 0.7543,
+      "Overall_std": 0.0702
+    },
+    "wo_S1Aug": {
+      "n": 3,
+      "IID": 0.7159,
+      "MalDrift": 0.6895,
+      "Unseen": 0.6916,
+      "Overall": 0.6942,
+      "Overall_std": 0.0436
+    }
+  },
+  "ton_iot_crossday": {
+    "Full": {
+      "n": 3,
+      "IID": 0.8441,
+      "MalDrift": 0.8325,
+      "Unseen": 0.7084,
+      "Overall": 0.781,
+      "Overall_std": 0.0238
+    },
+    "wo_Flow": {
+      "n": 3,
+      "IID": 0.7957,
+      "MalDrift": 0.8242,
+      "Unseen": 0.6911,
+      "Overall": 0.7631,
+      "Overall_std": 0.041
+    },
+    "wo_Phys": {
+      "n": 3,
+      "IID": 0.8204,
+      "MalDrift": 0.8225,
+      "Unseen": 0.7105,
+      "Overall": 0.7742,
+      "Overall_std": 0.0153
+    },
+    "wo_Rel": {
+      "n": 3,
+      "IID": 0.4963,
+      "MalDrift": 0.6574,
+      "Unseen": 0.4646,
+      "Overall": 0.5518,
+      "Overall_std": 0.0571
+    },
+    "wo_Topo": {
+      "n": 3,
+      "IID": 0.6855,
+      "MalDrift": 0.6337,
+      "Unseen": 0.6392,
+      "Overall": 0.6435,
+      "Overall_std": 0.0646
+    },
+    "wo_ShiftSensor": {
+      "n": 3,
+      "IID": 0.8535,
+      "MalDrift": 0.6043,
+      "Unseen": 0.4731,
+      "Overall": 0.5837,
+      "Overall_std": 0.0222
+    },
+    "wo_EdgeOOD": {
+      "n": 3,
+      "IID": 0.8215,
+      "MalDrift": 0.8254,
+      "Unseen": 0.7072,
+      "Overall": 0.7742,
+      "Overall_std": 0.0243
+    },
+    "wo_ValPrior": {
+      "n": 3,
+      "IID": 0.8518,
+      "MalDrift": 0.8244,
+      "Unseen": 0.7173,
+      "Overall": 0.7824,
+      "Overall_std": 0.0243
+    },
+    "wo_TempCal": {
+      "n": 3,
+      "IID": 0.813,
+      "MalDrift": 0.8256,
+      "Unseen": 0.7059,
+      "Overall": 0.7725,
+      "Overall_std": 0.0177
+    },
+    "wo_S1Aug": {
+      "n": 3,
+      "IID": 0.8275,
+      "MalDrift": 0.7638,
+      "Unseen": 0.6312,
+      "Overall": 0.7161,
+      "Overall_std": 0.0107
+    }
+  },
+  "unsw_nb15": {
+    "Full": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9997,
+      "Unseen": 0.9996,
+      "Overall": 0.9997,
+      "Overall_std": 0.0001
+    },
+    "wo_Flow": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9998,
+      "Unseen": 0.9997,
+      "Overall": 0.9998,
+      "Overall_std": 0.0001
+    },
+    "wo_Phys": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9998,
+      "Unseen": 0.9998,
+      "Overall": 0.9998,
+      "Overall_std": 0.0001
+    },
+    "wo_Rel": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9995,
+      "Unseen": 0.9879,
+      "Overall": 0.9946,
+      "Overall_std": 0.0018
+    },
+    "wo_Topo": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9997,
+      "Unseen": 0.9998,
+      "Overall": 0.9998,
+      "Overall_std": 0.0
+    },
+    "wo_ShiftSensor": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9999,
+      "Unseen": 0.9961,
+      "Overall": 0.9982,
+      "Overall_std": 0.001
+    },
+    "wo_EdgeOOD": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9998,
+      "Unseen": 0.9997,
+      "Overall": 0.9998,
+      "Overall_std": 0.0001
+    },
+    "wo_ValPrior": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9997,
+      "Unseen": 0.9998,
+      "Overall": 0.9998,
+      "Overall_std": 0.0001
+    },
+    "wo_TempCal": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9998,
+      "Unseen": 0.9997,
+      "Overall": 0.9998,
+      "Overall_std": 0.0001
+    },
+    "wo_S1Aug": {
+      "n": 3,
+      "IID": 0.9999,
+      "MalDrift": 0.9996,
+      "Unseen": 0.9996,
+      "Overall": 0.9997,
+      "Overall_std": 0.0002
+    }
+  },
+  "_MEAN_4DS": {
+    "Full": {
+      "MalDrift": 0.906,
+      "Unseen": 0.8449,
+      "Overall": 0.8778
+    },
+    "wo_Flow": {
+      "MalDrift": 0.9052,
+      "Unseen": 0.8412,
+      "Overall": 0.8738
+    },
+    "wo_Phys": {
+      "MalDrift": 0.9091,
+      "Unseen": 0.8439,
+      "Overall": 0.88
+    },
+    "wo_Rel": {
+      "MalDrift": 0.8198,
+      "Unseen": 0.7343,
+      "Overall": 0.7794
+    },
+    "wo_Topo": {
+      "MalDrift": 0.7599,
+      "Unseen": 0.7757,
+      "Overall": 0.764
+    },
+    "wo_ShiftSensor": {
+      "MalDrift": 0.8104,
+      "Unseen": 0.7375,
+      "Overall": 0.7856
+    },
+    "wo_EdgeOOD": {
+      "MalDrift": 0.9039,
+      "Unseen": 0.8447,
+      "Overall": 0.8759
+    },
+    "wo_ValPrior": {
+      "MalDrift": 0.9079,
+      "Unseen": 0.8508,
+      "Overall": 0.8834
+    },
+    "wo_TempCal": {
+      "MalDrift": 0.8878,
+      "Unseen": 0.8381,
+      "Overall": 0.8608
+    },
+    "wo_S1Aug": {
+      "MalDrift": 0.8502,
+      "Unseen": 0.7919,
+      "Overall": 0.8294
+    }
+  }
+}
