@@ -1,0 +1,2715 @@
+{
+  "name": "litnet2020_realworld",
+  "source": "LITNET-2020 ALLinONE.zip (allFlows.csv)",
+  "sha256": "443ddfa4e1ce15eeb636ca6847430fd5a6a6d643118d38bfc64eefb56fc9e56b",
+  "window_sec": 30,
+  "min_flows_per_win": 1000,
+  "feat_dim": 21,
+  "feat_names": [
+    "td",
+    "sp",
+    "dp",
+    "sp_wk",
+    "dp_wk",
+    "pr_tcp",
+    "pr_udp",
+    "pr_icmp",
+    "pr_other",
+    "flag_u",
+    "flag_a",
+    "flag_p",
+    "flag_r",
+    "flag_s",
+    "flag_f",
+    "stos",
+    "ipkt",
+    "ibyt",
+    "bytes_per_pkt",
+    "pkts_per_sec",
+    "bytes_per_sec"
+  ],
+  "total_raw_rows": 39603674,
+  "total_dedup_rows": 35165854,
+  "dropped_sparse_windows": 1937,
+  "dropped_sparse_flows": 80202,
+  "n_graphs": 161,
+  "split_graphs": {
+    "train": 111,
+    "val": 13,
+    "test": 37
+  },
+  "split_flows": {
+    "train": 17897511,
+    "val": 3119385,
+    "test": 14068756
+  },
+  "split_mal": {
+    "train": 1698949,
+    "val": 24291,
+    "test": 1379080
+  },
+  "windows": [
+    {
+      "graph_id": 0,
+      "win_id": 51730227,
+      "start_utc": "2019-03-06 21:13:30",
+      "ts_start": 1551906810,
+      "split": "train",
+      "n_flows": 2616,
+      "n_nodes": 1116,
+      "n_mal": 468,
+      "mal_rate": 0.178899,
+      "mean_bytes_per_pkt": 167.388,
+      "median_bytes_per_pkt": 103.5,
+      "mean_duration_s": 0.6523,
+      "attacks": {
+        "udp_f": 468
+      }
+    },
+    {
+      "graph_id": 1,
+      "win_id": 51730228,
+      "start_utc": "2019-03-06 21:14:00",
+      "ts_start": 1551906840,
+      "split": "train",
+      "n_flows": 61523,
+      "n_nodes": 12117,
+      "n_mal": 9419,
+      "mal_rate": 0.153097,
+      "mean_bytes_per_pkt": 170.278,
+      "median_bytes_per_pkt": 98.0,
+      "mean_duration_s": 0.5196,
+      "attacks": {
+        "udp_f": 9419
+      }
+    },
+    {
+      "graph_id": 2,
+      "win_id": 51730229,
+      "start_utc": "2019-03-06 21:14:30",
+      "ts_start": 1551906870,
+      "split": "train",
+      "n_flows": 61761,
+      "n_nodes": 12699,
+      "n_mal": 7913,
+      "mal_rate": 0.128123,
+      "mean_bytes_per_pkt": 167.76,
+      "median_bytes_per_pkt": 94.0,
+      "mean_duration_s": 0.4407,
+      "attacks": {
+        "udp_f": 7913
+      }
+    },
+    {
+      "graph_id": 3,
+      "win_id": 51730230,
+      "start_utc": "2019-03-06 21:15:00",
+      "ts_start": 1551906900,
+      "split": "train",
+      "n_flows": 64732,
+      "n_nodes": 12596,
+      "n_mal": 9728,
+      "mal_rate": 0.150281,
+      "mean_bytes_per_pkt": 166.595,
+      "median_bytes_per_pkt": 93.0,
+      "mean_duration_s": 0.4731,
+      "attacks": {
+        "udp_f": 9728
+      }
+    },
+    {
+      "graph_id": 4,
+      "win_id": 51730231,
+      "start_utc": "2019-03-06 21:15:30",
+      "ts_start": 1551906930,
+      "split": "train",
+      "n_flows": 63178,
+      "n_nodes": 12622,
+      "n_mal": 8273,
+      "mal_rate": 0.130947,
+      "mean_bytes_per_pkt": 167.956,
+      "median_bytes_per_pkt": 95.0,
+      "mean_duration_s": 0.4746,
+      "attacks": {
+        "udp_f": 8273
+      }
+    },
+    {
+      "graph_id": 5,
+      "win_id": 51730232,
+      "start_utc": "2019-03-06 21:16:00",
+      "ts_start": 1551906960,
+      "split": "train",
+      "n_flows": 60884,
+      "n_nodes": 12280,
+      "n_mal": 8461,
+      "mal_rate": 0.138969,
+      "mean_bytes_per_pkt": 171.449,
+      "median_bytes_per_pkt": 97.0,
+      "mean_duration_s": 0.5195,
+      "attacks": {
+        "udp_f": 8461
+      }
+    },
+    {
+      "graph_id": 6,
+      "win_id": 51730233,
+      "start_utc": "2019-03-06 21:16:30",
+      "ts_start": 1551906990,
+      "split": "train",
+      "n_flows": 65725,
+      "n_nodes": 12341,
+      "n_mal": 12677,
+      "mal_rate": 0.192879,
+      "mean_bytes_per_pkt": 166.28,
+      "median_bytes_per_pkt": 95.0,
+      "mean_duration_s": 0.4601,
+      "attacks": {
+        "udp_f": 12677
+      }
+    },
+    {
+      "graph_id": 7,
+      "win_id": 51730234,
+      "start_utc": "2019-03-06 21:17:00",
+      "ts_start": 1551907020,
+      "split": "train",
+      "n_flows": 61418,
+      "n_nodes": 12239,
+      "n_mal": 8285,
+      "mal_rate": 0.134895,
+      "mean_bytes_per_pkt": 171.756,
+      "median_bytes_per_pkt": 96.0,
+      "mean_duration_s": 0.4944,
+      "attacks": {
+        "udp_f": 8285
+      }
+    },
+    {
+      "graph_id": 8,
+      "win_id": 51730235,
+      "start_utc": "2019-03-06 21:17:30",
+      "ts_start": 1551907050,
+      "split": "train",
+      "n_flows": 65875,
+      "n_nodes": 12793,
+      "n_mal": 11080,
+      "mal_rate": 0.168197,
+      "mean_bytes_per_pkt": 170.137,
+      "median_bytes_per_pkt": 95.0,
+      "mean_duration_s": 0.4672,
+      "attacks": {
+        "udp_f": 11080
+      }
+    },
+    {
+      "graph_id": 9,
+      "win_id": 51730236,
+      "start_utc": "2019-03-06 21:18:00",
+      "ts_start": 1551907080,
+      "split": "train",
+      "n_flows": 62253,
+      "n_nodes": 12467,
+      "n_mal": 8774,
+      "mal_rate": 0.140941,
+      "mean_bytes_per_pkt": 168.551,
+      "median_bytes_per_pkt": 96.0,
+      "mean_duration_s": 0.4966,
+      "attacks": {
+        "udp_f": 8774
+      }
+    },
+    {
+      "graph_id": 10,
+      "win_id": 51730237,
+      "start_utc": "2019-03-06 21:18:30",
+      "ts_start": 1551907110,
+      "split": "train",
+      "n_flows": 60158,
+      "n_nodes": 12347,
+      "n_mal": 8505,
+      "mal_rate": 0.141378,
+      "mean_bytes_per_pkt": 168.085,
+      "median_bytes_per_pkt": 96.0,
+      "mean_duration_s": 0.4482,
+      "attacks": {
+        "udp_f": 8505
+      }
+    },
+    {
+      "graph_id": 11,
+      "win_id": 52333417,
+      "start_utc": "2019-10-02 07:48:30",
+      "ts_start": 1570002510,
+      "split": "train",
+      "n_flows": 73971,
+      "n_nodes": 34328,
+      "n_mal": 26,
+      "mal_rate": 0.000351,
+      "mean_bytes_per_pkt": 204.81,
+      "median_bytes_per_pkt": 78.0,
+      "mean_duration_s": 9.9735,
+      "attacks": {
+        "udp_reaper_w": 26
+      }
+    },
+    {
+      "graph_id": 12,
+      "win_id": 52333418,
+      "start_utc": "2019-10-02 07:49:00",
+      "ts_start": 1570002540,
+      "split": "train",
+      "n_flows": 358298,
+      "n_nodes": 118101,
+      "n_mal": 117,
+      "mal_rate": 0.000327,
+      "mean_bytes_per_pkt": 203.036,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 10.4463,
+      "attacks": {
+        "udp_reaper_w": 117
+      }
+    },
+    {
+      "graph_id": 13,
+      "win_id": 52333419,
+      "start_utc": "2019-10-02 07:49:30",
+      "ts_start": 1570002570,
+      "split": "train",
+      "n_flows": 380534,
+      "n_nodes": 114094,
+      "n_mal": 140,
+      "mal_rate": 0.000368,
+      "mean_bytes_per_pkt": 206.761,
+      "median_bytes_per_pkt": 77.505,
+      "mean_duration_s": 10.2967,
+      "attacks": {
+        "udp_reaper_w": 140
+      }
+    },
+    {
+      "graph_id": 14,
+      "win_id": 52333420,
+      "start_utc": "2019-10-02 07:50:00",
+      "ts_start": 1570002600,
+      "split": "train",
+      "n_flows": 480812,
+      "n_nodes": 121145,
+      "n_mal": 106,
+      "mal_rate": 0.00022,
+      "mean_bytes_per_pkt": 198.684,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.0674,
+      "attacks": {
+        "udp_reaper_w": 106
+      }
+    },
+    {
+      "graph_id": 15,
+      "win_id": 52333421,
+      "start_utc": "2019-10-02 07:50:30",
+      "ts_start": 1570002630,
+      "split": "train",
+      "n_flows": 462843,
+      "n_nodes": 117317,
+      "n_mal": 114,
+      "mal_rate": 0.000246,
+      "mean_bytes_per_pkt": 197.817,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.2471,
+      "attacks": {
+        "udp_reaper_w": 114
+      }
+    },
+    {
+      "graph_id": 16,
+      "win_id": 52333422,
+      "start_utc": "2019-10-02 07:51:00",
+      "ts_start": 1570002660,
+      "split": "train",
+      "n_flows": 478267,
+      "n_nodes": 118812,
+      "n_mal": 124,
+      "mal_rate": 0.000259,
+      "mean_bytes_per_pkt": 200.541,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.3277,
+      "attacks": {
+        "udp_reaper_w": 124
+      }
+    },
+    {
+      "graph_id": 17,
+      "win_id": 52333423,
+      "start_utc": "2019-10-02 07:51:30",
+      "ts_start": 1570002690,
+      "split": "train",
+      "n_flows": 476620,
+      "n_nodes": 119642,
+      "n_mal": 133,
+      "mal_rate": 0.000279,
+      "mean_bytes_per_pkt": 200.632,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.3049,
+      "attacks": {
+        "udp_reaper_w": 133
+      }
+    },
+    {
+      "graph_id": 18,
+      "win_id": 52333424,
+      "start_utc": "2019-10-02 07:52:00",
+      "ts_start": 1570002720,
+      "split": "train",
+      "n_flows": 470312,
+      "n_nodes": 119066,
+      "n_mal": 121,
+      "mal_rate": 0.000257,
+      "mean_bytes_per_pkt": 203.207,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.5845,
+      "attacks": {
+        "udp_reaper_w": 121
+      }
+    },
+    {
+      "graph_id": 19,
+      "win_id": 52333425,
+      "start_utc": "2019-10-02 07:52:30",
+      "ts_start": 1570002750,
+      "split": "train",
+      "n_flows": 473210,
+      "n_nodes": 117872,
+      "n_mal": 118,
+      "mal_rate": 0.000249,
+      "mean_bytes_per_pkt": 201.823,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.6946,
+      "attacks": {
+        "udp_reaper_w": 118
+      }
+    },
+    {
+      "graph_id": 20,
+      "win_id": 52333426,
+      "start_utc": "2019-10-02 07:53:00",
+      "ts_start": 1570002780,
+      "split": "train",
+      "n_flows": 482401,
+      "n_nodes": 119459,
+      "n_mal": 117,
+      "mal_rate": 0.000243,
+      "mean_bytes_per_pkt": 203.308,
+      "median_bytes_per_pkt": 76.0,
+      "mean_duration_s": 9.5702,
+      "attacks": {
+        "udp_reaper_w": 117
+      }
+    },
+    {
+      "graph_id": 21,
+      "win_id": 52333427,
+      "start_utc": "2019-10-02 07:53:30",
+      "ts_start": 1570002810,
+      "split": "train",
+      "n_flows": 368824,
+      "n_nodes": 98345,
+      "n_mal": 60,
+      "mal_rate": 0.000163,
+      "mean_bytes_per_pkt": 194.844,
+      "median_bytes_per_pkt": 73.0,
+      "mean_duration_s": 9.0979,
+      "attacks": {
+        "udp_reaper_w": 60
+      }
+    },
+    {
+      "graph_id": 22,
+      "win_id": 52333428,
+      "start_utc": "2019-10-02 07:54:00",
+      "ts_start": 1570002840,
+      "split": "train",
+      "n_flows": 107547,
+      "n_nodes": 16407,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 176.92,
+      "median_bytes_per_pkt": 56.571,
+      "mean_duration_s": 3.629,
+      "attacks": {}
+    },
+    {
+      "graph_id": 23,
+      "win_id": 52333429,
+      "start_utc": "2019-10-02 07:54:30",
+      "ts_start": 1570002870,
+      "split": "train",
+      "n_flows": 59191,
+      "n_nodes": 11352,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 154.511,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.1038,
+      "attacks": {}
+    },
+    {
+      "graph_id": 24,
+      "win_id": 52459817,
+      "start_utc": "2019-11-15 05:08:30",
+      "ts_start": 1573794510,
+      "split": "train",
+      "n_flows": 1057,
+      "n_nodes": 1313,
+      "n_mal": 1,
+      "mal_rate": 0.000946,
+      "mean_bytes_per_pkt": 155.281,
+      "median_bytes_per_pkt": 64.0,
+      "mean_duration_s": 3.7975,
+      "attacks": {
+        "udp_0": 1
+      }
+    },
+    {
+      "graph_id": 25,
+      "win_id": 52459818,
+      "start_utc": "2019-11-15 05:09:00",
+      "ts_start": 1573794540,
+      "split": "train",
+      "n_flows": 117934,
+      "n_nodes": 66930,
+      "n_mal": 43,
+      "mal_rate": 0.000365,
+      "mean_bytes_per_pkt": 156.458,
+      "median_bytes_per_pkt": 64.0,
+      "mean_duration_s": 4.4562,
+      "attacks": {
+        "udp_0": 43
+      }
+    },
+    {
+      "graph_id": 26,
+      "win_id": 52459819,
+      "start_utc": "2019-11-15 05:09:30",
+      "ts_start": 1573794570,
+      "split": "train",
+      "n_flows": 118959,
+      "n_nodes": 67629,
+      "n_mal": 46,
+      "mal_rate": 0.000387,
+      "mean_bytes_per_pkt": 156.08,
+      "median_bytes_per_pkt": 64.0,
+      "mean_duration_s": 4.4045,
+      "attacks": {
+        "udp_0": 46
+      }
+    },
+    {
+      "graph_id": 27,
+      "win_id": 52459820,
+      "start_utc": "2019-11-15 05:10:00",
+      "ts_start": 1573794600,
+      "split": "train",
+      "n_flows": 133562,
+      "n_nodes": 69406,
+      "n_mal": 55,
+      "mal_rate": 0.000412,
+      "mean_bytes_per_pkt": 155.765,
+      "median_bytes_per_pkt": 64.0,
+      "mean_duration_s": 3.9317,
+      "attacks": {
+        "udp_0": 55
+      }
+    },
+    {
+      "graph_id": 28,
+      "win_id": 52459821,
+      "start_utc": "2019-11-15 05:10:30",
+      "ts_start": 1573794630,
+      "split": "train",
+      "n_flows": 128900,
+      "n_nodes": 67233,
+      "n_mal": 44,
+      "mal_rate": 0.000341,
+      "mean_bytes_per_pkt": 157.912,
+      "median_bytes_per_pkt": 60.0,
+      "mean_duration_s": 3.9727,
+      "attacks": {
+        "udp_0": 44
+      }
+    },
+    {
+      "graph_id": 29,
+      "win_id": 52459822,
+      "start_utc": "2019-11-15 05:11:00",
+      "ts_start": 1573794660,
+      "split": "train",
+      "n_flows": 138010,
+      "n_nodes": 72775,
+      "n_mal": 47,
+      "mal_rate": 0.000341,
+      "mean_bytes_per_pkt": 174.124,
+      "median_bytes_per_pkt": 68.0,
+      "mean_duration_s": 3.7898,
+      "attacks": {
+        "udp_0": 47
+      }
+    },
+    {
+      "graph_id": 30,
+      "win_id": 52459823,
+      "start_utc": "2019-11-15 05:11:30",
+      "ts_start": 1573794690,
+      "split": "train",
+      "n_flows": 133135,
+      "n_nodes": 70527,
+      "n_mal": 36,
+      "mal_rate": 0.00027,
+      "mean_bytes_per_pkt": 160.785,
+      "median_bytes_per_pkt": 64.0,
+      "mean_duration_s": 3.8448,
+      "attacks": {
+        "udp_0": 36
+      }
+    },
+    {
+      "graph_id": 31,
+      "win_id": 52459824,
+      "start_utc": "2019-11-15 05:12:00",
+      "ts_start": 1573794720,
+      "split": "train",
+      "n_flows": 131902,
+      "n_nodes": 69320,
+      "n_mal": 53,
+      "mal_rate": 0.000402,
+      "mean_bytes_per_pkt": 154.566,
+      "median_bytes_per_pkt": 61.0,
+      "mean_duration_s": 3.9235,
+      "attacks": {
+        "udp_0": 53
+      }
+    },
+    {
+      "graph_id": 32,
+      "win_id": 52459825,
+      "start_utc": "2019-11-15 05:12:30",
+      "ts_start": 1573794750,
+      "split": "train",
+      "n_flows": 135930,
+      "n_nodes": 69353,
+      "n_mal": 54,
+      "mal_rate": 0.000397,
+      "mean_bytes_per_pkt": 146.479,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 3.8289,
+      "attacks": {
+        "udp_0": 54
+      }
+    },
+    {
+      "graph_id": 33,
+      "win_id": 52459826,
+      "start_utc": "2019-11-15 05:13:00",
+      "ts_start": 1573794780,
+      "split": "train",
+      "n_flows": 133206,
+      "n_nodes": 70634,
+      "n_mal": 50,
+      "mal_rate": 0.000375,
+      "mean_bytes_per_pkt": 154.157,
+      "median_bytes_per_pkt": 60.0,
+      "mean_duration_s": 3.9893,
+      "attacks": {
+        "udp_0": 50
+      }
+    },
+    {
+      "graph_id": 34,
+      "win_id": 52459827,
+      "start_utc": "2019-11-15 05:13:30",
+      "ts_start": 1573794810,
+      "split": "train",
+      "n_flows": 131605,
+      "n_nodes": 67576,
+      "n_mal": 46,
+      "mal_rate": 0.00035,
+      "mean_bytes_per_pkt": 150.183,
+      "median_bytes_per_pkt": 54.667,
+      "mean_duration_s": 3.7827,
+      "attacks": {
+        "udp_0": 46
+      }
+    },
+    {
+      "graph_id": 35,
+      "win_id": 52459828,
+      "start_utc": "2019-11-15 05:14:00",
+      "ts_start": 1573794840,
+      "split": "train",
+      "n_flows": 12470,
+      "n_nodes": 6542,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 125.606,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.6388,
+      "attacks": {}
+    },
+    {
+      "graph_id": 36,
+      "win_id": 52459829,
+      "start_utc": "2019-11-15 05:14:30",
+      "ts_start": 1573794870,
+      "split": "train",
+      "n_flows": 10617,
+      "n_nodes": 5652,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 116.792,
+      "median_bytes_per_pkt": 50.0,
+      "mean_duration_s": 0.6615,
+      "attacks": {}
+    },
+    {
+      "graph_id": 37,
+      "win_id": 52500206,
+      "start_utc": "2019-11-29 05:43:00",
+      "ts_start": 1575006180,
+      "split": "train",
+      "n_flows": 1478,
+      "n_nodes": 80,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 910.418,
+      "median_bytes_per_pkt": 1108.811,
+      "mean_duration_s": 335255.5938,
+      "attacks": {}
+    },
+    {
+      "graph_id": 38,
+      "win_id": 52511351,
+      "start_utc": "2019-12-03 02:35:30",
+      "ts_start": 1575340530,
+      "split": "train",
+      "n_flows": 1048,
+      "n_nodes": 231,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 329.458,
+      "median_bytes_per_pkt": 104.749,
+      "mean_duration_s": 817.2817,
+      "attacks": {}
+    },
+    {
+      "graph_id": 39,
+      "win_id": 52511352,
+      "start_utc": "2019-12-03 02:36:00",
+      "ts_start": 1575340560,
+      "split": "train",
+      "n_flows": 1092,
+      "n_nodes": 264,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 326.441,
+      "median_bytes_per_pkt": 108.0,
+      "mean_duration_s": 765.2115,
+      "attacks": {}
+    },
+    {
+      "graph_id": 40,
+      "win_id": 52511354,
+      "start_utc": "2019-12-03 02:37:00",
+      "ts_start": 1575340620,
+      "split": "train",
+      "n_flows": 1190,
+      "n_nodes": 276,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 300.806,
+      "median_bytes_per_pkt": 108.0,
+      "mean_duration_s": 692.3423,
+      "attacks": {}
+    },
+    {
+      "graph_id": 41,
+      "win_id": 52511355,
+      "start_utc": "2019-12-03 02:37:30",
+      "ts_start": 1575340650,
+      "split": "train",
+      "n_flows": 1464,
+      "n_nodes": 355,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 301.069,
+      "median_bytes_per_pkt": 102.8,
+      "mean_duration_s": 672.5105,
+      "attacks": {}
+    },
+    {
+      "graph_id": 42,
+      "win_id": 52511356,
+      "start_utc": "2019-12-03 02:38:00",
+      "ts_start": 1575340680,
+      "split": "train",
+      "n_flows": 1553,
+      "n_nodes": 393,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 336.524,
+      "median_bytes_per_pkt": 112.0,
+      "mean_duration_s": 614.804,
+      "attacks": {}
+    },
+    {
+      "graph_id": 43,
+      "win_id": 52511357,
+      "start_utc": "2019-12-03 02:38:30",
+      "ts_start": 1575340710,
+      "split": "train",
+      "n_flows": 1440,
+      "n_nodes": 379,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 241.253,
+      "median_bytes_per_pkt": 96.942,
+      "mean_duration_s": 598.1221,
+      "attacks": {}
+    },
+    {
+      "graph_id": 44,
+      "win_id": 52511358,
+      "start_utc": "2019-12-03 02:39:00",
+      "ts_start": 1575340740,
+      "split": "train",
+      "n_flows": 1951,
+      "n_nodes": 495,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 344.049,
+      "median_bytes_per_pkt": 108.0,
+      "mean_duration_s": 553.4445,
+      "attacks": {}
+    },
+    {
+      "graph_id": 45,
+      "win_id": 52511359,
+      "start_utc": "2019-12-03 02:39:30",
+      "ts_start": 1575340770,
+      "split": "train",
+      "n_flows": 1829,
+      "n_nodes": 508,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 281.573,
+      "median_bytes_per_pkt": 101.0,
+      "mean_duration_s": 537.4778,
+      "attacks": {}
+    },
+    {
+      "graph_id": 46,
+      "win_id": 52511360,
+      "start_utc": "2019-12-03 02:40:00",
+      "ts_start": 1575340800,
+      "split": "train",
+      "n_flows": 2639,
+      "n_nodes": 720,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 301.174,
+      "median_bytes_per_pkt": 108.0,
+      "mean_duration_s": 479.8424,
+      "attacks": {}
+    },
+    {
+      "graph_id": 47,
+      "win_id": 52511361,
+      "start_utc": "2019-12-03 02:40:30",
+      "ts_start": 1575340830,
+      "split": "train",
+      "n_flows": 2639,
+      "n_nodes": 734,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 314.258,
+      "median_bytes_per_pkt": 108.5,
+      "mean_duration_s": 468.0004,
+      "attacks": {}
+    },
+    {
+      "graph_id": 48,
+      "win_id": 52511362,
+      "start_utc": "2019-12-03 02:41:00",
+      "ts_start": 1575340860,
+      "split": "train",
+      "n_flows": 3422,
+      "n_nodes": 999,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 287.066,
+      "median_bytes_per_pkt": 109.5,
+      "mean_duration_s": 398.7567,
+      "attacks": {}
+    },
+    {
+      "graph_id": 49,
+      "win_id": 52511363,
+      "start_utc": "2019-12-03 02:41:30",
+      "ts_start": 1575340890,
+      "split": "train",
+      "n_flows": 3120,
+      "n_nodes": 1053,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 281.678,
+      "median_bytes_per_pkt": 98.5,
+      "mean_duration_s": 373.6528,
+      "attacks": {}
+    },
+    {
+      "graph_id": 50,
+      "win_id": 52511364,
+      "start_utc": "2019-12-03 02:42:00",
+      "ts_start": 1575340920,
+      "split": "train",
+      "n_flows": 4549,
+      "n_nodes": 1577,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 307.663,
+      "median_bytes_per_pkt": 102.727,
+      "mean_duration_s": 309.2545,
+      "attacks": {}
+    },
+    {
+      "graph_id": 51,
+      "win_id": 52511365,
+      "start_utc": "2019-12-03 02:42:30",
+      "ts_start": 1575340950,
+      "split": "train",
+      "n_flows": 4627,
+      "n_nodes": 1677,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 299.965,
+      "median_bytes_per_pkt": 105.0,
+      "mean_duration_s": 292.7031,
+      "attacks": {}
+    },
+    {
+      "graph_id": 52,
+      "win_id": 52511366,
+      "start_utc": "2019-12-03 02:43:00",
+      "ts_start": 1575340980,
+      "split": "train",
+      "n_flows": 7709,
+      "n_nodes": 3125,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 274.389,
+      "median_bytes_per_pkt": 94.0,
+      "mean_duration_s": 210.3449,
+      "attacks": {}
+    },
+    {
+      "graph_id": 53,
+      "win_id": 52511367,
+      "start_utc": "2019-12-03 02:43:30",
+      "ts_start": 1575341010,
+      "split": "train",
+      "n_flows": 12667,
+      "n_nodes": 7175,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 231.634,
+      "median_bytes_per_pkt": 84.0,
+      "mean_duration_s": 128.3616,
+      "attacks": {}
+    },
+    {
+      "graph_id": 54,
+      "win_id": 52511368,
+      "start_utc": "2019-12-03 02:44:00",
+      "ts_start": 1575341040,
+      "split": "train",
+      "n_flows": 126026,
+      "n_nodes": 66204,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 174.126,
+      "median_bytes_per_pkt": 68.0,
+      "mean_duration_s": 15.8548,
+      "attacks": {}
+    },
+    {
+      "graph_id": 55,
+      "win_id": 52511369,
+      "start_utc": "2019-12-03 02:44:30",
+      "ts_start": 1575341070,
+      "split": "train",
+      "n_flows": 136972,
+      "n_nodes": 69874,
+      "n_mal": 7918,
+      "mal_rate": 0.057807,
+      "mean_bytes_per_pkt": 164.418,
+      "median_bytes_per_pkt": 60.0,
+      "mean_duration_s": 14.4893,
+      "attacks": {
+        "tcp_syn_f": 7918
+      }
+    },
+    {
+      "graph_id": 56,
+      "win_id": 52511370,
+      "start_utc": "2019-12-03 02:45:00",
+      "ts_start": 1575341100,
+      "split": "train",
+      "n_flows": 232984,
+      "n_nodes": 76771,
+      "n_mal": 66198,
+      "mal_rate": 0.284131,
+      "mean_bytes_per_pkt": 119.904,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 9.1119,
+      "attacks": {
+        "tcp_syn_f": 66198
+      }
+    },
+    {
+      "graph_id": 57,
+      "win_id": 52511371,
+      "start_utc": "2019-12-03 02:45:30",
+      "ts_start": 1575341130,
+      "split": "train",
+      "n_flows": 227781,
+      "n_nodes": 75816,
+      "n_mal": 59509,
+      "mal_rate": 0.261255,
+      "mean_bytes_per_pkt": 116.321,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 8.0628,
+      "attacks": {
+        "tcp_syn_f": 59509
+      }
+    },
+    {
+      "graph_id": 58,
+      "win_id": 52511372,
+      "start_utc": "2019-12-03 02:46:00",
+      "ts_start": 1575341160,
+      "split": "train",
+      "n_flows": 228605,
+      "n_nodes": 76808,
+      "n_mal": 51740,
+      "mal_rate": 0.226329,
+      "mean_bytes_per_pkt": 115.523,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 7.6382,
+      "attacks": {
+        "tcp_syn_f": 51740
+      }
+    },
+    {
+      "graph_id": 59,
+      "win_id": 52511373,
+      "start_utc": "2019-12-03 02:46:30",
+      "ts_start": 1575341190,
+      "split": "train",
+      "n_flows": 228447,
+      "n_nodes": 76559,
+      "n_mal": 48000,
+      "mal_rate": 0.210114,
+      "mean_bytes_per_pkt": 114.984,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.8595,
+      "attacks": {
+        "tcp_syn_f": 48000
+      }
+    },
+    {
+      "graph_id": 60,
+      "win_id": 52511374,
+      "start_utc": "2019-12-03 02:47:00",
+      "ts_start": 1575341220,
+      "split": "train",
+      "n_flows": 240817,
+      "n_nodes": 83932,
+      "n_mal": 49533,
+      "mal_rate": 0.205687,
+      "mean_bytes_per_pkt": 129.138,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.4717,
+      "attacks": {
+        "tcp_syn_f": 49533
+      }
+    },
+    {
+      "graph_id": 61,
+      "win_id": 52511375,
+      "start_utc": "2019-12-03 02:47:30",
+      "ts_start": 1575341250,
+      "split": "train",
+      "n_flows": 223775,
+      "n_nodes": 76657,
+      "n_mal": 52482,
+      "mal_rate": 0.23453,
+      "mean_bytes_per_pkt": 114.23,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.7203,
+      "attacks": {
+        "tcp_syn_f": 52482
+      }
+    },
+    {
+      "graph_id": 62,
+      "win_id": 52511376,
+      "start_utc": "2019-12-03 02:48:00",
+      "ts_start": 1575341280,
+      "split": "train",
+      "n_flows": 224632,
+      "n_nodes": 75259,
+      "n_mal": 64004,
+      "mal_rate": 0.284928,
+      "mean_bytes_per_pkt": 119.291,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.9861,
+      "attacks": {
+        "tcp_syn_f": 64004
+      }
+    },
+    {
+      "graph_id": 63,
+      "win_id": 52511377,
+      "start_utc": "2019-12-03 02:48:30",
+      "ts_start": 1575341310,
+      "split": "train",
+      "n_flows": 226637,
+      "n_nodes": 75661,
+      "n_mal": 69305,
+      "mal_rate": 0.305797,
+      "mean_bytes_per_pkt": 119.806,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.5343,
+      "attacks": {
+        "tcp_syn_f": 69305
+      }
+    },
+    {
+      "graph_id": 64,
+      "win_id": 52511378,
+      "start_utc": "2019-12-03 02:49:00",
+      "ts_start": 1575341340,
+      "split": "train",
+      "n_flows": 228839,
+      "n_nodes": 77181,
+      "n_mal": 63811,
+      "mal_rate": 0.278847,
+      "mean_bytes_per_pkt": 115.801,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.5045,
+      "attacks": {
+        "tcp_syn_f": 63811
+      }
+    },
+    {
+      "graph_id": 65,
+      "win_id": 52511379,
+      "start_utc": "2019-12-03 02:49:30",
+      "ts_start": 1575341370,
+      "split": "train",
+      "n_flows": 212339,
+      "n_nodes": 74644,
+      "n_mal": 52616,
+      "mal_rate": 0.247792,
+      "mean_bytes_per_pkt": 117.945,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.1619,
+      "attacks": {
+        "tcp_syn_f": 52616
+      }
+    },
+    {
+      "graph_id": 66,
+      "win_id": 52511380,
+      "start_utc": "2019-12-03 02:50:00",
+      "ts_start": 1575341400,
+      "split": "train",
+      "n_flows": 230687,
+      "n_nodes": 78551,
+      "n_mal": 58007,
+      "mal_rate": 0.251453,
+      "mean_bytes_per_pkt": 121.948,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 6.7074,
+      "attacks": {
+        "tcp_syn_f": 58007
+      }
+    },
+    {
+      "graph_id": 67,
+      "win_id": 52511381,
+      "start_utc": "2019-12-03 02:50:30",
+      "ts_start": 1575341430,
+      "split": "train",
+      "n_flows": 310809,
+      "n_nodes": 103115,
+      "n_mal": 122721,
+      "mal_rate": 0.394844,
+      "mean_bytes_per_pkt": 93.625,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 4.5419,
+      "attacks": {
+        "tcp_syn_f": 122721
+      }
+    },
+    {
+      "graph_id": 68,
+      "win_id": 52511382,
+      "start_utc": "2019-12-03 02:51:00",
+      "ts_start": 1575341460,
+      "split": "train",
+      "n_flows": 289872,
+      "n_nodes": 104637,
+      "n_mal": 102686,
+      "mal_rate": 0.354246,
+      "mean_bytes_per_pkt": 96.182,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 4.3737,
+      "attacks": {
+        "tcp_syn_f": 102686
+      }
+    },
+    {
+      "graph_id": 69,
+      "win_id": 52511383,
+      "start_utc": "2019-12-03 02:51:30",
+      "ts_start": 1575341490,
+      "split": "train",
+      "n_flows": 229441,
+      "n_nodes": 95747,
+      "n_mal": 56719,
+      "mal_rate": 0.247205,
+      "mean_bytes_per_pkt": 108.621,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 4.6029,
+      "attacks": {
+        "tcp_syn_f": 56719
+      }
+    },
+    {
+      "graph_id": 70,
+      "win_id": 52511384,
+      "start_utc": "2019-12-03 02:52:00",
+      "ts_start": 1575341520,
+      "split": "train",
+      "n_flows": 228663,
+      "n_nodes": 94875,
+      "n_mal": 59318,
+      "mal_rate": 0.259412,
+      "mean_bytes_per_pkt": 111.636,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 4.772,
+      "attacks": {
+        "tcp_syn_f": 59318
+      }
+    },
+    {
+      "graph_id": 71,
+      "win_id": 52511385,
+      "start_utc": "2019-12-03 02:52:30",
+      "ts_start": 1575341550,
+      "split": "train",
+      "n_flows": 234197,
+      "n_nodes": 96322,
+      "n_mal": 65938,
+      "mal_rate": 0.281549,
+      "mean_bytes_per_pkt": 111.042,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 4.0108,
+      "attacks": {
+        "tcp_syn_f": 65938
+      }
+    },
+    {
+      "graph_id": 72,
+      "win_id": 52511386,
+      "start_utc": "2019-12-03 02:53:00",
+      "ts_start": 1575341580,
+      "split": "train",
+      "n_flows": 224628,
+      "n_nodes": 94939,
+      "n_mal": 66527,
+      "mal_rate": 0.296165,
+      "mean_bytes_per_pkt": 109.727,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 3.9658,
+      "attacks": {
+        "tcp_syn_f": 66527
+      }
+    },
+    {
+      "graph_id": 73,
+      "win_id": 52511387,
+      "start_utc": "2019-12-03 02:53:30",
+      "ts_start": 1575341610,
+      "split": "train",
+      "n_flows": 254643,
+      "n_nodes": 104793,
+      "n_mal": 70830,
+      "mal_rate": 0.278154,
+      "mean_bytes_per_pkt": 104.451,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 3.0633,
+      "attacks": {
+        "tcp_syn_f": 70830
+      }
+    },
+    {
+      "graph_id": 74,
+      "win_id": 52511388,
+      "start_utc": "2019-12-03 02:54:00",
+      "ts_start": 1575341640,
+      "split": "train",
+      "n_flows": 416141,
+      "n_nodes": 108067,
+      "n_mal": 113839,
+      "mal_rate": 0.273559,
+      "mean_bytes_per_pkt": 76.703,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 2.0565,
+      "attacks": {
+        "tcp_syn_f": 113839
+      }
+    },
+    {
+      "graph_id": 75,
+      "win_id": 52511389,
+      "start_utc": "2019-12-03 02:54:30",
+      "ts_start": 1575341670,
+      "split": "train",
+      "n_flows": 408403,
+      "n_nodes": 108027,
+      "n_mal": 122777,
+      "mal_rate": 0.300627,
+      "mean_bytes_per_pkt": 75.992,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.1175,
+      "attacks": {
+        "tcp_syn_f": 122777
+      }
+    },
+    {
+      "graph_id": 76,
+      "win_id": 52511390,
+      "start_utc": "2019-12-03 02:55:00",
+      "ts_start": 1575341700,
+      "split": "train",
+      "n_flows": 426962,
+      "n_nodes": 110175,
+      "n_mal": 139292,
+      "mal_rate": 0.32624,
+      "mean_bytes_per_pkt": 77.925,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0455,
+      "attacks": {
+        "tcp_syn_f": 139292
+      }
+    },
+    {
+      "graph_id": 77,
+      "win_id": 52511391,
+      "start_utc": "2019-12-03 02:55:30",
+      "ts_start": 1575341730,
+      "split": "train",
+      "n_flows": 74468,
+      "n_nodes": 39564,
+      "n_mal": 16239,
+      "mal_rate": 0.218067,
+      "mean_bytes_per_pkt": 79.506,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0756,
+      "attacks": {
+        "tcp_syn_f": 16239
+      }
+    },
+    {
+      "graph_id": 78,
+      "win_id": 52511392,
+      "start_utc": "2019-12-03 02:56:00",
+      "ts_start": 1575341760,
+      "split": "train",
+      "n_flows": 22399,
+      "n_nodes": 8149,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 84.363,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 0.5001,
+      "attacks": {}
+    },
+    {
+      "graph_id": 79,
+      "win_id": 52511393,
+      "start_utc": "2019-12-03 02:56:30",
+      "ts_start": 1575341790,
+      "split": "train",
+      "n_flows": 2996,
+      "n_nodes": 2238,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 73.561,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 0.0767,
+      "attacks": {}
+    },
+    {
+      "graph_id": 80,
+      "win_id": 52609222,
+      "start_utc": "2020-01-06 02:11:00",
+      "ts_start": 1578276660,
+      "split": "train",
+      "n_flows": 1294,
+      "n_nodes": 574,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 327.967,
+      "median_bytes_per_pkt": 92.619,
+      "mean_duration_s": 296.4699,
+      "attacks": {}
+    },
+    {
+      "graph_id": 81,
+      "win_id": 52609223,
+      "start_utc": "2020-01-06 02:11:30",
+      "ts_start": 1578276690,
+      "split": "train",
+      "n_flows": 1333,
+      "n_nodes": 612,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 296.939,
+      "median_bytes_per_pkt": 85.0,
+      "mean_duration_s": 298.2405,
+      "attacks": {}
+    },
+    {
+      "graph_id": 82,
+      "win_id": 52609224,
+      "start_utc": "2020-01-06 02:12:00",
+      "ts_start": 1578276720,
+      "split": "train",
+      "n_flows": 2234,
+      "n_nodes": 1038,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 327.912,
+      "median_bytes_per_pkt": 91.0,
+      "mean_duration_s": 228.3383,
+      "attacks": {}
+    },
+    {
+      "graph_id": 83,
+      "win_id": 52609225,
+      "start_utc": "2020-01-06 02:12:30",
+      "ts_start": 1578276750,
+      "split": "train",
+      "n_flows": 2371,
+      "n_nodes": 1030,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 295.169,
+      "median_bytes_per_pkt": 99.4,
+      "mean_duration_s": 230.5665,
+      "attacks": {}
+    },
+    {
+      "graph_id": 84,
+      "win_id": 52609226,
+      "start_utc": "2020-01-06 02:13:00",
+      "ts_start": 1578276780,
+      "split": "train",
+      "n_flows": 4026,
+      "n_nodes": 1951,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 273.191,
+      "median_bytes_per_pkt": 82.5,
+      "mean_duration_s": 151.2536,
+      "attacks": {}
+    },
+    {
+      "graph_id": 85,
+      "win_id": 52609227,
+      "start_utc": "2020-01-06 02:13:30",
+      "ts_start": 1578276810,
+      "split": "train",
+      "n_flows": 4852,
+      "n_nodes": 2785,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 270.25,
+      "median_bytes_per_pkt": 78.5,
+      "mean_duration_s": 124.0832,
+      "attacks": {}
+    },
+    {
+      "graph_id": 86,
+      "win_id": 52609228,
+      "start_utc": "2020-01-06 02:14:00",
+      "ts_start": 1578276840,
+      "split": "train",
+      "n_flows": 108790,
+      "n_nodes": 57357,
+      "n_mal": 1,
+      "mal_rate": 9e-06,
+      "mean_bytes_per_pkt": 169.825,
+      "median_bytes_per_pkt": 60.0,
+      "mean_duration_s": 7.5948,
+      "attacks": {
+        "smtp_b": 1
+      }
+    },
+    {
+      "graph_id": 87,
+      "win_id": 52609229,
+      "start_utc": "2020-01-06 02:14:30",
+      "ts_start": 1578276870,
+      "split": "train",
+      "n_flows": 103915,
+      "n_nodes": 55514,
+      "n_mal": 3,
+      "mal_rate": 2.9e-05,
+      "mean_bytes_per_pkt": 167.761,
+      "median_bytes_per_pkt": 59.0,
+      "mean_duration_s": 7.1989,
+      "attacks": {
+        "smtp_b": 3
+      }
+    },
+    {
+      "graph_id": 88,
+      "win_id": 52609230,
+      "start_utc": "2020-01-06 02:15:00",
+      "ts_start": 1578276900,
+      "split": "train",
+      "n_flows": 121382,
+      "n_nodes": 58978,
+      "n_mal": 2,
+      "mal_rate": 1.6e-05,
+      "mean_bytes_per_pkt": 163.447,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 5.9651,
+      "attacks": {
+        "smtp_b": 2
+      }
+    },
+    {
+      "graph_id": 89,
+      "win_id": 52609231,
+      "start_utc": "2020-01-06 02:15:30",
+      "ts_start": 1578276930,
+      "split": "train",
+      "n_flows": 119555,
+      "n_nodes": 58799,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 174.656,
+      "median_bytes_per_pkt": 59.0,
+      "mean_duration_s": 6.1626,
+      "attacks": {}
+    },
+    {
+      "graph_id": 90,
+      "win_id": 52609232,
+      "start_utc": "2020-01-06 02:16:00",
+      "ts_start": 1578276960,
+      "split": "train",
+      "n_flows": 123525,
+      "n_nodes": 59065,
+      "n_mal": 235,
+      "mal_rate": 0.001902,
+      "mean_bytes_per_pkt": 171.184,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 5.0136,
+      "attacks": {
+        "smtp_b": 235
+      }
+    },
+    {
+      "graph_id": 91,
+      "win_id": 52609233,
+      "start_utc": "2020-01-06 02:16:30",
+      "ts_start": 1578276990,
+      "split": "train",
+      "n_flows": 128463,
+      "n_nodes": 63233,
+      "n_mal": 422,
+      "mal_rate": 0.003285,
+      "mean_bytes_per_pkt": 183.301,
+      "median_bytes_per_pkt": 61.0,
+      "mean_duration_s": 4.583,
+      "attacks": {
+        "smtp_b": 422
+      }
+    },
+    {
+      "graph_id": 92,
+      "win_id": 52609234,
+      "start_utc": "2020-01-06 02:17:00",
+      "ts_start": 1578277020,
+      "split": "train",
+      "n_flows": 118371,
+      "n_nodes": 58734,
+      "n_mal": 78,
+      "mal_rate": 0.000659,
+      "mean_bytes_per_pkt": 164.248,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 3.6442,
+      "attacks": {
+        "smtp_b": 78
+      }
+    },
+    {
+      "graph_id": 93,
+      "win_id": 52609235,
+      "start_utc": "2020-01-06 02:17:30",
+      "ts_start": 1578277050,
+      "split": "train",
+      "n_flows": 120039,
+      "n_nodes": 58482,
+      "n_mal": 2,
+      "mal_rate": 1.7e-05,
+      "mean_bytes_per_pkt": 160.972,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 3.892,
+      "attacks": {
+        "smtp_b": 2
+      }
+    },
+    {
+      "graph_id": 94,
+      "win_id": 52609236,
+      "start_utc": "2020-01-06 02:18:00",
+      "ts_start": 1578277080,
+      "split": "train",
+      "n_flows": 115189,
+      "n_nodes": 58151,
+      "n_mal": 2,
+      "mal_rate": 1.7e-05,
+      "mean_bytes_per_pkt": 159.076,
+      "median_bytes_per_pkt": 56.0,
+      "mean_duration_s": 2.4455,
+      "attacks": {
+        "smtp_b": 2
+      }
+    },
+    {
+      "graph_id": 95,
+      "win_id": 52609237,
+      "start_utc": "2020-01-06 02:18:30",
+      "ts_start": 1578277110,
+      "split": "train",
+      "n_flows": 112404,
+      "n_nodes": 56203,
+      "n_mal": 2,
+      "mal_rate": 1.8e-05,
+      "mean_bytes_per_pkt": 158.041,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 2.462,
+      "attacks": {
+        "smtp_b": 2
+      }
+    },
+    {
+      "graph_id": 96,
+      "win_id": 52609238,
+      "start_utc": "2020-01-06 02:19:00",
+      "ts_start": 1578277140,
+      "split": "train",
+      "n_flows": 12812,
+      "n_nodes": 6249,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 125.496,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.7989,
+      "attacks": {}
+    },
+    {
+      "graph_id": 97,
+      "win_id": 52609239,
+      "start_utc": "2020-01-06 02:19:30",
+      "ts_start": 1578277170,
+      "split": "train",
+      "n_flows": 11213,
+      "n_nodes": 5512,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 112.767,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 0.6725,
+      "attacks": {}
+    },
+    {
+      "graph_id": 98,
+      "win_id": 52638897,
+      "start_utc": "2020-01-16 09:28:30",
+      "ts_start": 1579166910,
+      "split": "train",
+      "n_flows": 31712,
+      "n_nodes": 13065,
+      "n_mal": 147,
+      "mal_rate": 0.004635,
+      "mean_bytes_per_pkt": 268.995,
+      "median_bytes_per_pkt": 88.0,
+      "mean_duration_s": 7.9504,
+      "attacks": {
+        "http_f": 147
+      }
+    },
+    {
+      "graph_id": 99,
+      "win_id": 52638898,
+      "start_utc": "2020-01-16 09:29:00",
+      "ts_start": 1579166940,
+      "split": "train",
+      "n_flows": 348111,
+      "n_nodes": 77237,
+      "n_mal": 992,
+      "mal_rate": 0.00285,
+      "mean_bytes_per_pkt": 271.644,
+      "median_bytes_per_pkt": 88.0,
+      "mean_duration_s": 8.2715,
+      "attacks": {
+        "http_f": 992
+      }
+    },
+    {
+      "graph_id": 100,
+      "win_id": 52638899,
+      "start_utc": "2020-01-16 09:29:30",
+      "ts_start": 1579166970,
+      "split": "train",
+      "n_flows": 366277,
+      "n_nodes": 82782,
+      "n_mal": 1143,
+      "mal_rate": 0.003121,
+      "mean_bytes_per_pkt": 261.297,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 8.223,
+      "attacks": {
+        "http_f": 1143
+      }
+    },
+    {
+      "graph_id": 101,
+      "win_id": 52638900,
+      "start_utc": "2020-01-16 09:30:00",
+      "ts_start": 1579167000,
+      "split": "train",
+      "n_flows": 416656,
+      "n_nodes": 82108,
+      "n_mal": 2145,
+      "mal_rate": 0.005148,
+      "mean_bytes_per_pkt": 254.806,
+      "median_bytes_per_pkt": 80.5,
+      "mean_duration_s": 7.507,
+      "attacks": {
+        "http_f": 2145
+      }
+    },
+    {
+      "graph_id": 102,
+      "win_id": 52638901,
+      "start_utc": "2020-01-16 09:30:30",
+      "ts_start": 1579167030,
+      "split": "train",
+      "n_flows": 408721,
+      "n_nodes": 78410,
+      "n_mal": 1922,
+      "mal_rate": 0.004702,
+      "mean_bytes_per_pkt": 257.147,
+      "median_bytes_per_pkt": 82.667,
+      "mean_duration_s": 7.6079,
+      "attacks": {
+        "http_f": 1922
+      }
+    },
+    {
+      "graph_id": 103,
+      "win_id": 52638902,
+      "start_utc": "2020-01-16 09:31:00",
+      "ts_start": 1579167060,
+      "split": "train",
+      "n_flows": 411460,
+      "n_nodes": 82195,
+      "n_mal": 1954,
+      "mal_rate": 0.004749,
+      "mean_bytes_per_pkt": 253.37,
+      "median_bytes_per_pkt": 80.0,
+      "mean_duration_s": 7.6533,
+      "attacks": {
+        "http_f": 1954
+      }
+    },
+    {
+      "graph_id": 104,
+      "win_id": 52638903,
+      "start_utc": "2020-01-16 09:31:30",
+      "ts_start": 1579167090,
+      "split": "train",
+      "n_flows": 408561,
+      "n_nodes": 79155,
+      "n_mal": 1868,
+      "mal_rate": 0.004572,
+      "mean_bytes_per_pkt": 254.818,
+      "median_bytes_per_pkt": 82.0,
+      "mean_duration_s": 7.8012,
+      "attacks": {
+        "http_f": 1868
+      }
+    },
+    {
+      "graph_id": 105,
+      "win_id": 52638904,
+      "start_utc": "2020-01-16 09:32:00",
+      "ts_start": 1579167120,
+      "split": "train",
+      "n_flows": 412451,
+      "n_nodes": 79217,
+      "n_mal": 1673,
+      "mal_rate": 0.004056,
+      "mean_bytes_per_pkt": 254.234,
+      "median_bytes_per_pkt": 82.0,
+      "mean_duration_s": 7.808,
+      "attacks": {
+        "http_f": 1673
+      }
+    },
+    {
+      "graph_id": 106,
+      "win_id": 52638905,
+      "start_utc": "2020-01-16 09:32:30",
+      "ts_start": 1579167150,
+      "split": "train",
+      "n_flows": 411794,
+      "n_nodes": 79424,
+      "n_mal": 2767,
+      "mal_rate": 0.006719,
+      "mean_bytes_per_pkt": 255.006,
+      "median_bytes_per_pkt": 80.5,
+      "mean_duration_s": 7.8906,
+      "attacks": {
+        "http_f": 2767
+      }
+    },
+    {
+      "graph_id": 107,
+      "win_id": 52638906,
+      "start_utc": "2020-01-16 09:33:00",
+      "ts_start": 1579167180,
+      "split": "train",
+      "n_flows": 412852,
+      "n_nodes": 79370,
+      "n_mal": 3259,
+      "mal_rate": 0.007894,
+      "mean_bytes_per_pkt": 254.4,
+      "median_bytes_per_pkt": 81.551,
+      "mean_duration_s": 7.7208,
+      "attacks": {
+        "http_f": 3259
+      }
+    },
+    {
+      "graph_id": 108,
+      "win_id": 52638907,
+      "start_utc": "2020-01-16 09:33:30",
+      "ts_start": 1579167210,
+      "split": "train",
+      "n_flows": 377652,
+      "n_nodes": 74670,
+      "n_mal": 2654,
+      "mal_rate": 0.007028,
+      "mean_bytes_per_pkt": 252.044,
+      "median_bytes_per_pkt": 79.0,
+      "mean_duration_s": 7.6835,
+      "attacks": {
+        "http_f": 2654
+      }
+    },
+    {
+      "graph_id": 109,
+      "win_id": 52638908,
+      "start_utc": "2020-01-16 09:34:00",
+      "ts_start": 1579167240,
+      "split": "train",
+      "n_flows": 59106,
+      "n_nodes": 13884,
+      "n_mal": 1427,
+      "mal_rate": 0.024143,
+      "mean_bytes_per_pkt": 149.394,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 3.6897,
+      "attacks": {
+        "http_f": 1427
+      }
+    },
+    {
+      "graph_id": 110,
+      "win_id": 52638909,
+      "start_utc": "2020-01-16 09:34:30",
+      "ts_start": 1579167270,
+      "split": "train",
+      "n_flows": 43570,
+      "n_nodes": 11688,
+      "n_mal": 1008,
+      "mal_rate": 0.023135,
+      "mean_bytes_per_pkt": 137.92,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.4033,
+      "attacks": {
+        "http_f": 1008
+      }
+    },
+    {
+      "graph_id": 111,
+      "win_id": 52664127,
+      "start_utc": "2020-01-25 03:43:30",
+      "ts_start": 1579923810,
+      "split": "val",
+      "n_flows": 35339,
+      "n_nodes": 29327,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 75.286,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0657,
+      "attacks": {}
+    },
+    {
+      "graph_id": 112,
+      "win_id": 52664128,
+      "start_utc": "2020-01-25 03:44:00",
+      "ts_start": 1579923840,
+      "split": "val",
+      "n_flows": 393830,
+      "n_nodes": 132204,
+      "n_mal": 800,
+      "mal_rate": 0.002031,
+      "mean_bytes_per_pkt": 70.113,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0797,
+      "attacks": {
+        "tcp_w32_w": 800
+      }
+    },
+    {
+      "graph_id": 113,
+      "win_id": 52664129,
+      "start_utc": "2020-01-25 03:44:30",
+      "ts_start": 1579923870,
+      "split": "val",
+      "n_flows": 369488,
+      "n_nodes": 130769,
+      "n_mal": 10604,
+      "mal_rate": 0.028699,
+      "mean_bytes_per_pkt": 72.657,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.1252,
+      "attacks": {
+        "tcp_w32_w": 10604
+      }
+    },
+    {
+      "graph_id": 114,
+      "win_id": 52664130,
+      "start_utc": "2020-01-25 03:45:00",
+      "ts_start": 1579923900,
+      "split": "val",
+      "n_flows": 378953,
+      "n_nodes": 131334,
+      "n_mal": 12887,
+      "mal_rate": 0.034007,
+      "mean_bytes_per_pkt": 74.869,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.1321,
+      "attacks": {
+        "tcp_w32_w": 12887
+      }
+    },
+    {
+      "graph_id": 115,
+      "win_id": 52664131,
+      "start_utc": "2020-01-25 03:45:30",
+      "ts_start": 1579923930,
+      "split": "val",
+      "n_flows": 327785,
+      "n_nodes": 126599,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 78.617,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.2318,
+      "attacks": {}
+    },
+    {
+      "graph_id": 116,
+      "win_id": 52664132,
+      "start_utc": "2020-01-25 03:46:00",
+      "ts_start": 1579923960,
+      "split": "val",
+      "n_flows": 378806,
+      "n_nodes": 131800,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 73.59,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0925,
+      "attacks": {}
+    },
+    {
+      "graph_id": 117,
+      "win_id": 52664133,
+      "start_utc": "2020-01-25 03:46:30",
+      "ts_start": 1579923990,
+      "split": "val",
+      "n_flows": 244960,
+      "n_nodes": 112646,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 94.58,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.6747,
+      "attacks": {}
+    },
+    {
+      "graph_id": 118,
+      "win_id": 52664134,
+      "start_utc": "2020-01-25 03:47:00",
+      "ts_start": 1579924020,
+      "split": "val",
+      "n_flows": 391535,
+      "n_nodes": 133091,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 73.129,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.0641,
+      "attacks": {}
+    },
+    {
+      "graph_id": 119,
+      "win_id": 52664135,
+      "start_utc": "2020-01-25 03:47:30",
+      "ts_start": 1579924050,
+      "split": "val",
+      "n_flows": 205651,
+      "n_nodes": 98578,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 104.38,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.9782,
+      "attacks": {}
+    },
+    {
+      "graph_id": 120,
+      "win_id": 52664136,
+      "start_utc": "2020-01-25 03:48:00",
+      "ts_start": 1579924080,
+      "split": "val",
+      "n_flows": 212263,
+      "n_nodes": 95735,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 98.582,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 1.7708,
+      "attacks": {}
+    },
+    {
+      "graph_id": 121,
+      "win_id": 52664137,
+      "start_utc": "2020-01-25 03:48:30",
+      "ts_start": 1579924110,
+      "split": "val",
+      "n_flows": 157899,
+      "n_nodes": 81661,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 122.925,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 2.4918,
+      "attacks": {}
+    },
+    {
+      "graph_id": 122,
+      "win_id": 52664138,
+      "start_utc": "2020-01-25 03:49:00",
+      "ts_start": 1579924140,
+      "split": "val",
+      "n_flows": 12136,
+      "n_nodes": 6019,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 114.505,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.4774,
+      "attacks": {}
+    },
+    {
+      "graph_id": 123,
+      "win_id": 52664139,
+      "start_utc": "2020-01-25 03:49:30",
+      "ts_start": 1579924170,
+      "split": "val",
+      "n_flows": 10740,
+      "n_nodes": 5346,
+      "n_mal": 0,
+      "mal_rate": 0.0,
+      "mean_bytes_per_pkt": 114.022,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 0.6941,
+      "attacks": {}
+    },
+    {
+      "graph_id": 124,
+      "win_id": 52679547,
+      "start_utc": "2020-01-30 12:13:30",
+      "ts_start": 1580386410,
+      "split": "test",
+      "n_flows": 42828,
+      "n_nodes": 16504,
+      "n_mal": 519,
+      "mal_rate": 0.012118,
+      "mean_bytes_per_pkt": 271.621,
+      "median_bytes_per_pkt": 89.0,
+      "mean_duration_s": 8.4011,
+      "attacks": {
+        "tcp_land": 519
+      }
+    },
+    {
+      "graph_id": 125,
+      "win_id": 52679548,
+      "start_utc": "2020-01-30 12:14:00",
+      "ts_start": 1580386440,
+      "split": "test",
+      "n_flows": 348432,
+      "n_nodes": 77796,
+      "n_mal": 4172,
+      "mal_rate": 0.011974,
+      "mean_bytes_per_pkt": 267.39,
+      "median_bytes_per_pkt": 88.0,
+      "mean_duration_s": 8.5819,
+      "attacks": {
+        "tcp_land": 4172
+      }
+    },
+    {
+      "graph_id": 126,
+      "win_id": 52679549,
+      "start_utc": "2020-01-30 12:14:30",
+      "ts_start": 1580386470,
+      "split": "test",
+      "n_flows": 355346,
+      "n_nodes": 77026,
+      "n_mal": 4037,
+      "mal_rate": 0.011361,
+      "mean_bytes_per_pkt": 266.282,
+      "median_bytes_per_pkt": 86.5,
+      "mean_duration_s": 8.7565,
+      "attacks": {
+        "tcp_land": 4037
+      }
+    },
+    {
+      "graph_id": 127,
+      "win_id": 52679550,
+      "start_utc": "2020-01-30 12:15:00",
+      "ts_start": 1580386500,
+      "split": "test",
+      "n_flows": 398806,
+      "n_nodes": 80263,
+      "n_mal": 4250,
+      "mal_rate": 0.010657,
+      "mean_bytes_per_pkt": 251.632,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 7.9346,
+      "attacks": {
+        "tcp_land": 4250
+      }
+    },
+    {
+      "graph_id": 128,
+      "win_id": 52679551,
+      "start_utc": "2020-01-30 12:15:30",
+      "ts_start": 1580386530,
+      "split": "test",
+      "n_flows": 396781,
+      "n_nodes": 80135,
+      "n_mal": 4164,
+      "mal_rate": 0.010494,
+      "mean_bytes_per_pkt": 250.86,
+      "median_bytes_per_pkt": 82.8,
+      "mean_duration_s": 8.0749,
+      "attacks": {
+        "tcp_land": 4164
+      }
+    },
+    {
+      "graph_id": 129,
+      "win_id": 52679552,
+      "start_utc": "2020-01-30 12:16:00",
+      "ts_start": 1580386560,
+      "split": "test",
+      "n_flows": 399580,
+      "n_nodes": 79686,
+      "n_mal": 4106,
+      "mal_rate": 0.010276,
+      "mean_bytes_per_pkt": 253.24,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 8.1329,
+      "attacks": {
+        "tcp_land": 4106
+      }
+    },
+    {
+      "graph_id": 130,
+      "win_id": 52679553,
+      "start_utc": "2020-01-30 12:16:30",
+      "ts_start": 1580386590,
+      "split": "test",
+      "n_flows": 406257,
+      "n_nodes": 79560,
+      "n_mal": 4158,
+      "mal_rate": 0.010235,
+      "mean_bytes_per_pkt": 251.858,
+      "median_bytes_per_pkt": 82.5,
+      "mean_duration_s": 8.0478,
+      "attacks": {
+        "tcp_land": 4158
+      }
+    },
+    {
+      "graph_id": 131,
+      "win_id": 52679554,
+      "start_utc": "2020-01-30 12:17:00",
+      "ts_start": 1580386620,
+      "split": "test",
+      "n_flows": 417583,
+      "n_nodes": 86921,
+      "n_mal": 15130,
+      "mal_rate": 0.036232,
+      "mean_bytes_per_pkt": 244.132,
+      "median_bytes_per_pkt": 77.5,
+      "mean_duration_s": 7.8944,
+      "attacks": {
+        "tcp_land": 15130
+      }
+    },
+    {
+      "graph_id": 132,
+      "win_id": 52679555,
+      "start_utc": "2020-01-30 12:17:30",
+      "ts_start": 1580386650,
+      "split": "test",
+      "n_flows": 395590,
+      "n_nodes": 79021,
+      "n_mal": 4150,
+      "mal_rate": 0.010491,
+      "mean_bytes_per_pkt": 247.576,
+      "median_bytes_per_pkt": 79.0,
+      "mean_duration_s": 8.1023,
+      "attacks": {
+        "tcp_land": 4150
+      }
+    },
+    {
+      "graph_id": 133,
+      "win_id": 52679556,
+      "start_utc": "2020-01-30 12:18:00",
+      "ts_start": 1580386680,
+      "split": "test",
+      "n_flows": 404486,
+      "n_nodes": 79973,
+      "n_mal": 4061,
+      "mal_rate": 0.01004,
+      "mean_bytes_per_pkt": 250.056,
+      "median_bytes_per_pkt": 79.0,
+      "mean_duration_s": 8.0196,
+      "attacks": {
+        "tcp_land": 4061
+      }
+    },
+    {
+      "graph_id": 134,
+      "win_id": 52679557,
+      "start_utc": "2020-01-30 12:18:30",
+      "ts_start": 1580386710,
+      "split": "test",
+      "n_flows": 370617,
+      "n_nodes": 80497,
+      "n_mal": 3624,
+      "mal_rate": 0.009778,
+      "mean_bytes_per_pkt": 252.116,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 7.7352,
+      "attacks": {
+        "tcp_land": 3624
+      }
+    },
+    {
+      "graph_id": 135,
+      "win_id": 52679558,
+      "start_utc": "2020-01-30 12:19:00",
+      "ts_start": 1580386740,
+      "split": "test",
+      "n_flows": 54630,
+      "n_nodes": 13462,
+      "n_mal": 26,
+      "mal_rate": 0.000476,
+      "mean_bytes_per_pkt": 153.896,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 3.6984,
+      "attacks": {
+        "tcp_land": 26
+      }
+    },
+    {
+      "graph_id": 136,
+      "win_id": 52679559,
+      "start_utc": "2020-01-30 12:19:30",
+      "ts_start": 1580386770,
+      "split": "test",
+      "n_flows": 41776,
+      "n_nodes": 11334,
+      "n_mal": 20,
+      "mal_rate": 0.000479,
+      "mean_bytes_per_pkt": 135.075,
+      "median_bytes_per_pkt": 52.0,
+      "mean_duration_s": 1.2707,
+      "attacks": {
+        "tcp_land": 20
+      }
+    },
+    {
+      "graph_id": 137,
+      "win_id": 52680542,
+      "start_utc": "2020-01-30 20:31:00",
+      "ts_start": 1580416260,
+      "split": "test",
+      "n_flows": 360549,
+      "n_nodes": 336597,
+      "n_mal": 81207,
+      "mal_rate": 0.225232,
+      "mean_bytes_per_pkt": 61.87,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 8.0629,
+      "attacks": {
+        "tcp_red_w": 81207
+      }
+    },
+    {
+      "graph_id": 138,
+      "win_id": 52680543,
+      "start_utc": "2020-01-30 20:31:30",
+      "ts_start": 1580416290,
+      "split": "test",
+      "n_flows": 547924,
+      "n_nodes": 502383,
+      "n_mal": 124079,
+      "mal_rate": 0.226453,
+      "mean_bytes_per_pkt": 60.76,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 7.8767,
+      "attacks": {
+        "tcp_red_w": 124079
+      }
+    },
+    {
+      "graph_id": 139,
+      "win_id": 52680544,
+      "start_utc": "2020-01-30 20:32:00",
+      "ts_start": 1580416320,
+      "split": "test",
+      "n_flows": 538327,
+      "n_nodes": 491321,
+      "n_mal": 120837,
+      "mal_rate": 0.224468,
+      "mean_bytes_per_pkt": 61.196,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 7.7325,
+      "attacks": {
+        "tcp_red_w": 120837
+      }
+    },
+    {
+      "graph_id": 140,
+      "win_id": 52680545,
+      "start_utc": "2020-01-30 20:32:30",
+      "ts_start": 1580416350,
+      "split": "test",
+      "n_flows": 555178,
+      "n_nodes": 503531,
+      "n_mal": 123720,
+      "mal_rate": 0.222847,
+      "mean_bytes_per_pkt": 62.43,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 7.136,
+      "attacks": {
+        "tcp_red_w": 123720
+      }
+    },
+    {
+      "graph_id": 141,
+      "win_id": 52680546,
+      "start_utc": "2020-01-30 20:33:00",
+      "ts_start": 1580416380,
+      "split": "test",
+      "n_flows": 529048,
+      "n_nodes": 482225,
+      "n_mal": 118470,
+      "mal_rate": 0.223931,
+      "mean_bytes_per_pkt": 61.661,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.6604,
+      "attacks": {
+        "tcp_red_w": 118470
+      }
+    },
+    {
+      "graph_id": 142,
+      "win_id": 52680547,
+      "start_utc": "2020-01-30 20:33:30",
+      "ts_start": 1580416410,
+      "split": "test",
+      "n_flows": 535302,
+      "n_nodes": 487172,
+      "n_mal": 120097,
+      "mal_rate": 0.224354,
+      "mean_bytes_per_pkt": 61.796,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.4037,
+      "attacks": {
+        "tcp_red_w": 120097
+      }
+    },
+    {
+      "graph_id": 143,
+      "win_id": 52680548,
+      "start_utc": "2020-01-30 20:34:00",
+      "ts_start": 1580416440,
+      "split": "test",
+      "n_flows": 536894,
+      "n_nodes": 487474,
+      "n_mal": 119823,
+      "mal_rate": 0.223178,
+      "mean_bytes_per_pkt": 63.173,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.3236,
+      "attacks": {
+        "tcp_red_w": 119823
+      }
+    },
+    {
+      "graph_id": 144,
+      "win_id": 52680549,
+      "start_utc": "2020-01-30 20:34:30",
+      "ts_start": 1580416470,
+      "split": "test",
+      "n_flows": 562895,
+      "n_nodes": 509163,
+      "n_mal": 124686,
+      "mal_rate": 0.221508,
+      "mean_bytes_per_pkt": 62.736,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.2332,
+      "attacks": {
+        "tcp_red_w": 124686
+      }
+    },
+    {
+      "graph_id": 145,
+      "win_id": 52680550,
+      "start_utc": "2020-01-30 20:35:00",
+      "ts_start": 1580416500,
+      "split": "test",
+      "n_flows": 573046,
+      "n_nodes": 517631,
+      "n_mal": 126956,
+      "mal_rate": 0.221546,
+      "mean_bytes_per_pkt": 63.763,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.3436,
+      "attacks": {
+        "tcp_red_w": 126956
+      }
+    },
+    {
+      "graph_id": 146,
+      "win_id": 52680551,
+      "start_utc": "2020-01-30 20:35:30",
+      "ts_start": 1580416530,
+      "split": "test",
+      "n_flows": 549177,
+      "n_nodes": 496615,
+      "n_mal": 121413,
+      "mal_rate": 0.221082,
+      "mean_bytes_per_pkt": 64.122,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.298,
+      "attacks": {
+        "tcp_red_w": 121413
+      }
+    },
+    {
+      "graph_id": 147,
+      "win_id": 52680552,
+      "start_utc": "2020-01-30 20:36:00",
+      "ts_start": 1580416560,
+      "split": "test",
+      "n_flows": 333635,
+      "n_nodes": 307003,
+      "n_mal": 73455,
+      "mal_rate": 0.220166,
+      "mean_bytes_per_pkt": 64.916,
+      "median_bytes_per_pkt": 44.0,
+      "mean_duration_s": 6.2498,
+      "attacks": {
+        "tcp_red_w": 73455
+      }
+    },
+    {
+      "graph_id": 148,
+      "win_id": 52680553,
+      "start_utc": "2020-01-30 20:36:30",
+      "ts_start": 1580416590,
+      "split": "test",
+      "n_flows": 10391,
+      "n_nodes": 8211,
+      "n_mal": 715,
+      "mal_rate": 0.06881,
+      "mean_bytes_per_pkt": 110.043,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 2.68,
+      "attacks": {
+        "tcp_red_w": 715
+      }
+    },
+    {
+      "graph_id": 149,
+      "win_id": 52680554,
+      "start_utc": "2020-01-30 20:37:00",
+      "ts_start": 1580416620,
+      "split": "test",
+      "n_flows": 4372,
+      "n_nodes": 3926,
+      "n_mal": 220,
+      "mal_rate": 0.05032,
+      "mean_bytes_per_pkt": 92.316,
+      "median_bytes_per_pkt": 40.0,
+      "mean_duration_s": 0.6042,
+      "attacks": {
+        "tcp_red_w": 220
+      }
+    },
+    {
+      "graph_id": 150,
+      "win_id": 52682829,
+      "start_utc": "2020-01-31 15:34:30",
+      "ts_start": 1580484870,
+      "split": "test",
+      "n_flows": 31149,
+      "n_nodes": 12860,
+      "n_mal": 371,
+      "mal_rate": 0.01191,
+      "mean_bytes_per_pkt": 234.238,
+      "median_bytes_per_pkt": 89.0,
+      "mean_duration_s": 0.2134,
+      "attacks": {
+        "icmp_smf": 303,
+        "icmp_f": 68
+      }
+    },
+    {
+      "graph_id": 151,
+      "win_id": 52682830,
+      "start_utc": "2020-01-31 15:35:00",
+      "ts_start": 1580484900,
+      "split": "test",
+      "n_flows": 540690,
+      "n_nodes": 67123,
+      "n_mal": 8689,
+      "mal_rate": 0.01607,
+      "mean_bytes_per_pkt": 226.488,
+      "median_bytes_per_pkt": 84.0,
+      "mean_duration_s": 0.2147,
+      "attacks": {
+        "icmp_smf": 7268,
+        "icmp_f": 1421
+      }
+    },
+    {
+      "graph_id": 152,
+      "win_id": 52682831,
+      "start_utc": "2020-01-31 15:35:30",
+      "ts_start": 1580484930,
+      "split": "test",
+      "n_flows": 530506,
+      "n_nodes": 66658,
+      "n_mal": 8331,
+      "mal_rate": 0.015704,
+      "mean_bytes_per_pkt": 219.638,
+      "median_bytes_per_pkt": 83.81,
+      "mean_duration_s": 0.2145,
+      "attacks": {
+        "icmp_smf": 6895,
+        "icmp_f": 1436
+      }
+    },
+    {
+      "graph_id": 153,
+      "win_id": 52682832,
+      "start_utc": "2020-01-31 15:36:00",
+      "ts_start": 1580484960,
+      "split": "test",
+      "n_flows": 485623,
+      "n_nodes": 66184,
+      "n_mal": 7950,
+      "mal_rate": 0.016371,
+      "mean_bytes_per_pkt": 214.789,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 0.2806,
+      "attacks": {
+        "icmp_smf": 6635,
+        "icmp_f": 1315
+      }
+    },
+    {
+      "graph_id": 154,
+      "win_id": 52682833,
+      "start_utc": "2020-01-31 15:36:30",
+      "ts_start": 1580484990,
+      "split": "test",
+      "n_flows": 389604,
+      "n_nodes": 66327,
+      "n_mal": 5979,
+      "mal_rate": 0.015346,
+      "mean_bytes_per_pkt": 180.057,
+      "median_bytes_per_pkt": 83.0,
+      "mean_duration_s": 0.9365,
+      "attacks": {
+        "icmp_smf": 5026,
+        "icmp_f": 953
+      }
+    },
+    {
+      "graph_id": 155,
+      "win_id": 52682834,
+      "start_utc": "2020-01-31 15:37:00",
+      "ts_start": 1580485020,
+      "split": "test",
+      "n_flows": 449468,
+      "n_nodes": 66797,
+      "n_mal": 7090,
+      "mal_rate": 0.015774,
+      "mean_bytes_per_pkt": 197.175,
+      "median_bytes_per_pkt": 82.221,
+      "mean_duration_s": 0.5397,
+      "attacks": {
+        "icmp_smf": 5944,
+        "icmp_f": 1146
+      }
+    },
+    {
+      "graph_id": 156,
+      "win_id": 52682835,
+      "start_utc": "2020-01-31 15:37:30",
+      "ts_start": 1580485050,
+      "split": "test",
+      "n_flows": 432203,
+      "n_nodes": 66209,
+      "n_mal": 7033,
+      "mal_rate": 0.016272,
+      "mean_bytes_per_pkt": 188.788,
+      "median_bytes_per_pkt": 81.0,
+      "mean_duration_s": 0.4079,
+      "attacks": {
+        "icmp_smf": 5842,
+        "icmp_f": 1191
+      }
+    },
+    {
+      "graph_id": 157,
+      "win_id": 52682836,
+      "start_utc": "2020-01-31 15:38:00",
+      "ts_start": 1580485080,
+      "split": "test",
+      "n_flows": 390065,
+      "n_nodes": 66117,
+      "n_mal": 6236,
+      "mal_rate": 0.015987,
+      "mean_bytes_per_pkt": 177.081,
+      "median_bytes_per_pkt": 81.0,
+      "mean_duration_s": 0.8201,
+      "attacks": {
+        "icmp_smf": 5252,
+        "icmp_f": 984
+      }
+    },
+    {
+      "graph_id": 158,
+      "win_id": 52682837,
+      "start_utc": "2020-01-31 15:38:30",
+      "ts_start": 1580485110,
+      "split": "test",
+      "n_flows": 395758,
+      "n_nodes": 65938,
+      "n_mal": 6262,
+      "mal_rate": 0.015823,
+      "mean_bytes_per_pkt": 180.554,
+      "median_bytes_per_pkt": 81.0,
+      "mean_duration_s": 1.0072,
+      "attacks": {
+        "icmp_smf": 5230,
+        "icmp_f": 1032
+      }
+    },
+    {
+      "graph_id": 159,
+      "win_id": 52682838,
+      "start_utc": "2020-01-31 15:39:00",
+      "ts_start": 1580485140,
+      "split": "test",
+      "n_flows": 460221,
+      "n_nodes": 64471,
+      "n_mal": 8104,
+      "mal_rate": 0.017609,
+      "mean_bytes_per_pkt": 209.715,
+      "median_bytes_per_pkt": 82.0,
+      "mean_duration_s": 0.2678,
+      "attacks": {
+        "icmp_smf": 6865,
+        "icmp_f": 1239
+      }
+    },
+    {
+      "graph_id": 160,
+      "win_id": 52682839,
+      "start_utc": "2020-01-31 15:39:30",
+      "ts_start": 1580485170,
+      "split": "test",
+      "n_flows": 294019,
+      "n_nodes": 52006,
+      "n_mal": 4940,
+      "mal_rate": 0.016802,
+      "mean_bytes_per_pkt": 192.63,
+      "median_bytes_per_pkt": 82.0,
+      "mean_duration_s": 0.6953,
+      "attacks": {
+        "icmp_smf": 4189,
+        "icmp_f": 751
+      }
+    }
+  ]
+}

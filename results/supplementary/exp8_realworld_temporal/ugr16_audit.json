@@ -1,0 +1,83 @@
+{
+  "name": "ugr16_realworld",
+  "sources": [
+    {
+      "file": "july_week5_csv.tar.gz",
+      "sha256": "69ad4f8d56d6602cf5f7daef77fbc4d851021f96a9097865d34affa2abcc23db"
+    },
+    {
+      "file": "august_week1_csv.tar.gz",
+      "sha256": "1650d31d6ee5d07df6ca64467092f6929134681e420ab174f3dad84b91ee5b5e"
+    }
+  ],
+  "span_utc": "2016-07-28 00:00:00 .. 2016-08-02 12:00:00 (132 continuous hours)",
+  "sampling_rule": "Deterministic 15-minute stride, exact full 30-second wall-clock windows (MM in {00,15,30,45}, SS in 00..29); 100% of real flows kept inside every 30s window",
+  "window_sec": 30,
+  "feat_dim": 22,
+  "feat_names": [
+    "td",
+    "sp",
+    "dp",
+    "sp_wk",
+    "dp_wk",
+    "pr_tcp",
+    "pr_udp",
+    "pr_icmp",
+    "pr_other",
+    "flag_u",
+    "flag_a",
+    "flag_p",
+    "flag_r",
+    "flag_s",
+    "flag_f",
+    "fwd",
+    "stos",
+    "ipkt",
+    "ibyt",
+    "bytes_per_pkt",
+    "pkts_per_sec",
+    "bytes_per_sec"
+  ],
+  "controlled_attack_labels": [
+    "dos",
+    "nerisbotnet",
+    "scan11",
+    "scan44"
+  ],
+  "weak_background_label": "background",
+  "excluded_uncertain_rows": 66707,
+  "exact_dup_rows_removed": 8566,
+  "raw_label_counts_in_selected_windows": {
+    "background": 22718299,
+    "anomaly-spam": 9596,
+    "dos": 133312,
+    "blacklist": 57111,
+    "nerisbotnet": 6882,
+    "scan44": 30814,
+    "scan11": 20046
+  },
+  "day_src_ip_overlap": {
+    "2016-07-28->2016-07-29": 0.2822,
+    "2016-07-29->2016-07-30": 0.316,
+    "2016-07-30->2016-07-31": 0.3062,
+    "2016-07-31->2016-08-01": 0.2607,
+    "2016-08-01->2016-08-02": 0.2799
+  },
+  "cross_week_seam_ip_overlap_jul31_2345_vs_aug01_0000": 0.0,
+  "n_graphs": 527,
+  "split_graphs": {
+    "train": 192,
+    "val": 96,
+    "test": 239
+  },
+  "split_flows": {
+    "train": 9077062,
+    "val": 3836218,
+    "test": 9987507
+  },
+  "split_mal": {
+    "train": 80988,
+    "val": 36905,
+    "test": 73161
+  }
+}

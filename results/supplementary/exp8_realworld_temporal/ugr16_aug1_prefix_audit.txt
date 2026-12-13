@@ -1,0 +1,46 @@
+  2016-08-01 00 | tot=   3532611 | nonbg=     6818 blacklist=6818
+  2016-08-01 01 | tot=   4029014 | nonbg=     8822 blacklist=8822
+  2016-08-01 02 | tot=   3867552 | nonbg=     7883 blacklist=7883
+  2016-08-01 03 | tot=   3793370 | nonbg=     8971 blacklist=8971
+  2016-08-01 04 | tot=   4760290 | nonbg=   998264 blacklist=8512 anomaly-udpscan=989752
+  2016-08-01 05 | tot=   3884960 | nonbg=     7935 blacklist=7935
+  2016-08-01 06 | tot=   3848117 | nonbg=    12721 blacklist=12721
+  2016-08-01 07 | tot=   4011840 | nonbg=    11165 blacklist=8141 anomaly-sshscan=2 dos=3022
+  2016-08-01 08 | tot=   5250219 | nonbg=   623795 nerisbotnet=112 blacklist=8378 scan11=36144 scan44=190584 dos=388577
+  2016-08-01 09 | tot=   5507164 | nonbg=   162060 nerisbotnet=151413 blacklist=10647
+  2016-08-01 10 | tot=   6120418 | nonbg=    12416 blacklist=12414 anomaly-sshscan=2
+  2016-08-01 11 | tot=   5461627 | nonbg=    11079 blacklist=11047 anomaly-sshscan=2 anomaly-udpscan=30
+  2016-08-01 12 | tot=   5899694 | nonbg=    12875 blacklist=12873 anomaly-sshscan=2
+  2016-08-01 13 | tot=   6484185 | nonbg=    12935 blacklist=12905 anomaly-udpscan=30
+  2016-08-01 14 | tot=   6503407 | nonbg=    16009 blacklist=16009
+  2016-08-01 15 | tot=   5672034 | nonbg=    15408 blacklist=15408
+  2016-08-01 16 | tot=   5662962 | nonbg=    18184 blacklist=18184
+  2016-08-01 17 | tot=   5883234 | nonbg=    14354 blacklist=14294 anomaly-udpscan=60
+  2016-08-01 18 | tot=   5721954 | nonbg=    14126 blacklist=14126
+  2016-08-01 19 | tot=   5739174 | nonbg=    12595 blacklist=12548 anomaly-spam=47
+  2016-08-01 20 | tot=   6118474 | nonbg=   374886 blacklist=12344 scan11=40140 scan44=215493 dos=106909
+  2016-08-01 21 | tot=   5436458 | nonbg=   299491 blacklist=14359 dos=285132
+  2016-08-01 22 | tot=   5195795 | nonbg=    14769 blacklist=14769
+  2016-08-01 23 | tot=   5086889 | nonbg=    14715 blacklist=14715
+  2016-08-02 00 | tot=   4941882 | nonbg=    17472 blacklist=17303 anomaly-spam=169
+  2016-08-02 01 | tot=   4624014 | nonbg=    14832 blacklist=14832
+  2016-08-02 02 | tot=   4291158 | nonbg=    12581 blacklist=12581
+  2016-08-02 03 | tot=   4258652 | nonbg=    10050 blacklist=10050
+  2016-08-02 04 | tot=   4470478 | nonbg=    10811 blacklist=10811
+  2016-08-02 05 | tot=   4202846 | nonbg=    23646 blacklist=23646
+  2016-08-02 06 | tot=   4178028 | nonbg=    16316 blacklist=16316
+  2016-08-02 07 | tot=   4387627 | nonbg=    15237 blacklist=15237
+  2016-08-02 08 | tot=   4904348 | nonbg=    10375 blacklist=10375
+  2016-08-02 09 | tot=   5638802 | nonbg=    15352 blacklist=11938 dos=3414
+  2016-08-02 10 | tot=   6861319 | nonbg=   625056 nerisbotnet=136 blacklist=13299 scan11=38140 scan44=184624 anomaly-spam=134 dos=388723
+  2016-08-02 11 | tot=   6178089 | nonbg=   167240 nerisbotnet=151505 blacklist=12531 anomaly-spam=3204
+AUG1_PREFIX_ROWS=182408685
+  LABEL anomaly-spam         :         3554
+  LABEL anomaly-sshscan      :            8
+  LABEL anomaly-udpscan      :       989872
+  LABEL background           :    178777441
+  LABEL blacklist            :       453742
+  LABEL dos                  :      1175777
+  LABEL nerisbotnet          :       303166
+  LABEL scan11               :       114424
+  LABEL scan44               :       590701

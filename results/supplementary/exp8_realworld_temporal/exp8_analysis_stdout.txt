@@ -1,0 +1,206 @@
+===============================================================================================
+DATASET: ugr16_realworld | Seeds available: [42, 100, 202]
+===============================================================================================
+
+--- PART A: Natural Graph Drift Observation ---
+Split    | Wins |   Flows/30s | Nodes/30s |     BPP |    Mal% |             Mean dG [F,P,R,T] |   dMax(mean/p90/max)
+train    |  192 |     47276.4 |   12212.1 |   184.2 |   0.58% |         [0.38,0.40,0.17,0.41] | 0.48/0.71/2.29
+val      |   96 |     39960.6 |   11211.0 |   176.1 |   0.67% |         [0.41,0.41,0.19,0.42] | 0.50/0.83/2.12
+test     |  239 |     41788.7 |   11251.3 |   175.2 |   0.57% |         [0.42,0.43,0.18,0.43] | 0.50/0.71/3.54
+
+  Chronological Period Breakdown:
+  test:2016-07-31          | w= 96 | flows=   38183 | nodes=  10882 | BPP= 171.7 | mal= 1.04% | dG=[0.44,0.44,0.19,0.43] | dMax=0.51
+  test:2016-08-01          | w= 95 | flows=   45377 | nodes=  11514 | BPP= 181.6 | mal= 0.25% | dG=[0.40,0.42,0.18,0.47] | dMax=0.51
+  test:2016-08-02          | w= 48 | flows=   41899 | nodes=  11471 | BPP= 169.7 | mal= 0.24% | dG=[0.43,0.44,0.18,0.37] | dMax=0.48
+  train:2016-07-28         | w= 96 | flows=   47994 | nodes=  12241 | BPP= 183.8 | mal= 0.89% | dG=[0.40,0.43,0.17,0.43] | dMax=0.51
+  train:2016-07-29         | w= 96 | flows=   46558 | nodes=  12183 | BPP= 184.6 | mal= 0.27% | dG=[0.35,0.37,0.16,0.39] | dMax=0.44
+  val:2016-07-30           | w= 96 | flows=   39961 | nodes=  11211 | BPP= 176.1 | mal= 0.67% | dG=[0.41,0.41,0.19,0.42] | dMax=0.50
+
+--- PART B: Overall Natural Test Performance (3-seed mean ± std) ---
+Method                     |         Macro-F1 |           Mal-F1 |           PR-AUC |              FPR |          DisAcc |           WCorr
+MalMoE                     |  0.9663 ± 0.0287 |  0.9332 ± 0.0569 |  0.9946 ± 0.0001 |  0.0011 ± 0.0010 |             N/A |             N/A
+ResMLP_AllFeats            |  0.9981 ± 0.0010 |  0.9963 ± 0.0019 |  0.9990 ± 0.0014 |  0.0000 ± 0.0000 |             N/A |             N/A
+Calibrated_Uniform_Fusion  |  0.9955 ± 0.0014 |  0.9911 ± 0.0028 |  0.9994 ± 0.0002 |  0.0001 ± 0.0000 | 0.9462 ± 0.0208 | 0.7115 ± 0.0132
+Evidence_MLP_Router        |  0.9937 ± 0.0026 |  0.9874 ± 0.0051 |  0.9977 ± 0.0028 |  0.0001 ± 0.0000 | 0.9182 ± 0.0404 | 0.9152 ± 0.0416
+Calibrated_Shift_Only      |  0.9944 ± 0.0018 |  0.9890 ± 0.0035 |  0.9993 ± 0.0002 |  0.0001 ± 0.0000 | 0.9349 ± 0.0231 | 0.7086 ± 0.0231
+SENSE_MoE                  |  0.9982 ± 0.0010 |  0.9964 ± 0.0020 |  0.9998 ± 0.0001 |  0.0000 ± 0.0000 | 0.9823 ± 0.0047 | 0.8560 ± 0.0363
+Oracle_Router              |  0.9999 ± 0.0000 |  0.9998 ± 0.0001 |  1.0000 ± 0.0000 |  0.0000 ± 0.0000 | 1.0000 ± 0.0000 | 1.0000 ± 0.0000
+
+  Individual Calibrated Experts (Overall Test):
+    Flow   | MacroF1=0.9406 ± 0.0294 | MalF1=0.8821 ± 0.0583 | PRAUC=0.9562 ± 0.0050 | FPR=0.0017 ± 0.0011
+    Phys   | MacroF1=0.9931 ± 0.0023 | MalF1=0.9863 ± 0.0046 | PRAUC=0.9966 ± 0.0040 | FPR=0.0001 ± 0.0000
+    Rel    | MacroF1=0.9735 ± 0.0039 | MalF1=0.9475 ± 0.0077 | PRAUC=0.9943 ± 0.0016 | FPR=0.0008 ± 0.0002
+    Topo   | MacroF1=0.9976 ± 0.0008 | MalF1=0.9952 ± 0.0017 | PRAUC=0.9998 ± 0.0002 | FPR=0.0001 ± 0.0000
+
+  Paired Differences on Overall Macro-F1 (A - B, in F1 points):
+    SENSE_MoE                 - MalMoE                   :  +3.189 ± 2.912 pts | W/L=3/0 | per-seed=[1.65, 7.27, 0.65]
+    SENSE_MoE                 - ResMLP_AllFeats          :  +0.007 ± 0.187 pts | W/L=2/1 | per-seed=[-0.24, 0.21, 0.04]
+    SENSE_MoE                 - Calibrated_Uniform_Fusion:  +0.269 ± 0.192 pts | W/L=3/0 | per-seed=[0.09, 0.54, 0.18]
+    SENSE_MoE                 - Evidence_MLP_Router      :  +0.454 ± 0.335 pts | W/L=3/0 | per-seed=[0.07, 0.89, 0.41]
+    SENSE_MoE                 - Calibrated_Shift_Only    :  +0.376 ± 0.205 pts | W/L=3/0 | per-seed=[0.25, 0.67, 0.21]
+    Calibrated_Shift_Only     - Calibrated_Uniform_Fusion:  -0.107 ± 0.056 pts | W/L=0/3 | per-seed=[-0.16, -0.13, -0.03]
+    Calibrated_Shift_Only     - Evidence_MLP_Router      :  +0.078 ± 0.183 pts | W/L=2/1 | per-seed=[-0.18, 0.22, 0.19]
+    Evidence_MLP_Router       - Calibrated_Uniform_Fusion:  -0.185 ± 0.153 pts | W/L=1/2 | per-seed=[0.02, -0.35, -0.22]
+
+--- PART B: Pre-Defined Chronological Time Blocks (Macro-F1, 3-seed mean ± std) ---
+  2016-07-31_H00-11            [OK     ] w=48 mal=   7086 | MalMoE=0.9788 | ResMLP_=0.9929 | Calibra=0.9745 | Evidenc=0.9760 | Calibra=0.9728 | SENSE_M=0.9909 | Oracle_=0.9996
+  2016-07-31_H12-23            [OK     ] w=48 mal=  47558 | MalMoE=0.9987 | ResMLP_=1.0000 | Calibra=1.0000 | Evidenc=0.9998 | Calibra=0.9997 | SENSE_M=0.9999 | Oracle_=1.0000
+  2016-08-01_H00-11            [OK     ] w=47 mal=   7094 | MalMoE=0.9846 | ResMLP_=0.9973 | Calibra=0.9961 | Evidenc=0.9955 | Calibra=0.9946 | SENSE_M=0.9966 | Oracle_=0.9996
+  2016-08-01_H12-23            [OK     ] w=48 mal=   4334 | MalMoE=0.8206 | ResMLP_=0.9880 | Calibra=0.9788 | Evidenc=0.9388 | Calibra=0.9731 | SENSE_M=0.9975 | Oracle_=1.0000
+  2016-08-02_H00-11            [OK     ] w=48 mal=   7089 | MalMoE=0.9356 | ResMLP_=0.9983 | Calibra=0.9962 | Evidenc=0.9966 | Calibra=0.9940 | SENSE_M=0.9962 | Oracle_=0.9996
+
+--- PART C: Routing Robustness by Natural Drift Bucket (part_c_drift_buckets_valbundle) ---
+  Thresholds (strictly Train/Val, no Test leakage): Low < 1.0795 <= Med < 2.7048 <= High
+  [Low ] wins=229, flows= 9,349,329, mal=  31,543 (0.34%)
+    MalMoE                     | F1=0.9701 ± 0.0197 | OracGap=-0.0296 ± 0.0196 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.9957 ± 0.0023 | OracGap=-0.0040 ± 0.0023 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.9897 ± 0.0033 | OracGap=-0.0101 ± 0.0032 | DisAcc=0.9413 ± 0.0222 | WCorr=0.7087 ± 0.0138 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.9854 ± 0.0062 | OracGap=-0.0144 ± 0.0061 | DisAcc=0.9116 ± 0.0430 | WCorr=0.9089 ± 0.0440 W=[0.0022, 0.9289, 0.0008, 0.0681]
+    Calibrated_Shift_Only      | F1=0.9881 ± 0.0042 | OracGap=-0.0116 ± 0.0042 | DisAcc=0.9344 ± 0.0248 | WCorr=0.7018 ± 0.0179 W=[0.2292, 0.2272, 0.3087, 0.2349]
+    SENSE_MoE                  | F1=0.9964 ± 0.0022 | OracGap=-0.0033 ± 0.0022 | DisAcc=0.9837 ± 0.0048 | WCorr=0.8526 ± 0.0328 W=[0.1037, 0.2136, 0.2401, 0.4426]
+    Oracle_Router              | F1=0.9997 ± 0.0001 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1656, 0.267, 0.0, 0.5675]
+  [Med ] wins=  9, flows=   459,336, mal=  41,618 (9.06%)
+    MalMoE                     | F1=0.9980 ± 0.0013 | OracGap=-0.0020 ± 0.0013 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=1.0000 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=1.0000 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=0.9991 ± 0.0003 | WCorr=0.7410 ± 0.0032 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.9999 ± 0.0000 | OracGap=-0.0001 ± 0.0000 | DisAcc=0.9940 ± 0.0021 | WCorr=0.9870 ± 0.0065 W=[0.0025, 0.7062, 0.0025, 0.2888]
+    Calibrated_Shift_Only      | F1=0.9994 ± 0.0001 | OracGap=-0.0006 ± 0.0001 | DisAcc=0.9372 ± 0.0437 | WCorr=0.7537 ± 0.0423 W=[0.2058, 0.1965, 0.5029, 0.0948]
+    SENSE_MoE                  | F1=0.9997 ± 0.0002 | OracGap=-0.0003 ± 0.0002 | DisAcc=0.9683 ± 0.0335 | WCorr=0.8835 ± 0.0616 W=[0.108, 0.2171, 0.4561, 0.2188]
+    Oracle_Router              | F1=1.0000 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1388, 0.2319, 0.0, 0.6293]
+  [High] wins=  1, flows=   178,842, mal=       0 (0.00%)
+    MalMoE                     | F1=0.4903 ± 0.0103 | OracGap=-0.5097 ± 0.0103 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.8333 ± 0.2357 | OracGap=-0.1667 ± 0.2357 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.8333 ± 0.2357 | OracGap=-0.1667 ± 0.2357 | DisAcc=0.9996 ± 0.0005 | WCorr=0.7248 ± 0.0169 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.6667 ± 0.2357 | OracGap=-0.3333 ± 0.2357 | DisAcc=0.9712 ± 0.0209 | WCorr=0.9661 ± 0.0258 W=[0.0005, 0.0084, 0.0139, 0.977]
+    Calibrated_Shift_Only      | F1=0.5000 ± 0.0000 | OracGap=-0.5000 ± 0.0000 | DisAcc=0.6390 ± 0.2492 | WCorr=0.6265 ± 0.2240 W=[0.0548, 0.0494, 0.8903, 0.0066]
+    SENSE_MoE                  | F1=0.5000 ± 0.0000 | OracGap=-0.5000 ± 0.0000 | DisAcc=0.6520 ± 0.2457 | WCorr=0.6625 ± 0.2272 W=[0.0341, 0.0634, 0.885, 0.0174]
+    Oracle_Router              | F1=1.0000 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.0812, 0.0971, 0.0, 0.8217]
+
+--- PART C: Routing Robustness by Natural Drift Bucket (part_c_drift_buckets_trainval) ---
+  Thresholds (strictly Train/Val, no Test leakage): Low < 0.4121 <= Med < 0.6456 <= High
+  [Low ] wins=103, flows= 4,348,631, mal=   6,133 (0.14%)
+    MalMoE                     | F1=0.9606 ± 0.0144 | OracGap=-0.0388 ± 0.0142 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.9857 ± 0.0088 | OracGap=-0.0136 ± 0.0090 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.9799 ± 0.0194 | OracGap=-0.0195 ± 0.0195 | DisAcc=0.9606 ± 0.0380 | WCorr=0.7162 ± 0.0197 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.9485 ± 0.0476 | OracGap=-0.0509 ± 0.0476 | DisAcc=0.9016 ± 0.0809 | WCorr=0.8935 ± 0.0794 W=[0.0022, 0.9331, 0.0007, 0.064]
+    Calibrated_Shift_Only      | F1=0.9785 ± 0.0202 | OracGap=-0.0209 ± 0.0203 | DisAcc=0.9583 ± 0.0398 | WCorr=0.7110 ± 0.0203 W=[0.235, 0.2309, 0.2902, 0.2439]
+    SENSE_MoE                  | F1=0.9946 ± 0.0012 | OracGap=-0.0048 ± 0.0010 | DisAcc=0.9902 ± 0.0011 | WCorr=0.8561 ± 0.0271 W=[0.1052, 0.2145, 0.2239, 0.4564]
+    Oracle_Router              | F1=0.9993 ± 0.0002 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1674, 0.268, 0.0, 0.5646]
+  [Med ] wins=108, flows= 4,282,034, mal=   1,252 (0.03%)
+    MalMoE                     | F1=0.7837 ± 0.1196 | OracGap=-0.2138 ± 0.1182 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.9671 ± 0.0168 | OracGap=-0.0305 ± 0.0154 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.8709 ± 0.0151 | OracGap=-0.1266 ± 0.0155 | DisAcc=0.9094 ± 0.0198 | WCorr=0.6964 ± 0.0094 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.8936 ± 0.0276 | OracGap=-0.1040 ± 0.0290 | DisAcc=0.9159 ± 0.0530 | WCorr=0.9210 ± 0.0410 W=[0.0022, 0.9278, 0.0008, 0.0692]
+    Calibrated_Shift_Only      | F1=0.8689 ± 0.0258 | OracGap=-0.1287 ± 0.0254 | DisAcc=0.9096 ± 0.0122 | WCorr=0.6914 ± 0.0204 W=[0.2229, 0.223, 0.3152, 0.2389]
+    SENSE_MoE                  | F1=0.9495 ± 0.0414 | OracGap=-0.0481 ± 0.0420 | DisAcc=0.9766 ± 0.0143 | WCorr=0.8504 ± 0.0451 W=[0.1006, 0.2087, 0.2433, 0.4474]
+    Oracle_Router              | F1=0.9976 ± 0.0014 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1651, 0.2664, 0.0, 0.5685]
+  [High] wins= 28, flows= 1,356,842, mal=  65,776 (4.85%)
+    MalMoE                     | F1=0.9738 ± 0.0253 | OracGap=-0.0262 ± 0.0253 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.9999 ± 0.0001 | OracGap=-0.0001 ± 0.0001 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.9998 ± 0.0000 | OracGap=-0.0002 ± 0.0000 | DisAcc=0.9861 ± 0.0070 | WCorr=0.7317 ± 0.0058 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.9997 ± 0.0001 | OracGap=-0.0003 ± 0.0001 | DisAcc=0.9825 ± 0.0077 | WCorr=0.9755 ± 0.0123 W=[0.0022, 0.813, 0.0018, 0.1829]
+    Calibrated_Shift_Only      | F1=0.9988 ± 0.0003 | OracGap=-0.0012 ± 0.0002 | DisAcc=0.9148 ± 0.0453 | WCorr=0.7305 ± 0.0492 W=[0.2183, 0.2141, 0.4343, 0.1333]
+    SENSE_MoE                  | F1=0.9995 ± 0.0001 | OracGap=-0.0004 ± 0.0001 | DisAcc=0.9657 ± 0.0272 | WCorr=0.8620 ± 0.0655 W=[0.1093, 0.2243, 0.3801, 0.2862]
+    Oracle_Router              | F1=1.0000 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1495, 0.2478, 0.0, 0.6027]
+===============================================================================================
+DATASET: litnet2020_realworld | Seeds available: [42, 100, 202]
+===============================================================================================
+
+--- PART A: Natural Graph Drift Observation ---
+Split    | Wins |   Flows/30s | Nodes/30s |     BPP |    Mal% |             Mean dG [F,P,R,T] |   dMax(mean/p90/max)
+train    |  111 |    161238.8 |   50166.9 |   195.6 |   7.07% |         [0.89,0.88,0.43,0.85] | 1.02/1.73/4.86
+val      |   13 |    239952.7 |   93469.9 |    89.8 |   0.50% |         [1.25,1.16,0.36,1.21] | 1.32/1.72/1.75
+test     |   37 |    380236.6 |  179354.6 |   167.8 |   7.82% |         [1.16,1.14,0.61,1.53] | 1.66/3.15/3.22
+
+  Chronological Period Breakdown:
+  test:2020-01-30 12h      | w= 13 | flows=  310209 | nodes=  64783 | BPP= 238.1 | mal= 1.11% | dG=[0.65,0.59,0.43,0.92] | dMax=0.97
+  test:2020-01-30 20h      | w= 13 | flows=  433595 | nodes= 394866 | BPP=  68.5 | mal=19.80% | dG=[1.75,1.81,0.77,2.85] | dMax=2.85
+  test:2020-01-31 15h      | w= 11 | flows=  399937 | nodes=  60063 | BPP= 201.9 | mal= 1.58% | dG=[1.07,1.00,0.62,0.69] | dMax=1.07
+  train:2019-03-06 21h     | w= 11 | flows=   57284 | nodes=  11420 | BPP= 168.7 | mal=15.08% | dG=[1.73,1.60,0.93,0.85] | dMax=1.73
+  train:2019-10-02 07h     | w= 13 | flows=  359448 | nodes=  94303 | BPP= 195.9 | mal= 0.02% | dG=[0.58,0.62,0.30,0.72] | dMax=0.81
+  train:2019-11-15 05h     | w= 13 | flows=  102099 | nodes=  54222 | BPP= 151.1 | mal= 0.03% | dG=[0.57,0.58,0.34,0.56] | dMax=0.66
+  train:2019-11-29 05h     | w=  1 | flows=    1478 | nodes=     80 | BPP= 910.4 | mal= 0.00% | dG=[2.66,3.19,1.51,4.86] | dMax=4.86
+  train:2019-12-03 02h     | w= 42 | flows=  141550 | nodes=  49394 | BPP= 181.1 | mal=14.47% | dG=[0.97,0.94,0.38,0.95] | dMax=1.03
+  train:2020-01-06 02h     | w= 18 | flows=   67320 | nodes=  33570 | BPP= 205.7 | mal= 0.03% | dG=[0.74,0.76,0.31,0.69] | dMax=0.80
+  train:2020-01-16 09h     | w= 13 | flows=  316071 | nodes=  64093 | BPP= 240.4 | mal= 0.79% | dG=[0.63,0.60,0.43,0.91] | dMax=0.96
+  val:2020-01-25 03h       | w= 13 | flows=  239953 | nodes=  93470 | BPP=  89.8 | mal= 0.50% | dG=[1.25,1.16,0.36,1.21] | dMax=1.32
+
+--- PART B: Overall Natural Test Performance (3-seed mean ± std) ---
+Method                     |         Macro-F1 |           Mal-F1 |           PR-AUC |              FPR |          DisAcc |           WCorr
+MalMoE                     |  0.4724 ± 0.0008 |  0.0000 ± 0.0000 |  0.0804 ± 0.0155 |  0.0074 ± 0.0031 |             N/A |             N/A
+ResMLP_AllFeats            |  0.4741 ± 0.0001 |  0.0000 ± 0.0000 |  0.0705 ± 0.0185 |  0.0006 ± 0.0004 |             N/A |             N/A
+Calibrated_Uniform_Fusion  |  0.4742 ± 0.0000 |  0.0000 ± 0.0000 |  0.0599 ± 0.0039 |  0.0000 ± 0.0000 | 0.9996 ± 0.0003 | 0.7491 ± 0.0004
+Evidence_MLP_Router        |  0.4739 ± 0.0002 |  0.0000 ± 0.0000 |  0.0851 ± 0.0098 |  0.0014 ± 0.0007 | 0.8665 ± 0.1044 | 0.8624 ± 0.1051
+Calibrated_Shift_Only      |  0.4733 ± 0.0013 |  0.0000 ± 0.0000 |  0.0593 ± 0.0040 |  0.0037 ± 0.0052 | 0.8600 ± 0.1919 | 0.6084 ± 0.1364
+SENSE_MoE                  |  0.4734 ± 0.0012 |  0.0000 ± 0.0000 |  0.0589 ± 0.0033 |  0.0035 ± 0.0046 | 0.8697 ± 0.1712 | 0.7201 ± 0.1323
+Oracle_Router              |  0.4743 ± 0.0001 |  0.0001 ± 0.0001 |  0.7577 ± 0.2132 |  0.0000 ± 0.0000 | 1.0000 ± 0.0000 | 1.0000 ± 0.0000
+
+  Individual Calibrated Experts (Overall Test):
+    Flow   | MacroF1=0.4737 ± 0.0004 | MalF1=0.0000 ± 0.0000 | PRAUC=0.0727 ± 0.0153 | FPR=0.0022 ± 0.0015
+    Phys   | MacroF1=0.4742 ± 0.0000 | MalF1=0.0000 ± 0.0000 | PRAUC=0.0895 ± 0.0224 | FPR=0.0002 ± 0.0001
+    Rel    | MacroF1=0.4726 ± 0.0016 | MalF1=0.0000 ± 0.0000 | PRAUC=0.0658 ± 0.0018 | FPR=0.0066 ± 0.0062
+    Topo   | MacroF1=0.4722 ± 0.0016 | MalF1=0.0001 ± 0.0001 | PRAUC=0.0663 ± 0.0012 | FPR=0.0084 ± 0.0067
+
+  Paired Differences on Overall Macro-F1 (A - B, in F1 points):
+    SENSE_MoE                 - MalMoE                   :  +0.099 ± 0.073 pts | W/L=3/0 | per-seed=[0.02, 0.08, 0.2]
+    SENSE_MoE                 - ResMLP_AllFeats          :  -0.072 ± 0.124 pts | W/L=2/1 | per-seed=[-0.25, 0.02, 0.01]
+    SENSE_MoE                 - Calibrated_Uniform_Fusion:  -0.087 ± 0.116 pts | W/L=0/2 | per-seed=[-0.25, -0.01, 0.0]
+    SENSE_MoE                 - Evidence_MLP_Router      :  -0.052 ± 0.132 pts | W/L=2/1 | per-seed=[-0.24, 0.05, 0.03]
+    SENSE_MoE                 - Calibrated_Shift_Only    :  +0.007 ± 0.014 pts | W/L=1/1 | per-seed=[0.03, -0.0, 0.0]
+    Calibrated_Shift_Only     - Calibrated_Uniform_Fusion:  -0.094 ± 0.130 pts | W/L=0/2 | per-seed=[-0.28, -0.0, 0.0]
+    Calibrated_Shift_Only     - Evidence_MLP_Router      :  -0.059 ± 0.146 pts | W/L=2/1 | per-seed=[-0.26, 0.05, 0.03]
+    Evidence_MLP_Router       - Calibrated_Uniform_Fusion:  -0.034 ± 0.018 pts | W/L=0/3 | per-seed=[-0.01, -0.06, -0.03]
+
+--- PART B: Pre-Defined Chronological Time Blocks (Macro-F1, 3-seed mean ± std) ---
+  Ep1_2020-01-30_12h_LAND      [OK     ] w=13 mal=  52417 | MalMoE=0.4967 | ResMLP_=0.4964 | Calibra=0.4967 | Evidenc=0.4963 | Calibra=0.4967 | SENSE_M=0.4966 | Oracle_=0.4984
+  Ep2_2020-01-30_20h_RedWorm   [OK     ] w=13 mal=1255678 | MalMoE=0.4373 | ResMLP_=0.4373 | Calibra=0.4373 | Evidenc=0.4368 | Calibra=0.4346 | SENSE_M=0.4350 | Oracle_=0.4373
+  Ep3_2020-01-31_15h_ICMP_Smurf [OK     ] w=11 mal=  70985 | MalMoE=0.4904 | ResMLP_=0.4958 | Calibra=0.4959 | Evidenc=0.4959 | Calibra=0.4959 | SENSE_M=0.4959 | Oracle_=0.4959
+
+--- PART C: Routing Robustness by Natural Drift Bucket (part_c_drift_buckets_valbundle) ---
+  Thresholds (strictly Train/Val, no Test leakage): Low < 1.4706 <= Med < 2.0259 <= High
+  [Low ] wins= 26, flows= 8,446,781, mal= 124,337 (1.47%)
+    MalMoE                     | F1=0.4934 ± 0.0012 | OracGap=-0.0035 ± 0.0007 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.4961 ± 0.0001 | OracGap=-0.0009 ± 0.0009 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.4963 ± 0.0000 | OracGap=-0.0007 ± 0.0008 | DisAcc=0.9995 ± 0.0003 | WCorr=0.7489 ± 0.0004 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.4961 ± 0.0002 | OracGap=-0.0009 ± 0.0006 | DisAcc=0.8863 ± 0.1319 | WCorr=0.8858 ± 0.1322 W=[0.0002, 0.3092, 0.2244, 0.4659]
+    Calibrated_Shift_Only      | F1=0.4963 ± 0.0000 | OracGap=-0.0007 ± 0.0008 | DisAcc=0.9986 ± 0.0010 | WCorr=0.7150 ± 0.0203 W=[0.2046, 0.2264, 0.3464, 0.2228]
+    SENSE_MoE                  | F1=0.4962 ± 0.0001 | OracGap=-0.0008 ± 0.0007 | DisAcc=0.9853 ± 0.0199 | WCorr=0.8548 ± 0.0245 W=[0.1765, 0.2227, 0.4164, 0.1844]
+    Oracle_Router              | F1=0.4970 ± 0.0008 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.2152, 0.114, 0.152, 0.5188]
+  [Med ] 0 windows
+  [High] wins= 11, flows= 5,621,975, mal=1,254,743 (22.32%)
+    MalMoE                     | F1=0.4372 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.4372 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.4372 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=0.7494 ± 0.0008 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.4366 ± 0.0007 | OracGap=-0.0006 ± 0.0007 | DisAcc=0.6366 ± 0.4079 | WCorr=0.6258 ± 0.4160 W=[0.0, 0.3098, 0.6823, 0.0097]
+    Calibrated_Shift_Only      | F1=0.4345 ± 0.0037 | OracGap=-0.0027 ± 0.0037 | DisAcc=0.7152 ± 0.3581 | WCorr=0.3993 ± 0.2471 W=[0.1408, 0.1239, 0.7127, 0.0229]
+    SENSE_MoE                  | F1=0.4348 ± 0.0032 | OracGap=-0.0024 ± 0.0032 | DisAcc=0.7238 ± 0.2902 | WCorr=0.4395 ± 0.2781 W=[0.083, 0.0689, 0.8422, 0.0058]
+    Oracle_Router              | F1=0.4372 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1053, 0.23, 0.0801, 0.5846]
+
+--- PART C: Routing Robustness by Natural Drift Bucket (part_c_drift_buckets_trainval) ---
+  Thresholds (strictly Train/Val, no Test leakage): Low < 0.9403 <= Med < 1.6134 <= High
+  [Low ] wins=  5, flows= 1,534,806, mal=  27,482 (1.79%)
+    MalMoE                     | F1=0.4955 ± 0.0000 | OracGap=-0.0018 ± 0.0023 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.4953 ± 0.0002 | OracGap=-0.0020 ± 0.0025 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.4955 ± 0.0000 | OracGap=-0.0018 ± 0.0023 | DisAcc=0.9948 ± 0.0059 | WCorr=0.7454 ± 0.0022 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.4952 ± 0.0003 | OracGap=-0.0021 ± 0.0021 | DisAcc=0.8935 ± 0.1056 | WCorr=0.8914 ± 0.1046 W=[0.0003, 0.3201, 0.1724, 0.507]
+    Calibrated_Shift_Only      | F1=0.4955 ± 0.0000 | OracGap=-0.0018 ± 0.0023 | DisAcc=0.9936 ± 0.0056 | WCorr=0.7473 ± 0.0266 W=[0.2514, 0.2707, 0.3258, 0.1524]
+    SENSE_MoE                  | F1=0.4954 ± 0.0001 | OracGap=-0.0019 ± 0.0022 | DisAcc=0.9728 ± 0.0288 | WCorr=0.8514 ± 0.0321 W=[0.2385, 0.2903, 0.3661, 0.1052]
+    Oracle_Router              | F1=0.4973 ± 0.0023 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.2164, 0.1402, 0.0897, 0.5537]
+  [Med ] wins= 21, flows= 6,911,975, mal=  96,855 (1.40%)
+    MalMoE                     | F1=0.4930 ± 0.0015 | OracGap=-0.0038 ± 0.0012 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.4962 ± 0.0001 | OracGap=-0.0006 ± 0.0004 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.4965 ± 0.0000 | OracGap=-0.0004 ± 0.0004 | DisAcc=0.9998 ± 0.0002 | WCorr=0.7493 ± 0.0003 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.4963 ± 0.0002 | OracGap=-0.0006 ± 0.0002 | DisAcc=0.8801 ± 0.1422 | WCorr=0.8796 ± 0.1425 W=[0.0002, 0.3066, 0.2368, 0.4561]
+    Calibrated_Shift_Only      | F1=0.4965 ± 0.0000 | OracGap=-0.0004 ± 0.0004 | DisAcc=0.9990 ± 0.0011 | WCorr=0.7126 ± 0.0222 W=[0.1935, 0.2159, 0.3514, 0.2395]
+    SENSE_MoE                  | F1=0.4964 ± 0.0001 | OracGap=-0.0004 ± 0.0003 | DisAcc=0.9868 ± 0.0184 | WCorr=0.8554 ± 0.0268 W=[0.1617, 0.2066, 0.4284, 0.2032]
+    Oracle_Router              | F1=0.4968 ± 0.0004 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.2149, 0.1078, 0.1668, 0.5105]
+  [High] wins= 11, flows= 5,621,975, mal=1,254,743 (22.32%)
+    MalMoE                     | F1=0.4372 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=N/A | WCorr=N/A
+    ResMLP_AllFeats            | F1=0.4372 ± 0.0000 | OracGap=-0.0000 ± 0.0000 | DisAcc=N/A | WCorr=N/A
+    Calibrated_Uniform_Fusion  | F1=0.4372 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=0.7494 ± 0.0008 W=[0.25, 0.25, 0.25, 0.25]
+    Evidence_MLP_Router        | F1=0.4366 ± 0.0007 | OracGap=-0.0006 ± 0.0007 | DisAcc=0.6366 ± 0.4079 | WCorr=0.6258 ± 0.4160 W=[0.0, 0.3098, 0.6823, 0.0097]
+    Calibrated_Shift_Only      | F1=0.4345 ± 0.0037 | OracGap=-0.0027 ± 0.0037 | DisAcc=0.7152 ± 0.3581 | WCorr=0.3993 ± 0.2471 W=[0.1408, 0.1239, 0.7127, 0.0229]
+    SENSE_MoE                  | F1=0.4348 ± 0.0032 | OracGap=-0.0024 ± 0.0032 | DisAcc=0.7238 ± 0.2902 | WCorr=0.4395 ± 0.2781 W=[0.083, 0.0689, 0.8422, 0.0058]
+    Oracle_Router              | F1=0.4372 ± 0.0000 | OracGap=0.0000 ± 0.0000 | DisAcc=1.0000 ± 0.0000 | WCorr=1.0000 ± 0.0000 W=[0.1053, 0.23, 0.0801, 0.5846]
+
+Saved 3-seed master summary to /mnt/sda/ubuntu/lkx/papers/paper_con2/results/supplementary/exp8_realworld_temporal/exp8_summary_3seed.json

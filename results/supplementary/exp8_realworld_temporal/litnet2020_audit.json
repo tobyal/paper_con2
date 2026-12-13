@@ -1,0 +1,4053 @@
+{
+  "dataset": "LITNET-2020 (ALLinONE.zip / allFlows.csv)",
+  "total_rows": 39603674,
+  "unique_flow_tuples": 35165854,
+  "exact_duplicate_rows": 4437820,
+  "exact_duplicate_pct": 11.2056,
+  "label_conflict_unique_flows": 0,
+  "attack_a_counts": {
+    "0": 36423860,
+    "1": 3179814
+  },
+  "attack_t_counts": {
+    "none": 36423860,
+    "tcp_w32_w": 24291,
+    "udp_0": 477,
+    "http_f": 22959,
+    "icmp_smf": 118958,
+    "icmp_f": 23256,
+    "tcp_land": 52417,
+    "udp_reaper_w": 1176,
+    "tcp_red_w": 1255702,
+    "tcp_syn_f": 1580016,
+    "tcp_udp_win_p": 6232,
+    "smtp_b": 747,
+    "udp_f": 93583
+  },
+  "n_continuous_episodes_gap10m": 412,
+  "episodes": [
+    {
+      "episode": 0,
+      "start_utc": "2019-03-06 21:13:00",
+      "end_utc": "2019-03-06 21:18:00",
+      "duration_min": 6,
+      "n_flows": 630124,
+      "n_mal": 93583,
+      "mal_rate": 0.14852
+    },
+    {
+      "episode": 1,
+      "start_utc": "2019-10-02 07:48:00",
+      "end_utc": "2019-10-02 07:54:00",
+      "duration_min": 7,
+      "n_flows": 4673030,
+      "n_mal": 1176,
+      "mal_rate": 0.00025
+    },
+    {
+      "episode": 2,
+      "start_utc": "2019-11-15 05:08:00",
+      "end_utc": "2019-11-15 05:14:00",
+      "duration_min": 7,
+      "n_flows": 1327447,
+      "n_mal": 477,
+      "mal_rate": 0.00036
+    },
+    {
+      "episode": 3,
+      "start_utc": "2019-11-18 14:20:00",
+      "end_utc": "2019-11-18 14:31:00",
+      "duration_min": 12,
+      "n_flows": 421,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 4,
+      "start_utc": "2019-11-18 16:26:00",
+      "end_utc": "2019-11-18 16:26:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 5,
+      "start_utc": "2019-11-18 16:42:00",
+      "end_utc": "2019-11-18 16:42:00",
+      "duration_min": 1,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 6,
+      "start_utc": "2019-11-18 17:40:00",
+      "end_utc": "2019-11-18 17:40:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 7,
+      "start_utc": "2019-11-18 20:09:00",
+      "end_utc": "2019-11-18 20:10:00",
+      "duration_min": 2,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 8,
+      "start_utc": "2019-11-18 20:38:00",
+      "end_utc": "2019-11-18 20:38:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 9,
+      "start_utc": "2019-11-19 07:35:00",
+      "end_utc": "2019-11-19 07:35:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 10,
+      "start_utc": "2019-11-19 09:22:00",
+      "end_utc": "2019-11-19 09:22:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 11,
+      "start_utc": "2019-11-19 12:10:00",
+      "end_utc": "2019-11-19 12:10:00",
+      "duration_min": 1,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 12,
+      "start_utc": "2019-11-19 14:21:00",
+      "end_utc": "2019-11-19 14:21:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 13,
+      "start_utc": "2019-11-20 03:08:00",
+      "end_utc": "2019-11-20 03:08:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 14,
+      "start_utc": "2019-11-20 07:26:00",
+      "end_utc": "2019-11-20 07:26:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 15,
+      "start_utc": "2019-11-20 08:05:00",
+      "end_utc": "2019-11-20 08:05:00",
+      "duration_min": 1,
+      "n_flows": 36,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 16,
+      "start_utc": "2019-11-20 11:00:00",
+      "end_utc": "2019-11-20 11:00:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 17,
+      "start_utc": "2019-11-20 14:10:00",
+      "end_utc": "2019-11-20 14:15:00",
+      "duration_min": 6,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 18,
+      "start_utc": "2019-11-20 17:34:00",
+      "end_utc": "2019-11-20 17:34:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 19,
+      "start_utc": "2019-11-20 20:01:00",
+      "end_utc": "2019-11-20 20:01:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 20,
+      "start_utc": "2019-11-21 13:13:00",
+      "end_utc": "2019-11-21 13:13:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 21,
+      "start_utc": "2019-11-21 16:35:00",
+      "end_utc": "2019-11-21 16:35:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 22,
+      "start_utc": "2019-11-21 18:22:00",
+      "end_utc": "2019-11-21 18:24:00",
+      "duration_min": 3,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 23,
+      "start_utc": "2019-11-21 20:33:00",
+      "end_utc": "2019-11-21 20:33:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 24,
+      "start_utc": "2019-11-21 21:21:00",
+      "end_utc": "2019-11-21 21:21:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 25,
+      "start_utc": "2019-11-22 11:34:00",
+      "end_utc": "2019-11-22 11:34:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 26,
+      "start_utc": "2019-11-22 13:19:00",
+      "end_utc": "2019-11-22 13:20:00",
+      "duration_min": 2,
+      "n_flows": 60,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 27,
+      "start_utc": "2019-11-22 14:23:00",
+      "end_utc": "2019-11-22 14:23:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 28,
+      "start_utc": "2019-11-22 18:01:00",
+      "end_utc": "2019-11-22 18:01:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 29,
+      "start_utc": "2019-11-22 19:37:00",
+      "end_utc": "2019-11-22 19:37:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 30,
+      "start_utc": "2019-11-22 22:43:00",
+      "end_utc": "2019-11-22 22:43:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 31,
+      "start_utc": "2019-11-22 22:59:00",
+      "end_utc": "2019-11-22 22:59:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 32,
+      "start_utc": "2019-11-23 01:42:00",
+      "end_utc": "2019-11-23 01:46:00",
+      "duration_min": 5,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 33,
+      "start_utc": "2019-11-23 02:47:00",
+      "end_utc": "2019-11-23 02:47:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 34,
+      "start_utc": "2019-11-23 05:33:00",
+      "end_utc": "2019-11-23 05:33:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 35,
+      "start_utc": "2019-11-23 10:23:00",
+      "end_utc": "2019-11-23 10:23:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 36,
+      "start_utc": "2019-11-23 14:55:00",
+      "end_utc": "2019-11-23 14:55:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 37,
+      "start_utc": "2019-11-23 15:26:00",
+      "end_utc": "2019-11-23 15:26:00",
+      "duration_min": 1,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 38,
+      "start_utc": "2019-11-23 20:29:00",
+      "end_utc": "2019-11-23 20:29:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 39,
+      "start_utc": "2019-11-24 05:37:00",
+      "end_utc": "2019-11-24 05:37:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 40,
+      "start_utc": "2019-11-24 09:02:00",
+      "end_utc": "2019-11-24 09:02:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 41,
+      "start_utc": "2019-11-24 15:33:00",
+      "end_utc": "2019-11-24 15:33:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 42,
+      "start_utc": "2019-11-24 16:52:00",
+      "end_utc": "2019-11-24 16:52:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 43,
+      "start_utc": "2019-11-24 17:53:00",
+      "end_utc": "2019-11-24 17:53:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 44,
+      "start_utc": "2019-11-24 21:56:00",
+      "end_utc": "2019-11-24 21:56:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 45,
+      "start_utc": "2019-11-25 01:24:00",
+      "end_utc": "2019-11-25 01:26:00",
+      "duration_min": 3,
+      "n_flows": 33,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 46,
+      "start_utc": "2019-11-25 04:06:00",
+      "end_utc": "2019-11-25 04:06:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 47,
+      "start_utc": "2019-11-25 08:51:00",
+      "end_utc": "2019-11-25 08:51:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 48,
+      "start_utc": "2019-11-25 13:43:00",
+      "end_utc": "2019-11-25 13:54:00",
+      "duration_min": 12,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 49,
+      "start_utc": "2019-11-25 14:16:00",
+      "end_utc": "2019-11-25 14:16:00",
+      "duration_min": 1,
+      "n_flows": 34,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 50,
+      "start_utc": "2019-11-25 14:40:00",
+      "end_utc": "2019-11-25 14:40:00",
+      "duration_min": 1,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 51,
+      "start_utc": "2019-11-25 15:34:00",
+      "end_utc": "2019-11-25 15:34:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 52,
+      "start_utc": "2019-11-25 20:19:00",
+      "end_utc": "2019-11-25 20:19:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 53,
+      "start_utc": "2019-11-26 01:58:00",
+      "end_utc": "2019-11-26 01:58:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 54,
+      "start_utc": "2019-11-26 02:46:00",
+      "end_utc": "2019-11-26 02:46:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 55,
+      "start_utc": "2019-11-26 05:32:00",
+      "end_utc": "2019-11-26 05:32:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 56,
+      "start_utc": "2019-11-26 06:42:00",
+      "end_utc": "2019-11-26 06:42:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 57,
+      "start_utc": "2019-11-26 09:55:00",
+      "end_utc": "2019-11-26 09:55:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 58,
+      "start_utc": "2019-11-26 10:16:00",
+      "end_utc": "2019-11-26 10:16:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 59,
+      "start_utc": "2019-11-26 12:59:00",
+      "end_utc": "2019-11-26 12:59:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 60,
+      "start_utc": "2019-11-26 13:50:00",
+      "end_utc": "2019-11-26 13:50:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 61,
+      "start_utc": "2019-11-26 14:27:00",
+      "end_utc": "2019-11-26 14:27:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 62,
+      "start_utc": "2019-11-26 15:05:00",
+      "end_utc": "2019-11-26 15:05:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 63,
+      "start_utc": "2019-11-26 16:11:00",
+      "end_utc": "2019-11-26 16:24:00",
+      "duration_min": 14,
+      "n_flows": 33,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 64,
+      "start_utc": "2019-11-26 18:26:00",
+      "end_utc": "2019-11-26 18:26:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 65,
+      "start_utc": "2019-11-27 00:13:00",
+      "end_utc": "2019-11-27 00:13:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 66,
+      "start_utc": "2019-11-27 04:08:00",
+      "end_utc": "2019-11-27 04:08:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 67,
+      "start_utc": "2019-11-27 05:06:00",
+      "end_utc": "2019-11-27 05:06:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 68,
+      "start_utc": "2019-11-27 06:32:00",
+      "end_utc": "2019-11-27 06:32:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 69,
+      "start_utc": "2019-11-27 07:07:00",
+      "end_utc": "2019-11-27 07:07:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 70,
+      "start_utc": "2019-11-27 07:44:00",
+      "end_utc": "2019-11-27 07:44:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 71,
+      "start_utc": "2019-11-27 08:15:00",
+      "end_utc": "2019-11-27 08:15:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 72,
+      "start_utc": "2019-11-27 10:51:00",
+      "end_utc": "2019-11-27 10:51:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 73,
+      "start_utc": "2019-11-27 11:36:00",
+      "end_utc": "2019-11-27 11:36:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 74,
+      "start_utc": "2019-11-27 13:54:00",
+      "end_utc": "2019-11-27 13:54:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 75,
+      "start_utc": "2019-11-27 17:52:00",
+      "end_utc": "2019-11-27 17:52:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 76,
+      "start_utc": "2019-11-27 18:43:00",
+      "end_utc": "2019-11-27 18:43:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 77,
+      "start_utc": "2019-11-27 19:35:00",
+      "end_utc": "2019-11-27 19:35:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 78,
+      "start_utc": "2019-11-28 03:03:00",
+      "end_utc": "2019-11-28 03:03:00",
+      "duration_min": 1,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 79,
+      "start_utc": "2019-11-28 04:22:00",
+      "end_utc": "2019-11-28 04:22:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 80,
+      "start_utc": "2019-11-28 05:37:00",
+      "end_utc": "2019-11-28 05:37:00",
+      "duration_min": 1,
+      "n_flows": 22,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 81,
+      "start_utc": "2019-11-28 07:40:00",
+      "end_utc": "2019-11-28 07:40:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 82,
+      "start_utc": "2019-11-28 09:37:00",
+      "end_utc": "2019-11-28 09:40:00",
+      "duration_min": 4,
+      "n_flows": 34,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 83,
+      "start_utc": "2019-11-28 11:57:00",
+      "end_utc": "2019-11-28 11:57:00",
+      "duration_min": 1,
+      "n_flows": 124,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 84,
+      "start_utc": "2019-11-28 12:30:00",
+      "end_utc": "2019-11-28 12:30:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 85,
+      "start_utc": "2019-11-28 15:50:00",
+      "end_utc": "2019-11-28 15:50:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 86,
+      "start_utc": "2019-11-28 16:11:00",
+      "end_utc": "2019-11-28 16:11:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 87,
+      "start_utc": "2019-11-28 16:28:00",
+      "end_utc": "2019-11-28 16:28:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 88,
+      "start_utc": "2019-11-28 16:46:00",
+      "end_utc": "2019-11-28 16:46:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 89,
+      "start_utc": "2019-11-28 19:03:00",
+      "end_utc": "2019-11-28 19:03:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 90,
+      "start_utc": "2019-11-28 19:24:00",
+      "end_utc": "2019-11-28 19:24:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 91,
+      "start_utc": "2019-11-28 23:17:00",
+      "end_utc": "2019-11-28 23:17:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 92,
+      "start_utc": "2019-11-29 02:31:00",
+      "end_utc": "2019-11-29 02:31:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 93,
+      "start_utc": "2019-11-29 04:11:00",
+      "end_utc": "2019-11-29 04:11:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 94,
+      "start_utc": "2019-11-29 05:43:00",
+      "end_utc": "2019-11-29 05:45:00",
+      "duration_min": 3,
+      "n_flows": 1836,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 95,
+      "start_utc": "2019-11-29 08:10:00",
+      "end_utc": "2019-11-29 08:13:00",
+      "duration_min": 4,
+      "n_flows": 36,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 96,
+      "start_utc": "2019-11-29 08:28:00",
+      "end_utc": "2019-11-29 08:28:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 97,
+      "start_utc": "2019-11-29 11:25:00",
+      "end_utc": "2019-11-29 11:35:00",
+      "duration_min": 11,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 98,
+      "start_utc": "2019-11-29 12:06:00",
+      "end_utc": "2019-11-29 12:12:00",
+      "duration_min": 7,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 99,
+      "start_utc": "2019-11-29 13:07:00",
+      "end_utc": "2019-11-29 13:07:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 100,
+      "start_utc": "2019-11-29 14:12:00",
+      "end_utc": "2019-11-29 14:12:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 101,
+      "start_utc": "2019-11-29 14:38:00",
+      "end_utc": "2019-11-29 14:38:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 102,
+      "start_utc": "2019-11-29 15:27:00",
+      "end_utc": "2019-11-29 15:27:00",
+      "duration_min": 1,
+      "n_flows": 22,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 103,
+      "start_utc": "2019-11-29 15:51:00",
+      "end_utc": "2019-11-29 15:51:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 104,
+      "start_utc": "2019-11-29 16:36:00",
+      "end_utc": "2019-11-29 16:36:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 105,
+      "start_utc": "2019-11-29 17:08:00",
+      "end_utc": "2019-11-29 17:08:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 106,
+      "start_utc": "2019-11-29 18:14:00",
+      "end_utc": "2019-11-29 18:14:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 107,
+      "start_utc": "2019-11-29 18:47:00",
+      "end_utc": "2019-11-29 18:47:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 108,
+      "start_utc": "2019-11-29 20:18:00",
+      "end_utc": "2019-11-29 20:20:00",
+      "duration_min": 3,
+      "n_flows": 89,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 109,
+      "start_utc": "2019-11-29 20:49:00",
+      "end_utc": "2019-11-29 20:49:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 110,
+      "start_utc": "2019-11-29 23:26:00",
+      "end_utc": "2019-11-29 23:26:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 111,
+      "start_utc": "2019-11-30 00:15:00",
+      "end_utc": "2019-11-30 00:15:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 112,
+      "start_utc": "2019-11-30 01:02:00",
+      "end_utc": "2019-11-30 01:02:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 113,
+      "start_utc": "2019-11-30 01:18:00",
+      "end_utc": "2019-11-30 01:18:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 114,
+      "start_utc": "2019-11-30 03:04:00",
+      "end_utc": "2019-11-30 03:04:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 115,
+      "start_utc": "2019-11-30 03:33:00",
+      "end_utc": "2019-11-30 03:33:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 116,
+      "start_utc": "2019-11-30 05:57:00",
+      "end_utc": "2019-11-30 05:57:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 117,
+      "start_utc": "2019-11-30 06:16:00",
+      "end_utc": "2019-11-30 06:16:00",
+      "duration_min": 1,
+      "n_flows": 22,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 118,
+      "start_utc": "2019-11-30 07:20:00",
+      "end_utc": "2019-11-30 07:20:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 119,
+      "start_utc": "2019-11-30 07:35:00",
+      "end_utc": "2019-11-30 07:35:00",
+      "duration_min": 1,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 120,
+      "start_utc": "2019-11-30 08:12:00",
+      "end_utc": "2019-11-30 08:12:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 121,
+      "start_utc": "2019-11-30 09:16:00",
+      "end_utc": "2019-11-30 09:16:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 122,
+      "start_utc": "2019-11-30 09:29:00",
+      "end_utc": "2019-11-30 09:29:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 123,
+      "start_utc": "2019-11-30 10:16:00",
+      "end_utc": "2019-11-30 10:16:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 124,
+      "start_utc": "2019-11-30 10:27:00",
+      "end_utc": "2019-11-30 10:27:00",
+      "duration_min": 1,
+      "n_flows": 88,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 125,
+      "start_utc": "2019-11-30 11:33:00",
+      "end_utc": "2019-11-30 11:33:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 126,
+      "start_utc": "2019-11-30 12:55:00",
+      "end_utc": "2019-11-30 12:55:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 127,
+      "start_utc": "2019-11-30 13:44:00",
+      "end_utc": "2019-11-30 13:59:00",
+      "duration_min": 16,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 128,
+      "start_utc": "2019-11-30 15:43:00",
+      "end_utc": "2019-11-30 15:43:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 129,
+      "start_utc": "2019-11-30 16:38:00",
+      "end_utc": "2019-11-30 16:38:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 130,
+      "start_utc": "2019-11-30 16:58:00",
+      "end_utc": "2019-11-30 16:58:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 131,
+      "start_utc": "2019-11-30 17:27:00",
+      "end_utc": "2019-11-30 17:27:00",
+      "duration_min": 1,
+      "n_flows": 117,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 132,
+      "start_utc": "2019-11-30 18:29:00",
+      "end_utc": "2019-11-30 18:29:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 133,
+      "start_utc": "2019-11-30 19:11:00",
+      "end_utc": "2019-11-30 19:11:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 134,
+      "start_utc": "2019-11-30 19:47:00",
+      "end_utc": "2019-11-30 19:47:00",
+      "duration_min": 1,
+      "n_flows": 36,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 135,
+      "start_utc": "2019-11-30 20:37:00",
+      "end_utc": "2019-11-30 20:37:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 136,
+      "start_utc": "2019-11-30 22:53:00",
+      "end_utc": "2019-11-30 22:53:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 137,
+      "start_utc": "2019-11-30 23:27:00",
+      "end_utc": "2019-11-30 23:27:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 138,
+      "start_utc": "2019-12-01 04:28:00",
+      "end_utc": "2019-12-01 04:28:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 139,
+      "start_utc": "2019-12-01 05:33:00",
+      "end_utc": "2019-12-01 05:33:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 140,
+      "start_utc": "2019-12-01 06:32:00",
+      "end_utc": "2019-12-01 06:32:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 141,
+      "start_utc": "2019-12-01 07:05:00",
+      "end_utc": "2019-12-01 07:08:00",
+      "duration_min": 4,
+      "n_flows": 413,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 142,
+      "start_utc": "2019-12-01 08:33:00",
+      "end_utc": "2019-12-01 08:33:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 143,
+      "start_utc": "2019-12-01 09:26:00",
+      "end_utc": "2019-12-01 09:30:00",
+      "duration_min": 5,
+      "n_flows": 129,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 144,
+      "start_utc": "2019-12-01 09:41:00",
+      "end_utc": "2019-12-01 10:15:00",
+      "duration_min": 35,
+      "n_flows": 151,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 145,
+      "start_utc": "2019-12-01 11:15:00",
+      "end_utc": "2019-12-01 11:15:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 146,
+      "start_utc": "2019-12-01 11:50:00",
+      "end_utc": "2019-12-01 11:50:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 147,
+      "start_utc": "2019-12-01 12:29:00",
+      "end_utc": "2019-12-01 12:29:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 148,
+      "start_utc": "2019-12-01 15:04:00",
+      "end_utc": "2019-12-01 15:06:00",
+      "duration_min": 3,
+      "n_flows": 22,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 149,
+      "start_utc": "2019-12-01 15:24:00",
+      "end_utc": "2019-12-01 15:24:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 150,
+      "start_utc": "2019-12-01 16:25:00",
+      "end_utc": "2019-12-01 16:25:00",
+      "duration_min": 1,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 151,
+      "start_utc": "2019-12-01 17:17:00",
+      "end_utc": "2019-12-01 17:20:00",
+      "duration_min": 4,
+      "n_flows": 36,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 152,
+      "start_utc": "2019-12-01 17:32:00",
+      "end_utc": "2019-12-01 17:33:00",
+      "duration_min": 2,
+      "n_flows": 91,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 153,
+      "start_utc": "2019-12-01 18:38:00",
+      "end_utc": "2019-12-01 18:38:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 154,
+      "start_utc": "2019-12-01 18:59:00",
+      "end_utc": "2019-12-01 19:36:00",
+      "duration_min": 38,
+      "n_flows": 152,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 155,
+      "start_utc": "2019-12-01 19:48:00",
+      "end_utc": "2019-12-01 20:01:00",
+      "duration_min": 14,
+      "n_flows": 60,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 156,
+      "start_utc": "2019-12-01 20:22:00",
+      "end_utc": "2019-12-01 20:30:00",
+      "duration_min": 9,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 157,
+      "start_utc": "2019-12-01 20:46:00",
+      "end_utc": "2019-12-01 20:46:00",
+      "duration_min": 1,
+      "n_flows": 92,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 158,
+      "start_utc": "2019-12-01 21:12:00",
+      "end_utc": "2019-12-01 21:21:00",
+      "duration_min": 10,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 159,
+      "start_utc": "2019-12-01 21:34:00",
+      "end_utc": "2019-12-01 21:59:00",
+      "duration_min": 26,
+      "n_flows": 82,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 160,
+      "start_utc": "2019-12-01 22:16:00",
+      "end_utc": "2019-12-01 22:28:00",
+      "duration_min": 13,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 161,
+      "start_utc": "2019-12-01 22:55:00",
+      "end_utc": "2019-12-01 22:58:00",
+      "duration_min": 4,
+      "n_flows": 23,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 162,
+      "start_utc": "2019-12-01 23:24:00",
+      "end_utc": "2019-12-01 23:24:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 163,
+      "start_utc": "2019-12-01 23:36:00",
+      "end_utc": "2019-12-01 23:36:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 164,
+      "start_utc": "2019-12-02 00:33:00",
+      "end_utc": "2019-12-02 00:33:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 165,
+      "start_utc": "2019-12-02 00:51:00",
+      "end_utc": "2019-12-02 00:59:00",
+      "duration_min": 9,
+      "n_flows": 72,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 166,
+      "start_utc": "2019-12-02 01:25:00",
+      "end_utc": "2019-12-02 01:25:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 167,
+      "start_utc": "2019-12-02 01:53:00",
+      "end_utc": "2019-12-02 02:05:00",
+      "duration_min": 13,
+      "n_flows": 59,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 168,
+      "start_utc": "2019-12-02 02:30:00",
+      "end_utc": "2019-12-02 02:33:00",
+      "duration_min": 4,
+      "n_flows": 33,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 169,
+      "start_utc": "2019-12-02 03:01:00",
+      "end_utc": "2019-12-02 03:01:00",
+      "duration_min": 1,
+      "n_flows": 209,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 170,
+      "start_utc": "2019-12-02 03:14:00",
+      "end_utc": "2019-12-02 03:14:00",
+      "duration_min": 1,
+      "n_flows": 11,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 171,
+      "start_utc": "2019-12-02 03:25:00",
+      "end_utc": "2019-12-02 03:53:00",
+      "duration_min": 29,
+      "n_flows": 91,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 172,
+      "start_utc": "2019-12-02 04:07:00",
+      "end_utc": "2019-12-02 04:22:00",
+      "duration_min": 16,
+      "n_flows": 213,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 173,
+      "start_utc": "2019-12-02 04:33:00",
+      "end_utc": "2019-12-02 04:33:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 174,
+      "start_utc": "2019-12-02 04:46:00",
+      "end_utc": "2019-12-02 04:46:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 175,
+      "start_utc": "2019-12-02 05:01:00",
+      "end_utc": "2019-12-02 05:01:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 176,
+      "start_utc": "2019-12-02 05:12:00",
+      "end_utc": "2019-12-02 05:12:00",
+      "duration_min": 1,
+      "n_flows": 12,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 177,
+      "start_utc": "2019-12-02 05:34:00",
+      "end_utc": "2019-12-02 05:44:00",
+      "duration_min": 11,
+      "n_flows": 24,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 178,
+      "start_utc": "2019-12-02 05:56:00",
+      "end_utc": "2019-12-02 06:06:00",
+      "duration_min": 11,
+      "n_flows": 34,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 179,
+      "start_utc": "2019-12-02 06:21:00",
+      "end_utc": "2019-12-02 06:34:00",
+      "duration_min": 14,
+      "n_flows": 91,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 180,
+      "start_utc": "2019-12-02 07:07:00",
+      "end_utc": "2019-12-02 07:20:00",
+      "duration_min": 14,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 181,
+      "start_utc": "2019-12-02 07:42:00",
+      "end_utc": "2019-12-02 09:01:00",
+      "duration_min": 80,
+      "n_flows": 357,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 182,
+      "start_utc": "2019-12-02 09:15:00",
+      "end_utc": "2019-12-02 09:37:00",
+      "duration_min": 23,
+      "n_flows": 114,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 183,
+      "start_utc": "2019-12-02 09:50:00",
+      "end_utc": "2019-12-02 10:17:00",
+      "duration_min": 28,
+      "n_flows": 682,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 184,
+      "start_utc": "2019-12-02 10:50:00",
+      "end_utc": "2019-12-02 11:11:00",
+      "duration_min": 22,
+      "n_flows": 69,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 185,
+      "start_utc": "2019-12-02 11:23:00",
+      "end_utc": "2019-12-02 12:16:00",
+      "duration_min": 54,
+      "n_flows": 966,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 186,
+      "start_utc": "2019-12-02 12:34:00",
+      "end_utc": "2019-12-02 12:42:00",
+      "duration_min": 9,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 187,
+      "start_utc": "2019-12-02 13:02:00",
+      "end_utc": "2019-12-02 14:06:00",
+      "duration_min": 65,
+      "n_flows": 329,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 188,
+      "start_utc": "2019-12-02 14:24:00",
+      "end_utc": "2019-12-02 14:46:00",
+      "duration_min": 23,
+      "n_flows": 111,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 189,
+      "start_utc": "2019-12-02 15:02:00",
+      "end_utc": "2019-12-02 15:46:00",
+      "duration_min": 45,
+      "n_flows": 430,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 190,
+      "start_utc": "2019-12-02 15:59:00",
+      "end_utc": "2019-12-02 17:41:00",
+      "duration_min": 103,
+      "n_flows": 729,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 191,
+      "start_utc": "2019-12-02 17:52:00",
+      "end_utc": "2019-12-03 02:56:00",
+      "duration_min": 545,
+      "n_flows": 6001565,
+      "n_mal": 1580016,
+      "mal_rate": 0.26327
+    },
+    {
+      "episode": 192,
+      "start_utc": "2019-12-09 22:14:00",
+      "end_utc": "2019-12-09 22:15:00",
+      "duration_min": 2,
+      "n_flows": 175,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 193,
+      "start_utc": "2019-12-10 09:23:00",
+      "end_utc": "2019-12-10 09:23:00",
+      "duration_min": 1,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 194,
+      "start_utc": "2019-12-11 11:39:00",
+      "end_utc": "2019-12-11 11:39:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 195,
+      "start_utc": "2019-12-11 15:29:00",
+      "end_utc": "2019-12-11 15:29:00",
+      "duration_min": 1,
+      "n_flows": 110,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 196,
+      "start_utc": "2019-12-13 08:20:00",
+      "end_utc": "2019-12-13 08:20:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 197,
+      "start_utc": "2019-12-15 02:13:00",
+      "end_utc": "2019-12-15 02:14:00",
+      "duration_min": 2,
+      "n_flows": 50,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 198,
+      "start_utc": "2019-12-15 16:38:00",
+      "end_utc": "2019-12-15 16:38:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 199,
+      "start_utc": "2019-12-15 22:11:00",
+      "end_utc": "2019-12-15 22:11:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 200,
+      "start_utc": "2019-12-16 11:31:00",
+      "end_utc": "2019-12-16 11:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 201,
+      "start_utc": "2019-12-16 18:06:00",
+      "end_utc": "2019-12-16 18:06:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 202,
+      "start_utc": "2019-12-17 03:01:00",
+      "end_utc": "2019-12-17 03:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 203,
+      "start_utc": "2019-12-18 10:16:00",
+      "end_utc": "2019-12-18 10:16:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 204,
+      "start_utc": "2019-12-18 12:57:00",
+      "end_utc": "2019-12-18 12:57:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 205,
+      "start_utc": "2019-12-19 03:20:00",
+      "end_utc": "2019-12-19 03:20:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 206,
+      "start_utc": "2019-12-19 06:22:00",
+      "end_utc": "2019-12-19 06:22:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 207,
+      "start_utc": "2019-12-19 07:49:00",
+      "end_utc": "2019-12-19 07:49:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 208,
+      "start_utc": "2019-12-19 12:39:00",
+      "end_utc": "2019-12-19 12:39:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 209,
+      "start_utc": "2019-12-19 19:23:00",
+      "end_utc": "2019-12-19 19:23:00",
+      "duration_min": 1,
+      "n_flows": 25,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 210,
+      "start_utc": "2019-12-19 21:49:00",
+      "end_utc": "2019-12-19 21:49:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 211,
+      "start_utc": "2019-12-20 12:02:00",
+      "end_utc": "2019-12-20 12:02:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 212,
+      "start_utc": "2019-12-20 12:58:00",
+      "end_utc": "2019-12-20 12:58:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 213,
+      "start_utc": "2019-12-20 14:29:00",
+      "end_utc": "2019-12-20 14:29:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 214,
+      "start_utc": "2019-12-20 23:25:00",
+      "end_utc": "2019-12-20 23:25:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 215,
+      "start_utc": "2019-12-22 00:25:00",
+      "end_utc": "2019-12-22 00:25:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 216,
+      "start_utc": "2019-12-22 11:54:00",
+      "end_utc": "2019-12-22 11:54:00",
+      "duration_min": 1,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 217,
+      "start_utc": "2019-12-22 23:49:00",
+      "end_utc": "2019-12-22 23:54:00",
+      "duration_min": 6,
+      "n_flows": 55,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 218,
+      "start_utc": "2019-12-23 09:13:00",
+      "end_utc": "2019-12-23 09:13:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 219,
+      "start_utc": "2019-12-23 10:50:00",
+      "end_utc": "2019-12-23 10:50:00",
+      "duration_min": 1,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 220,
+      "start_utc": "2019-12-23 12:08:00",
+      "end_utc": "2019-12-23 12:08:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 221,
+      "start_utc": "2019-12-23 16:42:00",
+      "end_utc": "2019-12-23 16:42:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 222,
+      "start_utc": "2019-12-23 17:13:00",
+      "end_utc": "2019-12-23 17:13:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 223,
+      "start_utc": "2019-12-23 17:55:00",
+      "end_utc": "2019-12-23 17:55:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 224,
+      "start_utc": "2019-12-23 21:08:00",
+      "end_utc": "2019-12-23 21:08:00",
+      "duration_min": 1,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 225,
+      "start_utc": "2019-12-24 01:34:00",
+      "end_utc": "2019-12-24 01:34:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 226,
+      "start_utc": "2019-12-24 10:07:00",
+      "end_utc": "2019-12-24 10:07:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 227,
+      "start_utc": "2019-12-24 22:07:00",
+      "end_utc": "2019-12-24 22:07:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 228,
+      "start_utc": "2019-12-25 04:01:00",
+      "end_utc": "2019-12-25 04:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 229,
+      "start_utc": "2019-12-26 05:54:00",
+      "end_utc": "2019-12-26 05:54:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 230,
+      "start_utc": "2019-12-26 06:59:00",
+      "end_utc": "2019-12-26 06:59:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 231,
+      "start_utc": "2019-12-27 04:24:00",
+      "end_utc": "2019-12-27 04:24:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 232,
+      "start_utc": "2019-12-27 06:33:00",
+      "end_utc": "2019-12-27 06:33:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 233,
+      "start_utc": "2019-12-27 09:03:00",
+      "end_utc": "2019-12-27 09:03:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 234,
+      "start_utc": "2019-12-27 12:48:00",
+      "end_utc": "2019-12-27 12:48:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 235,
+      "start_utc": "2019-12-27 15:42:00",
+      "end_utc": "2019-12-27 15:42:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 236,
+      "start_utc": "2019-12-27 16:04:00",
+      "end_utc": "2019-12-27 16:05:00",
+      "duration_min": 2,
+      "n_flows": 120,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 237,
+      "start_utc": "2019-12-27 17:57:00",
+      "end_utc": "2019-12-27 17:57:00",
+      "duration_min": 1,
+      "n_flows": 30,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 238,
+      "start_utc": "2019-12-28 02:54:00",
+      "end_utc": "2019-12-28 02:54:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 239,
+      "start_utc": "2019-12-28 10:05:00",
+      "end_utc": "2019-12-28 10:05:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 240,
+      "start_utc": "2019-12-28 18:19:00",
+      "end_utc": "2019-12-28 18:20:00",
+      "duration_min": 2,
+      "n_flows": 20,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 241,
+      "start_utc": "2019-12-29 08:36:00",
+      "end_utc": "2019-12-29 08:36:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 242,
+      "start_utc": "2019-12-29 16:46:00",
+      "end_utc": "2019-12-29 16:46:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 243,
+      "start_utc": "2019-12-29 18:23:00",
+      "end_utc": "2019-12-29 18:23:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 244,
+      "start_utc": "2019-12-29 21:36:00",
+      "end_utc": "2019-12-29 21:37:00",
+      "duration_min": 2,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 245,
+      "start_utc": "2019-12-30 02:55:00",
+      "end_utc": "2019-12-30 02:55:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 246,
+      "start_utc": "2019-12-30 09:30:00",
+      "end_utc": "2019-12-30 09:30:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 247,
+      "start_utc": "2019-12-30 10:19:00",
+      "end_utc": "2019-12-30 10:19:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 248,
+      "start_utc": "2019-12-30 12:59:00",
+      "end_utc": "2019-12-30 12:59:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 249,
+      "start_utc": "2019-12-30 13:20:00",
+      "end_utc": "2019-12-30 13:20:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 250,
+      "start_utc": "2019-12-30 13:31:00",
+      "end_utc": "2019-12-30 13:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 251,
+      "start_utc": "2019-12-30 14:18:00",
+      "end_utc": "2019-12-30 14:18:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 252,
+      "start_utc": "2019-12-30 14:35:00",
+      "end_utc": "2019-12-30 14:35:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 253,
+      "start_utc": "2019-12-30 16:00:00",
+      "end_utc": "2019-12-30 16:00:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 254,
+      "start_utc": "2019-12-30 22:34:00",
+      "end_utc": "2019-12-30 22:34:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 255,
+      "start_utc": "2019-12-31 02:01:00",
+      "end_utc": "2019-12-31 02:01:00",
+      "duration_min": 1,
+      "n_flows": 40,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 256,
+      "start_utc": "2019-12-31 03:01:00",
+      "end_utc": "2019-12-31 03:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 257,
+      "start_utc": "2019-12-31 03:31:00",
+      "end_utc": "2019-12-31 03:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 258,
+      "start_utc": "2019-12-31 05:32:00",
+      "end_utc": "2019-12-31 05:32:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 259,
+      "start_utc": "2019-12-31 07:06:00",
+      "end_utc": "2019-12-31 07:06:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 260,
+      "start_utc": "2019-12-31 08:36:00",
+      "end_utc": "2019-12-31 08:36:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 261,
+      "start_utc": "2019-12-31 09:37:00",
+      "end_utc": "2019-12-31 09:37:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 262,
+      "start_utc": "2019-12-31 10:10:00",
+      "end_utc": "2019-12-31 10:10:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 263,
+      "start_utc": "2019-12-31 11:26:00",
+      "end_utc": "2019-12-31 11:26:00",
+      "duration_min": 1,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 264,
+      "start_utc": "2019-12-31 14:25:00",
+      "end_utc": "2019-12-31 14:25:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 265,
+      "start_utc": "2019-12-31 16:22:00",
+      "end_utc": "2019-12-31 16:22:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 266,
+      "start_utc": "2020-01-01 00:11:00",
+      "end_utc": "2020-01-01 00:11:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 267,
+      "start_utc": "2020-01-01 04:01:00",
+      "end_utc": "2020-01-01 04:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 268,
+      "start_utc": "2020-01-01 04:43:00",
+      "end_utc": "2020-01-01 04:43:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 269,
+      "start_utc": "2020-01-01 05:32:00",
+      "end_utc": "2020-01-01 05:32:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 270,
+      "start_utc": "2020-01-01 06:01:00",
+      "end_utc": "2020-01-01 06:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 271,
+      "start_utc": "2020-01-01 15:53:00",
+      "end_utc": "2020-01-01 16:02:00",
+      "duration_min": 10,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 272,
+      "start_utc": "2020-01-01 16:21:00",
+      "end_utc": "2020-01-01 16:21:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 273,
+      "start_utc": "2020-01-01 19:37:00",
+      "end_utc": "2020-01-01 19:37:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 274,
+      "start_utc": "2020-01-01 20:29:00",
+      "end_utc": "2020-01-01 20:34:00",
+      "duration_min": 6,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 275,
+      "start_utc": "2020-01-01 21:16:00",
+      "end_utc": "2020-01-01 21:16:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 276,
+      "start_utc": "2020-01-02 02:33:00",
+      "end_utc": "2020-01-02 02:33:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 277,
+      "start_utc": "2020-01-02 04:04:00",
+      "end_utc": "2020-01-02 04:04:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 278,
+      "start_utc": "2020-01-02 06:01:00",
+      "end_utc": "2020-01-02 06:06:00",
+      "duration_min": 6,
+      "n_flows": 140,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 279,
+      "start_utc": "2020-01-02 07:03:00",
+      "end_utc": "2020-01-02 07:03:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 280,
+      "start_utc": "2020-01-02 07:14:00",
+      "end_utc": "2020-01-02 07:22:00",
+      "duration_min": 9,
+      "n_flows": 150,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 281,
+      "start_utc": "2020-01-02 07:46:00",
+      "end_utc": "2020-01-02 07:46:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 282,
+      "start_utc": "2020-01-02 08:03:00",
+      "end_utc": "2020-01-02 08:03:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 283,
+      "start_utc": "2020-01-02 08:14:00",
+      "end_utc": "2020-01-02 08:14:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 284,
+      "start_utc": "2020-01-02 08:46:00",
+      "end_utc": "2020-01-02 08:46:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 285,
+      "start_utc": "2020-01-02 09:12:00",
+      "end_utc": "2020-01-02 09:12:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 286,
+      "start_utc": "2020-01-02 09:29:00",
+      "end_utc": "2020-01-02 09:29:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 287,
+      "start_utc": "2020-01-02 09:58:00",
+      "end_utc": "2020-01-02 10:19:00",
+      "duration_min": 22,
+      "n_flows": 85,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 288,
+      "start_utc": "2020-01-02 11:38:00",
+      "end_utc": "2020-01-02 11:40:00",
+      "duration_min": 3,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 289,
+      "start_utc": "2020-01-02 12:45:00",
+      "end_utc": "2020-01-02 12:45:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 290,
+      "start_utc": "2020-01-02 13:31:00",
+      "end_utc": "2020-01-02 13:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 291,
+      "start_utc": "2020-01-02 14:05:00",
+      "end_utc": "2020-01-02 14:05:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 292,
+      "start_utc": "2020-01-02 14:24:00",
+      "end_utc": "2020-01-02 14:31:00",
+      "duration_min": 8,
+      "n_flows": 50,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 293,
+      "start_utc": "2020-01-02 15:08:00",
+      "end_utc": "2020-01-02 15:08:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 294,
+      "start_utc": "2020-01-02 15:43:00",
+      "end_utc": "2020-01-02 15:43:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 295,
+      "start_utc": "2020-01-02 15:54:00",
+      "end_utc": "2020-01-02 15:54:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 296,
+      "start_utc": "2020-01-02 16:33:00",
+      "end_utc": "2020-01-02 16:33:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 297,
+      "start_utc": "2020-01-02 17:59:00",
+      "end_utc": "2020-01-02 17:59:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 298,
+      "start_utc": "2020-01-02 19:50:00",
+      "end_utc": "2020-01-02 19:50:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 299,
+      "start_utc": "2020-01-02 20:14:00",
+      "end_utc": "2020-01-02 20:14:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 300,
+      "start_utc": "2020-01-02 20:31:00",
+      "end_utc": "2020-01-02 20:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 301,
+      "start_utc": "2020-01-02 20:46:00",
+      "end_utc": "2020-01-02 20:56:00",
+      "duration_min": 11,
+      "n_flows": 30,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 302,
+      "start_utc": "2020-01-02 22:36:00",
+      "end_utc": "2020-01-02 22:36:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 303,
+      "start_utc": "2020-01-02 23:56:00",
+      "end_utc": "2020-01-02 23:56:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 304,
+      "start_utc": "2020-01-03 00:56:00",
+      "end_utc": "2020-01-03 00:56:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 305,
+      "start_utc": "2020-01-03 01:49:00",
+      "end_utc": "2020-01-03 01:49:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 306,
+      "start_utc": "2020-01-03 03:17:00",
+      "end_utc": "2020-01-03 03:25:00",
+      "duration_min": 9,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 307,
+      "start_utc": "2020-01-03 04:01:00",
+      "end_utc": "2020-01-03 04:12:00",
+      "duration_min": 12,
+      "n_flows": 30,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 308,
+      "start_utc": "2020-01-03 05:49:00",
+      "end_utc": "2020-01-03 05:49:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 309,
+      "start_utc": "2020-01-03 06:24:00",
+      "end_utc": "2020-01-03 06:24:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 310,
+      "start_utc": "2020-01-03 06:45:00",
+      "end_utc": "2020-01-03 06:45:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 311,
+      "start_utc": "2020-01-03 07:20:00",
+      "end_utc": "2020-01-03 07:20:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 312,
+      "start_utc": "2020-01-03 08:13:00",
+      "end_utc": "2020-01-03 08:16:00",
+      "duration_min": 4,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 313,
+      "start_utc": "2020-01-03 08:31:00",
+      "end_utc": "2020-01-03 08:31:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 314,
+      "start_utc": "2020-01-03 08:50:00",
+      "end_utc": "2020-01-03 09:09:00",
+      "duration_min": 20,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 315,
+      "start_utc": "2020-01-03 09:58:00",
+      "end_utc": "2020-01-03 10:04:00",
+      "duration_min": 7,
+      "n_flows": 30,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 316,
+      "start_utc": "2020-01-03 10:22:00",
+      "end_utc": "2020-01-03 10:22:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 317,
+      "start_utc": "2020-01-03 10:43:00",
+      "end_utc": "2020-01-03 10:43:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 318,
+      "start_utc": "2020-01-03 11:40:00",
+      "end_utc": "2020-01-03 11:40:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 319,
+      "start_utc": "2020-01-03 11:55:00",
+      "end_utc": "2020-01-03 12:18:00",
+      "duration_min": 24,
+      "n_flows": 25,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 320,
+      "start_utc": "2020-01-03 13:14:00",
+      "end_utc": "2020-01-03 13:14:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 321,
+      "start_utc": "2020-01-03 13:41:00",
+      "end_utc": "2020-01-03 13:42:00",
+      "duration_min": 2,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 322,
+      "start_utc": "2020-01-03 14:04:00",
+      "end_utc": "2020-01-03 14:04:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 323,
+      "start_utc": "2020-01-03 14:37:00",
+      "end_utc": "2020-01-03 14:37:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 324,
+      "start_utc": "2020-01-03 14:53:00",
+      "end_utc": "2020-01-03 15:46:00",
+      "duration_min": 54,
+      "n_flows": 945,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 325,
+      "start_utc": "2020-01-03 15:58:00",
+      "end_utc": "2020-01-03 16:05:00",
+      "duration_min": 8,
+      "n_flows": 115,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 326,
+      "start_utc": "2020-01-03 16:39:00",
+      "end_utc": "2020-01-03 16:39:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 327,
+      "start_utc": "2020-01-03 17:09:00",
+      "end_utc": "2020-01-03 17:09:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 328,
+      "start_utc": "2020-01-03 17:42:00",
+      "end_utc": "2020-01-03 17:44:00",
+      "duration_min": 3,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 329,
+      "start_utc": "2020-01-03 17:58:00",
+      "end_utc": "2020-01-03 17:58:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 330,
+      "start_utc": "2020-01-03 18:09:00",
+      "end_utc": "2020-01-03 18:16:00",
+      "duration_min": 8,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 331,
+      "start_utc": "2020-01-03 18:30:00",
+      "end_utc": "2020-01-03 18:30:00",
+      "duration_min": 1,
+      "n_flows": 60,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 332,
+      "start_utc": "2020-01-03 19:01:00",
+      "end_utc": "2020-01-03 19:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 333,
+      "start_utc": "2020-01-03 19:52:00",
+      "end_utc": "2020-01-03 20:06:00",
+      "duration_min": 15,
+      "n_flows": 395,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 334,
+      "start_utc": "2020-01-03 20:30:00",
+      "end_utc": "2020-01-03 20:37:00",
+      "duration_min": 8,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 335,
+      "start_utc": "2020-01-03 21:12:00",
+      "end_utc": "2020-01-03 21:12:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 336,
+      "start_utc": "2020-01-03 21:44:00",
+      "end_utc": "2020-01-03 21:44:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 337,
+      "start_utc": "2020-01-03 22:02:00",
+      "end_utc": "2020-01-03 22:02:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 338,
+      "start_utc": "2020-01-04 00:29:00",
+      "end_utc": "2020-01-04 00:29:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 339,
+      "start_utc": "2020-01-04 01:58:00",
+      "end_utc": "2020-01-04 02:02:00",
+      "duration_min": 5,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 340,
+      "start_utc": "2020-01-04 02:40:00",
+      "end_utc": "2020-01-04 02:57:00",
+      "duration_min": 18,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 341,
+      "start_utc": "2020-01-04 03:45:00",
+      "end_utc": "2020-01-04 03:45:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 342,
+      "start_utc": "2020-01-04 04:01:00",
+      "end_utc": "2020-01-04 04:07:00",
+      "duration_min": 7,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 343,
+      "start_utc": "2020-01-04 04:19:00",
+      "end_utc": "2020-01-04 04:19:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 344,
+      "start_utc": "2020-01-04 04:57:00",
+      "end_utc": "2020-01-04 05:00:00",
+      "duration_min": 4,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 345,
+      "start_utc": "2020-01-04 05:13:00",
+      "end_utc": "2020-01-04 05:13:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 346,
+      "start_utc": "2020-01-04 06:08:00",
+      "end_utc": "2020-01-04 06:20:00",
+      "duration_min": 13,
+      "n_flows": 20,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 347,
+      "start_utc": "2020-01-04 06:53:00",
+      "end_utc": "2020-01-04 06:53:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 348,
+      "start_utc": "2020-01-04 07:24:00",
+      "end_utc": "2020-01-04 07:31:00",
+      "duration_min": 8,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 349,
+      "start_utc": "2020-01-04 08:07:00",
+      "end_utc": "2020-01-04 08:07:00",
+      "duration_min": 1,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 350,
+      "start_utc": "2020-01-04 08:35:00",
+      "end_utc": "2020-01-04 08:49:00",
+      "duration_min": 15,
+      "n_flows": 20,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 351,
+      "start_utc": "2020-01-04 09:40:00",
+      "end_utc": "2020-01-04 09:40:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 352,
+      "start_utc": "2020-01-04 10:11:00",
+      "end_utc": "2020-01-04 10:11:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 353,
+      "start_utc": "2020-01-04 10:45:00",
+      "end_utc": "2020-01-04 10:47:00",
+      "duration_min": 3,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 354,
+      "start_utc": "2020-01-04 11:01:00",
+      "end_utc": "2020-01-04 11:01:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 355,
+      "start_utc": "2020-01-04 11:17:00",
+      "end_utc": "2020-01-04 11:17:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 356,
+      "start_utc": "2020-01-04 12:52:00",
+      "end_utc": "2020-01-04 12:52:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 357,
+      "start_utc": "2020-01-04 13:09:00",
+      "end_utc": "2020-01-04 13:09:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 358,
+      "start_utc": "2020-01-04 13:26:00",
+      "end_utc": "2020-01-04 13:26:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 359,
+      "start_utc": "2020-01-04 13:37:00",
+      "end_utc": "2020-01-04 13:40:00",
+      "duration_min": 4,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 360,
+      "start_utc": "2020-01-04 14:10:00",
+      "end_utc": "2020-01-04 14:10:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 361,
+      "start_utc": "2020-01-04 14:21:00",
+      "end_utc": "2020-01-04 14:21:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 362,
+      "start_utc": "2020-01-04 15:02:00",
+      "end_utc": "2020-01-04 15:04:00",
+      "duration_min": 3,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 363,
+      "start_utc": "2020-01-04 15:34:00",
+      "end_utc": "2020-01-04 15:34:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 364,
+      "start_utc": "2020-01-04 15:45:00",
+      "end_utc": "2020-01-04 15:45:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 365,
+      "start_utc": "2020-01-04 16:42:00",
+      "end_utc": "2020-01-04 16:42:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 366,
+      "start_utc": "2020-01-04 16:57:00",
+      "end_utc": "2020-01-04 17:05:00",
+      "duration_min": 9,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 367,
+      "start_utc": "2020-01-04 17:34:00",
+      "end_utc": "2020-01-04 17:34:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 368,
+      "start_utc": "2020-01-04 18:04:00",
+      "end_utc": "2020-01-04 18:11:00",
+      "duration_min": 8,
+      "n_flows": 25,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 369,
+      "start_utc": "2020-01-04 18:45:00",
+      "end_utc": "2020-01-04 18:45:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 370,
+      "start_utc": "2020-01-04 19:41:00",
+      "end_utc": "2020-01-04 19:43:00",
+      "duration_min": 3,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 371,
+      "start_utc": "2020-01-04 20:05:00",
+      "end_utc": "2020-01-04 20:06:00",
+      "duration_min": 2,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 372,
+      "start_utc": "2020-01-04 20:36:00",
+      "end_utc": "2020-01-04 20:36:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 373,
+      "start_utc": "2020-01-04 21:22:00",
+      "end_utc": "2020-01-04 21:38:00",
+      "duration_min": 17,
+      "n_flows": 30,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 374,
+      "start_utc": "2020-01-04 22:44:00",
+      "end_utc": "2020-01-04 23:29:00",
+      "duration_min": 46,
+      "n_flows": 85,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 375,
+      "start_utc": "2020-01-04 23:40:00",
+      "end_utc": "2020-01-04 23:43:00",
+      "duration_min": 4,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 376,
+      "start_utc": "2020-01-05 00:01:00",
+      "end_utc": "2020-01-05 00:36:00",
+      "duration_min": 36,
+      "n_flows": 60,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 377,
+      "start_utc": "2020-01-05 01:19:00",
+      "end_utc": "2020-01-05 01:19:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 378,
+      "start_utc": "2020-01-05 01:57:00",
+      "end_utc": "2020-01-05 02:08:00",
+      "duration_min": 12,
+      "n_flows": 20,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 379,
+      "start_utc": "2020-01-05 02:27:00",
+      "end_utc": "2020-01-05 02:27:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 380,
+      "start_utc": "2020-01-05 02:40:00",
+      "end_utc": "2020-01-05 03:06:00",
+      "duration_min": 27,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 381,
+      "start_utc": "2020-01-05 03:22:00",
+      "end_utc": "2020-01-05 03:22:00",
+      "duration_min": 1,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 382,
+      "start_utc": "2020-01-05 04:01:00",
+      "end_utc": "2020-01-05 04:11:00",
+      "duration_min": 11,
+      "n_flows": 40,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 383,
+      "start_utc": "2020-01-05 04:23:00",
+      "end_utc": "2020-01-05 04:34:00",
+      "duration_min": 12,
+      "n_flows": 20,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 384,
+      "start_utc": "2020-01-05 05:11:00",
+      "end_utc": "2020-01-05 05:11:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 385,
+      "start_utc": "2020-01-05 05:22:00",
+      "end_utc": "2020-01-05 05:23:00",
+      "duration_min": 2,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 386,
+      "start_utc": "2020-01-05 05:41:00",
+      "end_utc": "2020-01-05 05:41:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 387,
+      "start_utc": "2020-01-05 06:04:00",
+      "end_utc": "2020-01-05 06:23:00",
+      "duration_min": 20,
+      "n_flows": 60,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 388,
+      "start_utc": "2020-01-05 06:39:00",
+      "end_utc": "2020-01-05 06:55:00",
+      "duration_min": 17,
+      "n_flows": 25,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 389,
+      "start_utc": "2020-01-05 07:30:00",
+      "end_utc": "2020-01-05 07:30:00",
+      "duration_min": 1,
+      "n_flows": 5,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 390,
+      "start_utc": "2020-01-05 07:42:00",
+      "end_utc": "2020-01-05 08:18:00",
+      "duration_min": 37,
+      "n_flows": 70,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 391,
+      "start_utc": "2020-01-05 08:34:00",
+      "end_utc": "2020-01-05 09:12:00",
+      "duration_min": 39,
+      "n_flows": 35,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 392,
+      "start_utc": "2020-01-05 09:24:00",
+      "end_utc": "2020-01-05 09:28:00",
+      "duration_min": 5,
+      "n_flows": 10,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 393,
+      "start_utc": "2020-01-05 09:56:00",
+      "end_utc": "2020-01-05 10:23:00",
+      "duration_min": 28,
+      "n_flows": 65,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 394,
+      "start_utc": "2020-01-05 10:37:00",
+      "end_utc": "2020-01-05 11:47:00",
+      "duration_min": 71,
+      "n_flows": 135,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 395,
+      "start_utc": "2020-01-05 11:59:00",
+      "end_utc": "2020-01-05 12:23:00",
+      "duration_min": 25,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 396,
+      "start_utc": "2020-01-05 12:42:00",
+      "end_utc": "2020-01-05 12:51:00",
+      "duration_min": 10,
+      "n_flows": 40,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 397,
+      "start_utc": "2020-01-05 13:06:00",
+      "end_utc": "2020-01-05 13:23:00",
+      "duration_min": 18,
+      "n_flows": 25,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 398,
+      "start_utc": "2020-01-05 13:44:00",
+      "end_utc": "2020-01-05 14:30:00",
+      "duration_min": 47,
+      "n_flows": 70,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 399,
+      "start_utc": "2020-01-05 14:41:00",
+      "end_utc": "2020-01-05 15:45:00",
+      "duration_min": 65,
+      "n_flows": 120,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 400,
+      "start_utc": "2020-01-05 16:02:00",
+      "end_utc": "2020-01-05 16:16:00",
+      "duration_min": 15,
+      "n_flows": 40,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 401,
+      "start_utc": "2020-01-05 16:27:00",
+      "end_utc": "2020-01-05 16:28:00",
+      "duration_min": 2,
+      "n_flows": 15,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 402,
+      "start_utc": "2020-01-05 16:39:00",
+      "end_utc": "2020-01-05 17:52:00",
+      "duration_min": 74,
+      "n_flows": 102,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 403,
+      "start_utc": "2020-01-05 18:03:00",
+      "end_utc": "2020-01-05 18:28:00",
+      "duration_min": 26,
+      "n_flows": 45,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 404,
+      "start_utc": "2020-01-05 18:43:00",
+      "end_utc": "2020-01-06 02:19:00",
+      "duration_min": 457,
+      "n_flows": 1235576,
+      "n_mal": 747,
+      "mal_rate": 0.0006
+    },
+    {
+      "episode": 405,
+      "start_utc": "2020-01-16 09:28:00",
+      "end_utc": "2020-01-16 09:34:00",
+      "duration_min": 7,
+      "n_flows": 4109117,
+      "n_mal": 22959,
+      "mal_rate": 0.00559
+    },
+    {
+      "episode": 406,
+      "start_utc": "2020-01-21 08:38:00",
+      "end_utc": "2020-01-21 08:44:00",
+      "duration_min": 7,
+      "n_flows": 6687,
+      "n_mal": 6232,
+      "mal_rate": 0.93196
+    },
+    {
+      "episode": 407,
+      "start_utc": "2020-01-25 03:43:00",
+      "end_utc": "2020-01-25 03:49:00",
+      "duration_min": 7,
+      "n_flows": 3119478,
+      "n_mal": 24291,
+      "mal_rate": 0.00779
+    },
+    {
+      "episode": 408,
+      "start_utc": "2020-01-30 12:13:00",
+      "end_utc": "2020-01-30 12:19:00",
+      "duration_min": 7,
+      "n_flows": 4032845,
+      "n_mal": 52417,
+      "mal_rate": 0.013
+    },
+    {
+      "episode": 409,
+      "start_utc": "2020-01-30 20:29:00",
+      "end_utc": "2020-01-30 20:37:00",
+      "duration_min": 9,
+      "n_flows": 5637310,
+      "n_mal": 1255702,
+      "mal_rate": 0.22275
+    },
+    {
+      "episode": 410,
+      "start_utc": "2020-01-31 15:06:00",
+      "end_utc": "2020-01-31 15:09:00",
+      "duration_min": 4,
+      "n_flows": 4,
+      "n_mal": 0,
+      "mal_rate": 0.0
+    },
+    {
+      "episode": 411,
+      "start_utc": "2020-01-31 15:28:00",
+      "end_utc": "2020-01-31 15:39:00",
+      "duration_min": 12,
+      "n_flows": 8814400,
+      "n_mal": 142214,
+      "mal_rate": 0.01613
+    }
+  ],
+  "by_date": {
+    "2019-03-06": {
+      "total": 630124,
+      "mal": 93583,
+      "t:none": 536541,
+      "t:udp_f": 93583
+    },
+    "2019-10-02": {
+      "total": 4673030,
+      "mal": 1176,
+      "t:none": 4671854,
+      "t:udp_reaper_w": 1176
+    },
+    "2019-11-15": {
+      "total": 1327447,
+      "mal": 477,
+      "t:none": 1326970,
+      "t:udp_0": 477
+    },
+    "2019-11-18": {
+      "total": 489,
+      "mal": 0,
+      "t:none": 489
+    },
+    "2019-11-19": {
+      "total": 70,
+      "mal": 0,
+      "t:none": 70
+    },
+    "2019-11-20": {
+      "total": 117,
+      "mal": 0,
+      "t:none": 117
+    },
+    "2019-11-21": {
+      "total": 69,
+      "mal": 0,
+      "t:none": 69
+    },
+    "2019-11-22": {
+      "total": 129,
+      "mal": 0,
+      "t:none": 129
+    },
+    "2019-11-23": {
+      "total": 116,
+      "mal": 0,
+      "t:none": 116
+    },
+    "2019-11-24": {
+      "total": 71,
+      "mal": 0,
+      "t:none": 71
+    },
+    "2019-11-25": {
+      "total": 184,
+      "mal": 0,
+      "t:none": 184
+    },
+    "2019-11-26": {
+      "total": 182,
+      "mal": 0,
+      "t:none": 182
+    },
+    "2019-11-27": {
+      "total": 148,
+      "mal": 0,
+      "t:none": 148
+    },
+    "2019-11-28": {
+      "total": 334,
+      "mal": 0,
+      "t:none": 334
+    },
+    "2019-11-29": {
+      "total": 2193,
+      "mal": 0,
+      "t:none": 2193
+    },
+    "2019-11-30": {
+      "total": 566,
+      "mal": 0,
+      "t:none": 566
+    },
+    "2019-12-01": {
+      "total": 1506,
+      "mal": 0,
+      "t:none": 1506
+    },
+    "2019-12-02": {
+      "total": 9622,
+      "mal": 0,
+      "t:none": 9622
+    },
+    "2019-12-03": {
+      "total": 5996728,
+      "mal": 1580016,
+      "t:none": 4416712,
+      "t:tcp_syn_f": 1580016
+    },
+    "2019-12-09": {
+      "total": 175,
+      "mal": 0,
+      "t:none": 175
+    },
+    "2019-12-10": {
+      "total": 15,
+      "mal": 0,
+      "t:none": 15
+    },
+    "2019-12-11": {
+      "total": 120,
+      "mal": 0,
+      "t:none": 120
+    },
+    "2019-12-13": {
+      "total": 5,
+      "mal": 0,
+      "t:none": 5
+    },
+    "2019-12-15": {
+      "total": 60,
+      "mal": 0,
+      "t:none": 60
+    },
+    "2019-12-16": {
+      "total": 10,
+      "mal": 0,
+      "t:none": 10
+    },
+    "2019-12-17": {
+      "total": 5,
+      "mal": 0,
+      "t:none": 5
+    },
+    "2019-12-18": {
+      "total": 10,
+      "mal": 0,
+      "t:none": 10
+    },
+    "2019-12-19": {
+      "total": 60,
+      "mal": 0,
+      "t:none": 60
+    },
+    "2019-12-20": {
+      "total": 25,
+      "mal": 0,
+      "t:none": 25
+    },
+    "2019-12-22": {
+      "total": 95,
+      "mal": 0,
+      "t:none": 95
+    },
+    "2019-12-23": {
+      "total": 60,
+      "mal": 0,
+      "t:none": 60
+    },
+    "2019-12-24": {
+      "total": 15,
+      "mal": 0,
+      "t:none": 15
+    },
+    "2019-12-25": {
+      "total": 5,
+      "mal": 0,
+      "t:none": 5
+    },
+    "2019-12-26": {
+      "total": 10,
+      "mal": 0,
+      "t:none": 10
+    },
+    "2019-12-27": {
+      "total": 180,
+      "mal": 0,
+      "t:none": 180
+    },
+    "2019-12-28": {
+      "total": 35,
+      "mal": 0,
+      "t:none": 35
+    },
+    "2019-12-29": {
+      "total": 20,
+      "mal": 0,
+      "t:none": 20
+    },
+    "2019-12-30": {
+      "total": 55,
+      "mal": 0,
+      "t:none": 55
+    },
+    "2019-12-31": {
+      "total": 105,
+      "mal": 0,
+      "t:none": 105
+    },
+    "2020-01-01": {
+      "total": 70,
+      "mal": 0,
+      "t:none": 70
+    },
+    "2020-01-02": {
+      "total": 580,
+      "mal": 0,
+      "t:none": 580
+    },
+    "2020-01-03": {
+      "total": 1850,
+      "mal": 0,
+      "t:none": 1850
+    },
+    "2020-01-04": {
+      "total": 440,
+      "mal": 0,
+      "t:none": 440
+    },
+    "2020-01-05": {
+      "total": 2743,
+      "mal": 0,
+      "t:none": 2743
+    },
+    "2020-01-06": {
+      "total": 1233960,
+      "mal": 747,
+      "t:none": 1233213,
+      "t:smtp_b": 747
+    },
+    "2020-01-16": {
+      "total": 4109117,
+      "mal": 22959,
+      "t:none": 4086158,
+      "t:http_f": 22959
+    },
+    "2020-01-21": {
+      "total": 6687,
+      "mal": 6232,
+      "t:tcp_udp_win_p": 6232,
+      "t:none": 455
+    },
+    "2020-01-25": {
+      "total": 3119478,
+      "mal": 24291,
+      "t:none": 3095187,
+      "t:tcp_w32_w": 24291
+    },
+    "2020-01-30": {
+      "total": 9670155,
+      "mal": 1308119,
+      "t:none": 8362036,
+      "t:tcp_land": 52417,
+      "t:tcp_red_w": 1255702
+    },
+    "2020-01-31": {
+      "total": 8814404,
+      "mal": 142214,
+      "t:none": 8672190,
+      "t:icmp_smf": 118958,
+      "t:icmp_f": 23256
+    }
+  },
+  "adjacent_date_src_ip_overlap": {
+    "2019-03-06->2019-10-02": 0.1418,
+    "2019-10-02->2019-11-15": 0.2636,
+    "2019-11-15->2019-11-18": 0.2581,
+    "2019-11-18->2019-11-19": 0.0,
+    "2019-11-19->2019-11-20": 0.0,
+    "2019-11-20->2019-11-21": 0.2,
+    "2019-11-21->2019-11-22": 0.2,
+    "2019-11-22->2019-11-23": 0.125,
+    "2019-11-23->2019-11-24": 0.4,
+    "2019-11-24->2019-11-25": 0.2,
+    "2019-11-25->2019-11-26": 0.2222,
+    "2019-11-26->2019-11-27": 0.1,
+    "2019-11-27->2019-11-28": 0.1,
+    "2019-11-28->2019-11-29": 0.0833,
+    "2019-11-29->2019-11-30": 0.1667,
+    "2019-11-30->2019-12-01": 0.2917,
+    "2019-12-01->2019-12-02": 0.6136,
+    "2019-12-02->2019-12-03": 0.2667,
+    "2019-12-03->2019-12-09": 0.3333,
+    "2019-12-09->2019-12-10": 0.3333,
+    "2019-12-10->2019-12-11": 0.0,
+    "2019-12-11->2019-12-13": 0.0,
+    "2019-12-13->2019-12-15": 0.0,
+    "2019-12-15->2019-12-16": 0.0,
+    "2019-12-16->2019-12-17": 0.0,
+    "2019-12-17->2019-12-18": 0.0,
+    "2019-12-18->2019-12-19": 0.0,
+    "2019-12-19->2019-12-20": 0.0,
+    "2019-12-20->2019-12-22": 0.0,
+    "2019-12-22->2019-12-23": 0.1429,
+    "2019-12-23->2019-12-24": 0.0,
+    "2019-12-24->2019-12-25": 0.0,
+    "2019-12-25->2019-12-26": 0.0,
+    "2019-12-26->2019-12-27": 0.5,
+    "2019-12-27->2019-12-28": 0.0,
+    "2019-12-28->2019-12-29": 0.0,
+    "2019-12-29->2019-12-30": 0.5,
+    "2019-12-30->2019-12-31": 0.0909,
+    "2019-12-31->2020-01-01": 0.2308,
+    "2020-01-01->2020-01-02": 0.1429,
+    "2020-01-02->2020-01-03": 0.1183,
+    "2020-01-03->2020-01-04": 0.1967,
+    "2020-01-04->2020-01-05": 0.4262,
+    "2020-01-05->2020-01-06": 0.1951,
+    "2020-01-06->2020-01-16": 0.2533,
+    "2020-01-16->2020-01-21": 0.82,
+    "2020-01-21->2020-01-25": 0.48,
+    "2020-01-25->2020-01-30": 0.2878,
+    "2020-01-30->2020-01-31": 0.0886
+  }
+}
