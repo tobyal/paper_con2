@@ -1,0 +1,1559 @@
+{
+  "dataset": "cic_infiltration",
+  "seed": 100,
+  "ckpt_path": "/mnt/sda/ubuntu/lkx/papers/paper_con2/results/final_main/ckpts/SENSE_MoE_cic_infiltration_seed100.pt",
+  "elapsed_s": 201.2,
+  "expert_temps": [
+    1.4238,
+    1.3613,
+    1.1386,
+    1.1348
+  ],
+  "best_val_expert": 3,
+  "exp_val_f1": [
+    0.7638,
+    0.8882,
+    0.8991,
+    0.9635
+  ],
+  "val_bundle_scores": {
+    "Calibrated_MLP_Hard_Gate": 0.9768,
+    "Calibrated_MLP_Soft_Gate": 0.9768,
+    "Evidence_MLP_Router": 0.9757,
+    "Calibrated_Shift_Only": 0.9428
+  },
+  "fitted_shift_only_params": {
+    "lambda_g": 1.9741,
+    "tau_g": 0.8
+  },
+  "routers": {
+    "Calibrated_Uniform_Fusion": {
+      "P0_IID": {
+        "macro_f1": 0.9628,
+        "mal_f1": 0.9595,
+        "acc": 0.963,
+        "roc_auc": 0.9934,
+        "pr_auc": 0.9913,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.92011,
+        "disagree_macro_f1": 0.83689,
+        "disagree_w_correct": 0.68236,
+        "disagree_top1_hit": 0.12782,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9171,
+        "mal_f1": 0.9061,
+        "acc": 0.9185,
+        "roc_auc": 0.9875,
+        "pr_auc": 0.9843,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.82052,
+        "disagree_macro_f1": 0.80279,
+        "disagree_w_correct": 0.60694,
+        "disagree_top1_hit": 0.23285,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.926,
+        "mal_f1": 0.9179,
+        "acc": 0.9269,
+        "roc_auc": 0.9834,
+        "pr_auc": 0.9816,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.86547,
+        "disagree_macro_f1": 0.80188,
+        "disagree_w_correct": 0.66502,
+        "disagree_top1_hit": 0.20894,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9055,
+        "mal_f1": 0.8935,
+        "acc": 0.907,
+        "roc_auc": 0.974,
+        "pr_auc": 0.9707,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.83723,
+        "disagree_macro_f1": 0.82085,
+        "disagree_w_correct": 0.6106,
+        "disagree_top1_hit": 0.26758,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9385,
+        "mal_f1": 0.9318,
+        "acc": 0.9393,
+        "roc_auc": 0.9896,
+        "pr_auc": 0.9861,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.87061,
+        "disagree_macro_f1": 0.84534,
+        "disagree_w_correct": 0.61969,
+        "disagree_top1_hit": 0.18053,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.8107,
+        "mal_f1": 0.7656,
+        "acc": 0.8215,
+        "roc_auc": 0.953,
+        "pr_auc": 0.9517,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.7755,
+        "disagree_macro_f1": 0.69093,
+        "disagree_w_correct": 0.60647,
+        "disagree_top1_hit": 0.33416,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.7616,
+        "mal_f1": 0.6798,
+        "acc": 0.7896,
+        "roc_auc": 0.9383,
+        "pr_auc": 0.927,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.66871,
+        "disagree_macro_f1": 0.6547,
+        "disagree_w_correct": 0.54184,
+        "disagree_top1_hit": 0.3255,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.8727,
+        "mal_f1": 0.8493,
+        "acc": 0.877,
+        "roc_auc": 0.9501,
+        "pr_auc": 0.954,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.85033,
+        "disagree_macro_f1": 0.84977,
+        "disagree_w_correct": 0.59859,
+        "disagree_top1_hit": 0.51987,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.8733,
+        "mal_f1": 0.8674,
+        "acc": 0.8736,
+        "roc_auc": 0.9495,
+        "pr_auc": 0.9515,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.83257,
+        "disagree_macro_f1": 0.83017,
+        "disagree_w_correct": 0.60945,
+        "disagree_top1_hit": 0.56829,
+        "mean_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9628,
+        "Seen_drift_macro_f1": 0.9162,
+        "Unseen_orig_macro_f1": 0.83693,
+        "Unseen_indep_macro_f1": 0.89483,
+        "Overall_orig_macro_f1": 0.88889,
+        "Overall_indep_macro_f1": 0.9137,
+        "Worst_drift_orig_macro_f1": 0.7616,
+        "Worst_drift_indep_macro_f1": 0.8727,
+        "Disagree_acc_seen": 0.84107,
+        "Disagree_acc_unseen_orig": 0.77161,
+        "Disagree_acc_unseen_indep": 0.85117,
+        "Disagree_acc_overall_orig": 0.82259,
+        "Disagree_w_correct_seen": 0.62752,
+        "Disagree_w_correct_unseen_orig": 0.58933,
+        "Disagree_w_correct_unseen_indep": 0.60924,
+        "Disagree_w_correct_overall_orig": 0.61899
+      }
+    },
+    "Calibrated_Best_Val_Expert": {
+      "P0_IID": {
+        "macro_f1": 0.9789,
+        "mal_f1": 0.9775,
+        "acc": 0.979,
+        "roc_auc": 0.9948,
+        "pr_auc": 0.9925,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.95838,
+        "disagree_macro_f1": 0.90117,
+        "disagree_w_correct": 0.95838,
+        "disagree_top1_hit": 0.95838,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9789,
+        "mal_f1": 0.9775,
+        "acc": 0.979,
+        "roc_auc": 0.9948,
+        "pr_auc": 0.9925,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.95992,
+        "disagree_macro_f1": 0.95,
+        "disagree_w_correct": 0.95992,
+        "disagree_top1_hit": 0.95992,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9397,
+        "mal_f1": 0.9333,
+        "acc": 0.9403,
+        "roc_auc": 0.9863,
+        "pr_auc": 0.9843,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.89486,
+        "disagree_macro_f1": 0.84252,
+        "disagree_w_correct": 0.89486,
+        "disagree_top1_hit": 0.89486,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9455,
+        "mal_f1": 0.9402,
+        "acc": 0.946,
+        "roc_auc": 0.9853,
+        "pr_auc": 0.983,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.91479,
+        "disagree_macro_f1": 0.90171,
+        "disagree_w_correct": 0.91479,
+        "disagree_top1_hit": 0.91479,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9789,
+        "mal_f1": 0.9775,
+        "acc": 0.979,
+        "roc_auc": 0.9948,
+        "pr_auc": 0.9925,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.96046,
+        "disagree_macro_f1": 0.94748,
+        "disagree_w_correct": 0.96046,
+        "disagree_top1_hit": 0.96046,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.6482,
+        "mal_f1": 0.5199,
+        "acc": 0.695,
+        "roc_auc": 0.9116,
+        "pr_auc": 0.908,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.48117,
+        "disagree_macro_f1": 0.45241,
+        "disagree_w_correct": 0.48117,
+        "disagree_top1_hit": 0.48117,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.7192,
+        "mal_f1": 0.6143,
+        "acc": 0.7584,
+        "roc_auc": 0.9253,
+        "pr_auc": 0.9107,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.59953,
+        "disagree_macro_f1": 0.59231,
+        "disagree_w_correct": 0.59953,
+        "disagree_top1_hit": 0.59953,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.9112,
+        "mal_f1": 0.8988,
+        "acc": 0.9129,
+        "roc_auc": 0.9852,
+        "pr_auc": 0.9783,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.89881,
+        "disagree_macro_f1": 0.89734,
+        "disagree_w_correct": 0.89881,
+        "disagree_top1_hit": 0.89881,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.8857,
+        "mal_f1": 0.8742,
+        "acc": 0.8869,
+        "roc_auc": 0.9839,
+        "pr_auc": 0.9791,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.85129,
+        "disagree_macro_f1": 0.85102,
+        "disagree_w_correct": 0.85129,
+        "disagree_top1_hit": 0.85129,
+        "mean_weights": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9789,
+        "Seen_drift_macro_f1": 0.9547,
+        "Unseen_orig_macro_f1": 0.7821,
+        "Unseen_indep_macro_f1": 0.92527,
+        "Overall_orig_macro_f1": 0.88419,
+        "Overall_indep_macro_f1": 0.94554,
+        "Worst_drift_orig_macro_f1": 0.6482,
+        "Worst_drift_indep_macro_f1": 0.8857,
+        "Disagree_acc_seen": 0.92319,
+        "Disagree_acc_unseen_orig": 0.68039,
+        "Disagree_acc_unseen_indep": 0.90352,
+        "Disagree_acc_overall_orig": 0.82416,
+        "Disagree_w_correct_seen": 0.92319,
+        "Disagree_w_correct_unseen_orig": 0.68039,
+        "Disagree_w_correct_unseen_indep": 0.90352,
+        "Disagree_w_correct_overall_orig": 0.82416
+      }
+    },
+    "Calibrated_MLP_Hard_Gate": {
+      "P0_IID": {
+        "macro_f1": 0.9808,
+        "mal_f1": 0.9795,
+        "acc": 0.9809,
+        "roc_auc": 0.9957,
+        "pr_auc": 0.9941,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.96281,
+        "disagree_macro_f1": 0.91111,
+        "disagree_w_correct": 0.96281,
+        "disagree_top1_hit": 0.96281,
+        "mean_weights": [
+          0.0005,
+          0.0,
+          0.1535,
+          0.846
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.98,
+        "mal_f1": 0.9786,
+        "acc": 0.9801,
+        "roc_auc": 0.9952,
+        "pr_auc": 0.9932,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.96233,
+        "disagree_macro_f1": 0.95289,
+        "disagree_w_correct": 0.96233,
+        "disagree_top1_hit": 0.96233,
+        "mean_weights": [
+          0.0,
+          0.0004,
+          0.1301,
+          0.8695
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9531,
+        "mal_f1": 0.9487,
+        "acc": 0.9535,
+        "roc_auc": 0.9891,
+        "pr_auc": 0.9882,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.92369,
+        "disagree_macro_f1": 0.88017,
+        "disagree_w_correct": 0.92369,
+        "disagree_top1_hit": 0.92369,
+        "mean_weights": [
+          0.0009,
+          0.0,
+          0.1313,
+          0.8678
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9564,
+        "mal_f1": 0.9527,
+        "acc": 0.9567,
+        "roc_auc": 0.9873,
+        "pr_auc": 0.986,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.93627,
+        "disagree_macro_f1": 0.92519,
+        "disagree_w_correct": 0.93627,
+        "disagree_top1_hit": 0.93627,
+        "mean_weights": [
+          0.0,
+          0.0009,
+          0.1074,
+          0.8917
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9809,
+        "mal_f1": 0.9796,
+        "acc": 0.981,
+        "roc_auc": 0.9955,
+        "pr_auc": 0.9936,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.96494,
+        "disagree_macro_f1": 0.95329,
+        "disagree_w_correct": 0.96494,
+        "disagree_top1_hit": 0.96494,
+        "mean_weights": [
+          0.0,
+          0.0003,
+          0.0952,
+          0.9044
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.6648,
+        "mal_f1": 0.5462,
+        "acc": 0.7068,
+        "roc_auc": 0.9212,
+        "pr_auc": 0.9173,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.50871,
+        "disagree_macro_f1": 0.47481,
+        "disagree_w_correct": 0.50871,
+        "disagree_top1_hit": 0.50871,
+        "mean_weights": [
+          0.0008,
+          0.0001,
+          0.1068,
+          0.8923
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.7254,
+        "mal_f1": 0.6239,
+        "acc": 0.7629,
+        "roc_auc": 0.9317,
+        "pr_auc": 0.9178,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.60956,
+        "disagree_macro_f1": 0.60152,
+        "disagree_w_correct": 0.60956,
+        "disagree_top1_hit": 0.60956,
+        "mean_weights": [
+          0.0,
+          0.0003,
+          0.0696,
+          0.9301
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.9231,
+        "mal_f1": 0.9138,
+        "acc": 0.9242,
+        "roc_auc": 0.9829,
+        "pr_auc": 0.9729,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.91397,
+        "disagree_macro_f1": 0.91208,
+        "disagree_w_correct": 0.91397,
+        "disagree_top1_hit": 0.91397,
+        "mean_weights": [
+          0.0,
+          0.0002,
+          0.1675,
+          0.8323
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.902,
+        "mal_f1": 0.8946,
+        "acc": 0.9026,
+        "roc_auc": 0.979,
+        "pr_auc": 0.9652,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.8734,
+        "disagree_macro_f1": 0.87262,
+        "disagree_w_correct": 0.8734,
+        "disagree_top1_hit": 0.8734,
+        "mean_weights": [
+          0.0,
+          0.0004,
+          0.1284,
+          0.8712
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9808,
+        "Seen_drift_macro_f1": 0.96317,
+        "Unseen_orig_macro_f1": 0.79037,
+        "Unseen_indep_macro_f1": 0.93533,
+        "Overall_orig_macro_f1": 0.89163,
+        "Overall_indep_macro_f1": 0.95376,
+        "Worst_drift_orig_macro_f1": 0.6648,
+        "Worst_drift_indep_macro_f1": 0.902,
+        "Disagree_acc_seen": 0.94076,
+        "Disagree_acc_unseen_orig": 0.6944,
+        "Disagree_acc_unseen_indep": 0.91744,
+        "Disagree_acc_overall_orig": 0.83833,
+        "Disagree_w_correct_seen": 0.94076,
+        "Disagree_w_correct_unseen_orig": 0.6944,
+        "Disagree_w_correct_unseen_indep": 0.91744,
+        "Disagree_w_correct_overall_orig": 0.83833
+      }
+    },
+    "Calibrated_MLP_Soft_Gate": {
+      "P0_IID": {
+        "macro_f1": 0.9797,
+        "mal_f1": 0.9783,
+        "acc": 0.9798,
+        "roc_auc": 0.9959,
+        "pr_auc": 0.9942,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.96013,
+        "disagree_macro_f1": 0.90604,
+        "disagree_w_correct": 0.95974,
+        "disagree_top1_hit": 0.96038,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1627,
+          0.8365
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9795,
+        "mal_f1": 0.9781,
+        "acc": 0.9796,
+        "roc_auc": 0.9956,
+        "pr_auc": 0.9937,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.96121,
+        "disagree_macro_f1": 0.95164,
+        "disagree_w_correct": 0.95961,
+        "disagree_top1_hit": 0.96097,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1488,
+          0.8503
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9526,
+        "mal_f1": 0.9482,
+        "acc": 0.9531,
+        "roc_auc": 0.9898,
+        "pr_auc": 0.9887,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.92266,
+        "disagree_macro_f1": 0.87876,
+        "disagree_w_correct": 0.92122,
+        "disagree_top1_hit": 0.9229,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1558,
+          0.8439
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9563,
+        "mal_f1": 0.9526,
+        "acc": 0.9567,
+        "roc_auc": 0.9878,
+        "pr_auc": 0.9863,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.93613,
+        "disagree_macro_f1": 0.92517,
+        "disagree_w_correct": 0.93236,
+        "disagree_top1_hit": 0.93439,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1367,
+          0.863
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9804,
+        "mal_f1": 0.9791,
+        "acc": 0.9805,
+        "roc_auc": 0.9957,
+        "pr_auc": 0.994,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.96382,
+        "disagree_macro_f1": 0.95196,
+        "disagree_w_correct": 0.96265,
+        "disagree_top1_hit": 0.96413,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1494,
+          0.8497
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.7008,
+        "mal_f1": 0.6025,
+        "acc": 0.7331,
+        "roc_auc": 0.9361,
+        "pr_auc": 0.9324,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.56985,
+        "disagree_macro_f1": 0.52309,
+        "disagree_w_correct": 0.55309,
+        "disagree_top1_hit": 0.56931,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.109,
+          0.8901
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.7502,
+        "mal_f1": 0.6622,
+        "acc": 0.7811,
+        "roc_auc": 0.9425,
+        "pr_auc": 0.9324,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.65004,
+        "disagree_macro_f1": 0.63826,
+        "disagree_w_correct": 0.64841,
+        "disagree_top1_hit": 0.64708,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.1083,
+          0.891
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.9257,
+        "mal_f1": 0.9165,
+        "acc": 0.9268,
+        "roc_auc": 0.9846,
+        "pr_auc": 0.9775,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.91746,
+        "disagree_macro_f1": 0.91573,
+        "disagree_w_correct": 0.91107,
+        "disagree_top1_hit": 0.9167,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0921,
+          0.9075
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.9122,
+        "mal_f1": 0.9061,
+        "acc": 0.9126,
+        "roc_auc": 0.9842,
+        "pr_auc": 0.9797,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.88755,
+        "disagree_macro_f1": 0.8867,
+        "disagree_w_correct": 0.88127,
+        "disagree_top1_hit": 0.87952,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0874,
+          0.9122
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9797,
+        "Seen_drift_macro_f1": 0.9628,
+        "Unseen_orig_macro_f1": 0.81047,
+        "Unseen_indep_macro_f1": 0.93943,
+        "Overall_orig_macro_f1": 0.89993,
+        "Overall_indep_macro_f1": 0.9552,
+        "Worst_drift_orig_macro_f1": 0.7008,
+        "Worst_drift_indep_macro_f1": 0.9122,
+        "Disagree_acc_seen": 0.94,
+        "Disagree_acc_unseen_orig": 0.7279,
+        "Disagree_acc_unseen_indep": 0.92294,
+        "Disagree_acc_overall_orig": 0.85198,
+        "Disagree_w_correct_seen": 0.93773,
+        "Disagree_w_correct_unseen_orig": 0.72138,
+        "Disagree_w_correct_unseen_indep": 0.91833,
+        "Disagree_w_correct_overall_orig": 0.84815
+      }
+    },
+    "Evidence_MLP_Router": {
+      "P0_IID": {
+        "macro_f1": 0.9812,
+        "mal_f1": 0.9799,
+        "acc": 0.9813,
+        "roc_auc": 0.9959,
+        "pr_auc": 0.9942,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.96377,
+        "disagree_macro_f1": 0.91487,
+        "disagree_w_correct": 0.96208,
+        "disagree_top1_hit": 0.96316,
+        "mean_weights": [
+          0.0001,
+          0.0004,
+          0.1368,
+          0.8629
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9804,
+        "mal_f1": 0.979,
+        "acc": 0.9805,
+        "roc_auc": 0.9954,
+        "pr_auc": 0.9933,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.96323,
+        "disagree_macro_f1": 0.95429,
+        "disagree_w_correct": 0.96104,
+        "disagree_top1_hit": 0.96331,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0519,
+          0.9479
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.955,
+        "mal_f1": 0.9506,
+        "acc": 0.9554,
+        "roc_auc": 0.9904,
+        "pr_auc": 0.9893,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.9278,
+        "disagree_macro_f1": 0.88841,
+        "disagree_w_correct": 0.92458,
+        "disagree_top1_hit": 0.92732,
+        "mean_weights": [
+          0.0001,
+          0.0004,
+          0.1519,
+          0.8476
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9573,
+        "mal_f1": 0.9535,
+        "acc": 0.9577,
+        "roc_auc": 0.988,
+        "pr_auc": 0.9863,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.93814,
+        "disagree_macro_f1": 0.92806,
+        "disagree_w_correct": 0.93434,
+        "disagree_top1_hit": 0.938,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0892,
+          0.9105
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9811,
+        "mal_f1": 0.9797,
+        "acc": 0.9812,
+        "roc_auc": 0.9956,
+        "pr_auc": 0.9937,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.96525,
+        "disagree_macro_f1": 0.954,
+        "disagree_w_correct": 0.96357,
+        "disagree_top1_hit": 0.96555,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0694,
+          0.9303
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.737,
+        "mal_f1": 0.6564,
+        "acc": 0.7617,
+        "roc_auc": 0.9514,
+        "pr_auc": 0.954,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.63638,
+        "disagree_macro_f1": 0.58051,
+        "disagree_w_correct": 0.63241,
+        "disagree_top1_hit": 0.62678,
+        "mean_weights": [
+          0.0001,
+          0.0005,
+          0.2134,
+          0.786
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.7374,
+        "mal_f1": 0.6417,
+        "acc": 0.7724,
+        "roc_auc": 0.9422,
+        "pr_auc": 0.9343,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.63056,
+        "disagree_macro_f1": 0.62175,
+        "disagree_w_correct": 0.62155,
+        "disagree_top1_hit": 0.6172,
+        "mean_weights": [
+          0.0001,
+          0.0004,
+          0.0897,
+          0.9098
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.9139,
+        "mal_f1": 0.9021,
+        "acc": 0.9156,
+        "roc_auc": 0.9859,
+        "pr_auc": 0.979,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.90238,
+        "disagree_macro_f1": 0.90089,
+        "disagree_w_correct": 0.89934,
+        "disagree_top1_hit": 0.89891,
+        "mean_weights": [
+          0.0001,
+          0.0004,
+          0.0075,
+          0.992
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.8983,
+        "mal_f1": 0.8891,
+        "acc": 0.8991,
+        "roc_auc": 0.9852,
+        "pr_auc": 0.9803,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.86856,
+        "disagree_macro_f1": 0.86813,
+        "disagree_w_correct": 0.8549,
+        "disagree_top1_hit": 0.85186,
+        "mean_weights": [
+          0.0001,
+          0.0003,
+          0.0174,
+          0.9823
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9812,
+        "Seen_drift_macro_f1": 0.96423,
+        "Unseen_orig_macro_f1": 0.8185,
+        "Unseen_indep_macro_f1": 0.9311,
+        "Overall_orig_macro_f1": 0.9042,
+        "Overall_indep_macro_f1": 0.95246,
+        "Worst_drift_orig_macro_f1": 0.737,
+        "Worst_drift_indep_macro_f1": 0.8983,
+        "Disagree_acc_seen": 0.94306,
+        "Disagree_acc_unseen_orig": 0.74406,
+        "Disagree_acc_unseen_indep": 0.91206,
+        "Disagree_acc_overall_orig": 0.86073,
+        "Disagree_w_correct_seen": 0.93999,
+        "Disagree_w_correct_unseen_orig": 0.73918,
+        "Disagree_w_correct_unseen_indep": 0.90594,
+        "Disagree_w_correct_overall_orig": 0.85708
+      }
+    },
+    "Calibrated_Shift_Only": {
+      "P0_IID": {
+        "macro_f1": 0.9536,
+        "mal_f1": 0.9494,
+        "acc": 0.954,
+        "roc_auc": 0.9916,
+        "pr_auc": 0.9894,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.89843,
+        "disagree_macro_f1": 0.79458,
+        "disagree_w_correct": 0.70751,
+        "disagree_top1_hit": 0.82028,
+        "mean_weights": [
+          0.2121,
+          0.1821,
+          0.41,
+          0.1954
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9636,
+        "mal_f1": 0.9609,
+        "acc": 0.9638,
+        "roc_auc": 0.9917,
+        "pr_auc": 0.989,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.92488,
+        "disagree_macro_f1": 0.90778,
+        "disagree_w_correct": 0.82094,
+        "disagree_top1_hit": 0.84915,
+        "mean_weights": [
+          0.0114,
+          0.0201,
+          0.5377,
+          0.4311
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9181,
+        "mal_f1": 0.9091,
+        "acc": 0.9191,
+        "roc_auc": 0.9795,
+        "pr_auc": 0.9776,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.84841,
+        "disagree_macro_f1": 0.77634,
+        "disagree_w_correct": 0.68005,
+        "disagree_top1_hit": 0.57714,
+        "mean_weights": [
+          0.2408,
+          0.2004,
+          0.3886,
+          0.1701
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9202,
+        "mal_f1": 0.9132,
+        "acc": 0.9208,
+        "roc_auc": 0.979,
+        "pr_auc": 0.9759,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.86475,
+        "disagree_macro_f1": 0.84192,
+        "disagree_w_correct": 0.79562,
+        "disagree_top1_hit": 0.77697,
+        "mean_weights": [
+          0.0266,
+          0.0345,
+          0.6182,
+          0.3206
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9578,
+        "mal_f1": 0.9544,
+        "acc": 0.9581,
+        "roc_auc": 0.9922,
+        "pr_auc": 0.9897,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.91304,
+        "disagree_macro_f1": 0.88798,
+        "disagree_w_correct": 0.84682,
+        "disagree_top1_hit": 0.79315,
+        "mean_weights": [
+          0.0125,
+          0.0159,
+          0.6172,
+          0.354
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.8162,
+        "mal_f1": 0.7759,
+        "acc": 0.8251,
+        "roc_auc": 0.9465,
+        "pr_auc": 0.9436,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.78395,
+        "disagree_macro_f1": 0.68155,
+        "disagree_w_correct": 0.66522,
+        "disagree_top1_hit": 0.78064,
+        "mean_weights": [
+          0.2517,
+          0.215,
+          0.4245,
+          0.1089
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.8144,
+        "mal_f1": 0.7653,
+        "acc": 0.8273,
+        "roc_auc": 0.9377,
+        "pr_auc": 0.924,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.75246,
+        "disagree_macro_f1": 0.71192,
+        "disagree_w_correct": 0.69508,
+        "disagree_top1_hit": 0.7293,
+        "mean_weights": [
+          0.0203,
+          0.0228,
+          0.7219,
+          0.2349
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.8042,
+        "mal_f1": 0.7554,
+        "acc": 0.8163,
+        "roc_auc": 0.9507,
+        "pr_auc": 0.9527,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.7686,
+        "disagree_macro_f1": 0.76843,
+        "disagree_w_correct": 0.61124,
+        "disagree_top1_hit": 0.51987,
+        "mean_weights": [
+          0.6394,
+          0.05,
+          0.0418,
+          0.2688
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.9049,
+        "mal_f1": 0.8969,
+        "acc": 0.9056,
+        "roc_auc": 0.9795,
+        "pr_auc": 0.975,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.8777,
+        "disagree_macro_f1": 0.87716,
+        "disagree_w_correct": 0.78477,
+        "disagree_top1_hit": 0.81997,
+        "mean_weights": [
+          0.1289,
+          0.0226,
+          0.1699,
+          0.6785
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9536,
+        "Seen_drift_macro_f1": 0.93397,
+        "Unseen_orig_macro_f1": 0.8628,
+        "Unseen_indep_macro_f1": 0.88897,
+        "Overall_orig_macro_f1": 0.90627,
+        "Overall_indep_macro_f1": 0.91749,
+        "Worst_drift_orig_macro_f1": 0.8144,
+        "Worst_drift_indep_macro_f1": 0.8042,
+        "Disagree_acc_seen": 0.87935,
+        "Disagree_acc_unseen_orig": 0.81648,
+        "Disagree_acc_unseen_indep": 0.85311,
+        "Disagree_acc_overall_orig": 0.85513,
+        "Disagree_w_correct_seen": 0.76554,
+        "Disagree_w_correct_unseen_orig": 0.73571,
+        "Disagree_w_correct_unseen_indep": 0.74761,
+        "Disagree_w_correct_overall_orig": 0.74446
+      }
+    },
+    "SENSE_Router": {
+      "P0_IID": {
+        "macro_f1": 0.975,
+        "mal_f1": 0.9731,
+        "acc": 0.9752,
+        "roc_auc": 0.9949,
+        "pr_auc": 0.9927,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 0.9491,
+        "disagree_macro_f1": 0.88803,
+        "disagree_w_correct": 0.85475,
+        "disagree_top1_hit": 0.9559,
+        "mean_weights": [
+          0.0776,
+          0.1722,
+          0.3437,
+          0.4064
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9775,
+        "mal_f1": 0.9759,
+        "acc": 0.9777,
+        "roc_auc": 0.9946,
+        "pr_auc": 0.9921,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 0.95674,
+        "disagree_macro_f1": 0.94682,
+        "disagree_w_correct": 0.89938,
+        "disagree_top1_hit": 0.9565,
+        "mean_weights": [
+          0.004,
+          0.0166,
+          0.3425,
+          0.6368
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9474,
+        "mal_f1": 0.9423,
+        "acc": 0.9478,
+        "roc_auc": 0.9875,
+        "pr_auc": 0.9858,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 0.91129,
+        "disagree_macro_f1": 0.86259,
+        "disagree_w_correct": 0.81461,
+        "disagree_top1_hit": 0.91998,
+        "mean_weights": [
+          0.0931,
+          0.187,
+          0.3531,
+          0.3667
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9508,
+        "mal_f1": 0.9463,
+        "acc": 0.9512,
+        "roc_auc": 0.9857,
+        "pr_auc": 0.9834,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 0.92528,
+        "disagree_macro_f1": 0.91326,
+        "disagree_w_correct": 0.86313,
+        "disagree_top1_hit": 0.92487,
+        "mean_weights": [
+          0.0102,
+          0.0286,
+          0.4279,
+          0.5333
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9772,
+        "mal_f1": 0.9755,
+        "acc": 0.9773,
+        "roc_auc": 0.9949,
+        "pr_auc": 0.9926,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 0.95659,
+        "disagree_macro_f1": 0.94344,
+        "disagree_w_correct": 0.90826,
+        "disagree_top1_hit": 0.95521,
+        "mean_weights": [
+          0.0052,
+          0.0163,
+          0.4112,
+          0.5673
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.8146,
+        "mal_f1": 0.7707,
+        "acc": 0.8251,
+        "roc_auc": 0.961,
+        "pr_auc": 0.9587,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 0.78389,
+        "disagree_macro_f1": 0.70117,
+        "disagree_w_correct": 0.7092,
+        "disagree_top1_hit": 0.7997,
+        "mean_weights": [
+          0.1061,
+          0.2167,
+          0.3998,
+          0.2774
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.8097,
+        "mal_f1": 0.7514,
+        "acc": 0.8276,
+        "roc_auc": 0.9551,
+        "pr_auc": 0.9478,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 0.75301,
+        "disagree_macro_f1": 0.73176,
+        "disagree_w_correct": 0.69969,
+        "disagree_top1_hit": 0.76423,
+        "mean_weights": [
+          0.0088,
+          0.0254,
+          0.5109,
+          0.4549
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.8852,
+        "mal_f1": 0.8652,
+        "acc": 0.8886,
+        "roc_auc": 0.9833,
+        "pr_auc": 0.9796,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 0.86605,
+        "disagree_macro_f1": 0.86531,
+        "disagree_w_correct": 0.72642,
+        "disagree_top1_hit": 0.83025,
+        "mean_weights": [
+          0.2602,
+          0.1194,
+          0.0886,
+          0.5318
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.9286,
+        "mal_f1": 0.9242,
+        "acc": 0.9289,
+        "roc_auc": 0.9847,
+        "pr_auc": 0.9802,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 0.9105,
+        "disagree_macro_f1": 0.90966,
+        "disagree_w_correct": 0.83823,
+        "disagree_top1_hit": 0.86358,
+        "mean_weights": [
+          0.0446,
+          0.0306,
+          0.1761,
+          0.7488
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.975,
+        "Seen_drift_macro_f1": 0.95857,
+        "Unseen_orig_macro_f1": 0.86717,
+        "Unseen_indep_macro_f1": 0.93033,
+        "Overall_orig_macro_f1": 0.92174,
+        "Overall_indep_macro_f1": 0.94881,
+        "Worst_drift_orig_macro_f1": 0.8097,
+        "Worst_drift_indep_macro_f1": 0.8852,
+        "Disagree_acc_seen": 0.9311,
+        "Disagree_acc_unseen_orig": 0.83116,
+        "Disagree_acc_unseen_indep": 0.91105,
+        "Disagree_acc_overall_orig": 0.89084,
+        "Disagree_w_correct_seen": 0.85904,
+        "Disagree_w_correct_unseen_orig": 0.77238,
+        "Disagree_w_correct_unseen_indep": 0.8243,
+        "Disagree_w_correct_overall_orig": 0.82129
+      }
+    },
+    "Oracle_Router": {
+      "P0_IID": {
+        "macro_f1": 0.9964,
+        "mal_f1": 0.9962,
+        "acc": 0.9964,
+        "roc_auc": 1.0,
+        "pr_auc": 0.9999,
+        "disagree_count": 48076,
+        "disagree_frac": 0.41805,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.013,
+          0.0624,
+          0.2041,
+          0.7205
+        ]
+      },
+      "P1_StatDrift": {
+        "macro_f1": 0.9964,
+        "mal_f1": 0.9961,
+        "acc": 0.9964,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "disagree_count": 49904,
+        "disagree_frac": 0.43395,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0083,
+          0.087,
+          0.2188,
+          0.6859
+        ]
+      },
+      "P2_ScaleDown": {
+        "macro_f1": 0.9884,
+        "mal_f1": 0.9874,
+        "acc": 0.9884,
+        "roc_auc": 0.9998,
+        "pr_auc": 0.9997,
+        "disagree_count": 12659,
+        "disagree_frac": 0.45753,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0165,
+          0.1024,
+          0.2424,
+          0.6386
+        ]
+      },
+      "P3_JointDrift": {
+        "macro_f1": 0.9887,
+        "mal_f1": 0.9878,
+        "acc": 0.9887,
+        "roc_auc": 0.9998,
+        "pr_auc": 0.9998,
+        "disagree_count": 14388,
+        "disagree_frac": 0.50197,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0136,
+          0.0795,
+          0.2631,
+          0.6438
+        ]
+      },
+      "P4_Unseen_MultScale": {
+        "macro_f1": 0.9965,
+        "mal_f1": 0.9963,
+        "acc": 0.9965,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "disagree_count": 50883,
+        "disagree_frac": 0.44246,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0082,
+          0.0971,
+          0.2109,
+          0.6838
+        ]
+      },
+      "P5_Unseen_ScaleUp": {
+        "macro_f1": 0.9159,
+        "mal_f1": 0.9029,
+        "acc": 0.9179,
+        "roc_auc": 0.9995,
+        "pr_auc": 0.9995,
+        "disagree_count": 49411,
+        "disagree_frac": 0.42966,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0671,
+          0.2228,
+          0.3182,
+          0.3919
+        ]
+      },
+      "P6_Unseen_Compound": {
+        "macro_f1": 0.9363,
+        "mal_f1": 0.9233,
+        "acc": 0.939,
+        "roc_auc": 0.9995,
+        "pr_auc": 0.9994,
+        "disagree_count": 40188,
+        "disagree_frac": 0.45115,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0511,
+          0.1723,
+          0.3669,
+          0.4096
+        ]
+      },
+      "P5_IndepBG": {
+        "macro_f1": 0.9879,
+        "mal_f1": 0.9869,
+        "acc": 0.988,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "disagree_count": 85308,
+        "disagree_frac": 0.74181,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0067,
+          0.1318,
+          0.4243,
+          0.4372
+        ]
+      },
+      "P6_IndepBG": {
+        "macro_f1": 0.9925,
+        "mal_f1": 0.9924,
+        "acc": 0.9925,
+        "roc_auc": 0.9999,
+        "pr_auc": 0.9999,
+        "disagree_count": 59991,
+        "disagree_frac": 0.7101,
+        "disagree_acc": 1.0,
+        "disagree_macro_f1": 1.0,
+        "disagree_w_correct": 1.0,
+        "disagree_top1_hit": 1.0,
+        "mean_weights": [
+          0.0096,
+          0.1342,
+          0.4362,
+          0.42
+        ]
+      },
+      "SUMMARY": {
+        "IID_macro_f1": 0.9964,
+        "Seen_drift_macro_f1": 0.99117,
+        "Unseen_orig_macro_f1": 0.94957,
+        "Unseen_indep_macro_f1": 0.9923,
+        "Overall_orig_macro_f1": 0.97409,
+        "Overall_indep_macro_f1": 0.9924,
+        "Worst_drift_orig_macro_f1": 0.9159,
+        "Worst_drift_indep_macro_f1": 0.9879,
+        "Disagree_acc_seen": 1.0,
+        "Disagree_acc_unseen_orig": 1.0,
+        "Disagree_acc_unseen_indep": 1.0,
+        "Disagree_acc_overall_orig": 1.0,
+        "Disagree_w_correct_seen": 1.0,
+        "Disagree_w_correct_unseen_orig": 1.0,
+        "Disagree_w_correct_unseen_indep": 1.0,
+        "Disagree_w_correct_overall_orig": 1.0
+      }
+    }
+  }
+}

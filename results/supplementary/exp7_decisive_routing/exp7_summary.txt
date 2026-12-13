@@ -1,0 +1,267 @@
+===============================================================================================
+RQ1: DOES EXPERT ROBUSTNESS GUARANTEE ROUTING ROBUSTNESS? (6-DS MEAN & FOCUS-3 MEAN)
+===============================================================================================
+Router                     | P0(IID)  | Seen(P1-3) | UnsO(P4-6) | Drop(S->U) | Gap2Orac(U) | Focus3 UnsO
+Calibrated_Best_Val_Expert |   0.8436 |     0.8323 |     0.7247 |    -0.1076 |     -0.2408 |      0.5520
+Calibrated_MLP_Hard_Gate   |   0.8486 |     0.8423 |     0.7045 |    -0.1378 |     -0.2610 |      0.6508
+Calibrated_MLP_Soft_Gate   |   0.8832 |     0.8674 |     0.8053 |    -0.0622 |     -0.1602 |      0.6545
+Evidence_MLP_Router        |   0.8820 |     0.8566 |     0.8086 |    -0.0480 |     -0.1568 |      0.6591
+Calibrated_Uniform_Fusion  |   0.9321 |     0.9039 |     0.8686 |    -0.0354 |     -0.0969 |      0.7623
+Calibrated_Shift_Only      |   0.9262 |     0.9037 |     0.8754 |    -0.0283 |     -0.0901 |      0.7718
+SENSE_Router               |   0.9280 |     0.9154 |     0.8778 |    -0.0376 |     -0.0876 |      0.7769
+Oracle_Router              |   0.9767 |     0.9785 |     0.9655 |    -0.0130 |     +0.0000 |      0.9392
+
+===============================================================================================
+RQ2A: FULL 6-DATASET SUMMARY (ALL 8 ROUTERS + ResMLP_AllFeats)
+===============================================================================================
+Method                     | Ov-Orig  | Uns-Orig | Ov-Indep | Uns-Indep | Worst-O  | Worst-I  | F3 Ov-O  | F3 Uns-I
+Calibrated_Best_Val_Expert |   0.7878 |   0.7247 |   0.8058 |    0.7666 |   0.6368 |   0.7012 |   0.6385 |   0.6624
+Calibrated_MLP_Hard_Gate   |   0.7841 |   0.7045 |   0.7890 |    0.7158 |   0.5872 |   0.6182 |   0.6942 |   0.6686
+Calibrated_MLP_Soft_Gate   |   0.8430 |   0.8053 |   0.8391 |    0.7961 |   0.7361 |   0.7383 |   0.7186 |   0.6760
+Evidence_MLP_Router        |   0.8397 |   0.8086 |   0.8367 |    0.8018 |   0.7604 |   0.7432 |   0.7119 |   0.6836
+Calibrated_Uniform_Fusion  |   0.8928 |   0.8686 |   0.8797 |    0.8380 |   0.8275 |   0.7758 |   0.8106 |   0.7390
+Calibrated_Shift_Only      |   0.8947 |   0.8754 |   0.8806 |    0.8423 |   0.8434 |   0.7469 |   0.8114 |   0.7572
+SENSE_Router               |   0.9011 |   0.8778 |   0.8801 |    0.8288 |   0.8441 |   0.7374 |   0.8242 |   0.7608
+Oracle_Router              |   0.9726 |   0.9655 |   0.9737 |    0.9679 |   0.9498 |   0.9510 |   0.9530 |   0.9395
+ResMLP_AllFeats            |   0.8924 |   0.8813 |   0.8712 |    0.8318 |   0.8444 |   0.7692 |   0.8107 |   0.7608
+
+===============================================================================================
+RQ2B: PER-DATASET BREAKDOWN (Unseen-Orig / Unseen-IndepBG / Overall-Orig / Worst-Drift-Orig)
+===============================================================================================
+
+--- Overall-Orig (P0-P6) ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.9997 |     0.6344 |     0.9994 |     0.8122 |     0.8868 |     0.3944 |    0.7878
+Calibrated_MLP_Hard_Gate   |     0.7842 |     0.7259 |     0.9921 |     0.8459 |     0.8924 |     0.4643 |    0.7841
+Calibrated_MLP_Soft_Gate   |     0.9924 |     0.6697 |     0.9899 |     0.9201 |     0.8956 |     0.5906 |    0.8430
+Evidence_MLP_Router        |     0.9954 |     0.7141 |     0.9921 |     0.9148 |     0.9043 |     0.5174 |    0.8397
+Calibrated_Uniform_Fusion  |     0.9987 |     0.7924 |     0.9969 |     0.9295 |     0.8824 |     0.7569 |    0.8928
+Calibrated_Shift_Only      |     0.9997 |     0.7733 |     0.9991 |     0.9354 |     0.9021 |     0.7590 |    0.8947
+SENSE_Router               |     0.9997 |     0.7753 |     0.9995 |     0.9348 |     0.9162 |     0.7810 |    0.9011
+Oracle_Router              |     1.0000 |     0.9193 |     1.0000 |     0.9769 |     0.9734 |     0.9662 |    0.9726
+ResMLP_AllFeats            |     0.9943 |     0.7213 |     0.9945 |     0.9335 |     0.8976 |     0.8133 |    0.8924
+
+--- Unseen-Orig (P4-P6) ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.9995 |     0.5136 |     0.9994 |     0.6931 |     0.7847 |     0.3578 |    0.7247
+Calibrated_MLP_Hard_Gate   |     0.4971 |     0.6942 |     0.9857 |     0.7916 |     0.7929 |     0.4654 |    0.7045
+Calibrated_MLP_Soft_Gate   |     0.9844 |     0.5900 |     0.9806 |     0.9031 |     0.8001 |     0.5733 |    0.8053
+Evidence_MLP_Router        |     0.9911 |     0.6718 |     0.9819 |     0.9017 |     0.8201 |     0.4854 |    0.8086
+Calibrated_Uniform_Fusion  |     0.9971 |     0.7923 |     0.9973 |     0.9301 |     0.8251 |     0.6696 |    0.8686
+Calibrated_Shift_Only      |     0.9997 |     0.7654 |     0.9996 |     0.9373 |     0.8527 |     0.6974 |    0.8754
+SENSE_Router               |     0.9997 |     0.7663 |     0.9996 |     0.9369 |     0.8560 |     0.7084 |    0.8778
+Oracle_Router              |     1.0000 |     0.9238 |     1.0000 |     0.9751 |     0.9481 |     0.9458 |    0.9655
+ResMLP_AllFeats            |     0.9931 |     0.7349 |     0.9883 |     0.9330 |     0.8309 |     0.8075 |    0.8813
+
+--- Overall-IndepBG ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.9384 |     0.6977 |     0.9849 |     0.8540 |     0.9339 |     0.4259 |    0.8058
+Calibrated_MLP_Hard_Gate   |     0.8176 |     0.7207 |     0.9763 |     0.8345 |     0.9383 |     0.4465 |    0.7890
+Calibrated_MLP_Soft_Gate   |     0.9903 |     0.6956 |     0.9626 |     0.8982 |     0.9402 |     0.5477 |    0.8391
+Evidence_MLP_Router        |     0.9735 |     0.7168 |     0.9863 |     0.8933 |     0.9379 |     0.5126 |    0.8367
+Calibrated_Uniform_Fusion  |     0.9875 |     0.7634 |     0.9758 |     0.9132 |     0.9009 |     0.7375 |    0.8797
+Calibrated_Shift_Only      |     0.9709 |     0.7656 |     0.9742 |     0.9230 |     0.9089 |     0.7409 |    0.8806
+SENSE_Router               |     0.9708 |     0.7644 |     0.9460 |     0.9120 |     0.9388 |     0.7487 |    0.8801
+Oracle_Router              |     1.0000 |     0.8968 |     0.9999 |     0.9829 |     0.9907 |     0.9718 |    0.9737
+ResMLP_AllFeats            |     0.9673 |     0.6928 |     0.9622 |     0.9044 |     0.9254 |     0.7752 |    0.8712
+
+--- Unseen-IndepBG ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.8566 |     0.6615 |     0.9655 |     0.7905 |     0.8945 |     0.4312 |    0.7666
+Calibrated_MLP_Hard_Gate   |     0.5750 |     0.6820 |     0.9488 |     0.7649 |     0.9001 |     0.4239 |    0.7158
+Calibrated_MLP_Soft_Gate   |     0.9795 |     0.6505 |     0.9171 |     0.8521 |     0.9041 |     0.4732 |    0.7961
+Evidence_MLP_Router        |     0.9400 |     0.6781 |     0.9683 |     0.8516 |     0.8985 |     0.4742 |    0.8018
+Calibrated_Uniform_Fusion  |     0.9712 |     0.7247 |     0.9480 |     0.8921 |     0.8682 |     0.6242 |    0.8380
+Calibrated_Shift_Only      |     0.9323 |     0.7476 |     0.9416 |     0.9084 |     0.8687 |     0.6552 |    0.8423
+SENSE_Router               |     0.9320 |     0.7408 |     0.8747 |     0.8838 |     0.9086 |     0.6331 |    0.8288
+Oracle_Router              |     1.0000 |     0.8711 |     0.9997 |     0.9891 |     0.9886 |     0.9587 |    0.9679
+ResMLP_AllFeats            |     0.9301 |     0.6682 |     0.9128 |     0.8652 |     0.8958 |     0.7184 |    0.8318
+
+--- Worst-Drift-Orig ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.9993 |     0.2859 |     0.9985 |     0.5786 |     0.6673 |     0.2914 |    0.6368
+Calibrated_MLP_Hard_Gate   |     0.2061 |     0.5723 |     0.9719 |     0.7238 |     0.6820 |     0.3670 |    0.5872
+Calibrated_MLP_Soft_Gate   |     0.9574 |     0.4204 |     0.9658 |     0.8734 |     0.6926 |     0.5069 |    0.7361
+Evidence_MLP_Router        |     0.9738 |     0.6082 |     0.9641 |     0.8607 |     0.7217 |     0.4339 |    0.7604
+Calibrated_Uniform_Fusion  |     0.9918 |     0.7535 |     0.9894 |     0.8957 |     0.7467 |     0.5879 |    0.8275
+Calibrated_Shift_Only      |     0.9994 |     0.7296 |     0.9957 |     0.9134 |     0.7954 |     0.6268 |    0.8434
+SENSE_Router               |     0.9994 |     0.7356 |     0.9987 |     0.9127 |     0.7904 |     0.6279 |    0.8441
+Oracle_Router              |     1.0000 |     0.8987 |     1.0000 |     0.9673 |     0.9168 |     0.9161 |    0.9498
+ResMLP_AllFeats            |     0.9823 |     0.6626 |     0.9722 |     0.9021 |     0.7596 |     0.7875 |    0.8444
+
+--- Worst-Drift-IndepBG ---
+Method                     | unsw_nb15  | ton_iot    | cic_ids201 | bot_iot_st | cic_infilt | ton_iot_cr | 6-DS Mean
+Calibrated_Best_Val_Expert |     0.7760 |     0.5810 |     0.9384 |     0.6833 |     0.8430 |     0.3854 |    0.7012
+Calibrated_MLP_Hard_Gate   |     0.3396 |     0.6046 |     0.9139 |     0.6243 |     0.8516 |     0.3751 |    0.6182
+Calibrated_MLP_Soft_Gate   |     0.9604 |     0.6000 |     0.8670 |     0.7364 |     0.8583 |     0.4077 |    0.7383
+Evidence_MLP_Router        |     0.8949 |     0.5786 |     0.9447 |     0.7702 |     0.8494 |     0.4215 |    0.7432
+Calibrated_Uniform_Fusion  |     0.9504 |     0.6368 |     0.9133 |     0.8245 |     0.8357 |     0.4942 |    0.7758
+Calibrated_Shift_Only      |     0.7974 |     0.6686 |     0.8303 |     0.8442 |     0.7896 |     0.5512 |    0.7469
+SENSE_Router               |     0.7968 |     0.6602 |     0.7909 |     0.8410 |     0.8583 |     0.4773 |    0.7374
+Oracle_Router              |     0.9999 |     0.8134 |     0.9991 |     0.9710 |     0.9796 |     0.9428 |    0.9510
+ResMLP_AllFeats            |     0.8898 |     0.6123 |     0.8593 |     0.7788 |     0.8596 |     0.6151 |    0.7692
+
+===============================================================================================
+RQ2C: PAIRED DIFFERENCES & 95% CIs (n=18 DATASET x SEED PAIRS)
+===============================================================================================
+
+>>> Anchor: SENSE_Router
+  [Ov-Orig]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1170 | 95%CI_boot=[+0.0629, +0.1753] | p_t=9.091e-04 | p_wilc=1.526e-05 | W/T/L=17/0/1
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0581 | 95%CI_boot=[+0.0266, +0.0955] | p_t=5.248e-03 | p_wilc=1.526e-05 | W/T/L=17/0/1
+    vs Evidence_MLP_Router       : diff=+0.0614 | 95%CI_boot=[+0.0210, +0.1134] | p_t=2.190e-02 | p_wilc=3.815e-05 | W/T/L=17/0/1
+    vs Calibrated_Uniform_Fusion : diff=+0.0083 | 95%CI_boot=[-0.0000, +0.0170] | p_t=7.966e-02 | p_wilc=4.828e-02 | W/T/L=14/0/4
+    vs Calibrated_Shift_Only     : diff=+0.0063 | 95%CI_boot=[+0.0017, +0.0123] | p_t=3.837e-02 | p_wilc=7.982e-02 | W/T/L=10/2/6
+    vs ResMLP_AllFeats           : diff=+0.0087 | 95%CI_boot=[-0.0095, +0.0268] | p_t=3.743e-01 | p_wilc=7.368e-02 | W/T/L=12/0/6
+  [Uns-Orig]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1733 | 95%CI_boot=[+0.0932, +0.2680] | p_t=1.384e-03 | p_wilc=5.341e-05 | W/T/L=16/0/2
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0726 | 95%CI_boot=[+0.0430, +0.1061] | p_t=4.703e-04 | p_wilc=7.629e-06 | W/T/L=18/0/0
+    vs Evidence_MLP_Router       : diff=+0.0692 | 95%CI_boot=[+0.0348, +0.1141] | p_t=4.583e-03 | p_wilc=7.629e-06 | W/T/L=18/0/0
+    vs Calibrated_Uniform_Fusion : diff=+0.0092 | 95%CI_boot=[-0.0017, +0.0204] | p_t=1.232e-01 | p_wilc=5.521e-02 | W/T/L=14/1/3
+    vs Calibrated_Shift_Only     : diff=+0.0025 | 95%CI_boot=[-0.0004, +0.0064] | p_t=1.915e-01 | p_wilc=5.382e-01 | W/T/L=8/1/9
+    vs ResMLP_AllFeats           : diff=-0.0035 | 95%CI_boot=[-0.0302, +0.0192] | p_t=7.944e-01 | p_wilc=3.038e-01 | W/T/L=11/0/7
+  [Ov-Indep]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.0911 | 95%CI_boot=[+0.0402, +0.1459] | p_t=4.190e-03 | p_wilc=4.005e-03 | W/T/L=14/0/4
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0410 | 95%CI_boot=[+0.0061, +0.0816] | p_t=5.547e-02 | p_wilc=1.674e-01 | W/T/L=9/0/9
+    vs Evidence_MLP_Router       : diff=+0.0434 | 95%CI_boot=[+0.0037, +0.0917] | p_t=7.772e-02 | p_wilc=1.445e-01 | W/T/L=10/0/8
+    vs Calibrated_Uniform_Fusion : diff=+0.0004 | 95%CI_boot=[-0.0103, +0.0113] | p_t=9.482e-01 | p_wilc=7.987e-01 | W/T/L=9/0/9
+    vs Calibrated_Shift_Only     : diff=-0.0005 | 95%CI_boot=[-0.0099, +0.0092] | p_t=9.228e-01 | p_wilc=6.397e-01 | W/T/L=6/0/12
+    vs ResMLP_AllFeats           : diff=+0.0089 | 95%CI_boot=[-0.0113, +0.0307] | p_t=4.362e-01 | p_wilc=3.692e-01 | W/T/L=11/0/7
+  [Uns-Indep]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1131 | 95%CI_boot=[+0.0443, +0.1845] | p_t=7.094e-03 | p_wilc=4.005e-03 | W/T/L=14/0/4
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0327 | 95%CI_boot=[-0.0061, +0.0715] | p_t=1.288e-01 | p_wilc=2.288e-01 | W/T/L=9/0/9
+    vs Evidence_MLP_Router       : diff=+0.0270 | 95%CI_boot=[-0.0141, +0.0669] | p_t=2.186e-01 | p_wilc=2.462e-01 | W/T/L=10/0/8
+    vs Calibrated_Uniform_Fusion : diff=-0.0092 | 95%CI_boot=[-0.0291, +0.0091] | p_t=3.690e-01 | p_wilc=5.798e-01 | W/T/L=8/0/10
+    vs Calibrated_Shift_Only     : diff=-0.0135 | 95%CI_boot=[-0.0312, +0.0031] | p_t=1.519e-01 | p_wilc=5.994e-02 | W/T/L=3/0/15
+    vs ResMLP_AllFeats           : diff=-0.0029 | 95%CI_boot=[-0.0352, +0.0273] | p_t=8.604e-01 | p_wilc=7.987e-01 | W/T/L=11/0/7
+  [Worst-O]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.2569 | 95%CI_boot=[+0.1370, +0.4010] | p_t=1.719e-03 | p_wilc=1.526e-05 | W/T/L=17/0/1
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.1080 | 95%CI_boot=[+0.0612, +0.1649] | p_t=1.062e-03 | p_wilc=2.328e-04 | W/T/L=17/0/1
+    vs Evidence_MLP_Router       : diff=+0.0837 | 95%CI_boot=[+0.0484, +0.1258] | p_t=8.507e-04 | p_wilc=7.629e-06 | W/T/L=18/0/0
+    vs Calibrated_Uniform_Fusion : diff=+0.0166 | 95%CI_boot=[+0.0046, +0.0294] | p_t=1.885e-02 | p_wilc=1.761e-02 | W/T/L=14/0/4
+    vs Calibrated_Shift_Only     : diff=+0.0007 | 95%CI_boot=[-0.0019, +0.0035] | p_t=6.265e-01 | p_wilc=7.299e-01 | W/T/L=7/4/7
+    vs ResMLP_AllFeats           : diff=-0.0002 | 95%CI_boot=[-0.0410, +0.0365] | p_t=9.908e-01 | p_wilc=3.247e-01 | W/T/L=11/0/7
+  [Worst-I]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1192 | 95%CI_boot=[+0.0286, +0.2185] | p_t=2.987e-02 | p_wilc=2.685e-02 | W/T/L=12/0/6
+    vs Calibrated_MLP_Soft_Gate  : diff=-0.0009 | 95%CI_boot=[-0.0588, +0.0582] | p_t=9.771e-01 | p_wilc=9.661e-01 | W/T/L=10/0/8
+    vs Evidence_MLP_Router       : diff=-0.0058 | 95%CI_boot=[-0.0613, +0.0440] | p_t=8.372e-01 | p_wilc=7.337e-01 | W/T/L=9/0/9
+    vs Calibrated_Uniform_Fusion : diff=-0.0384 | 95%CI_boot=[-0.0770, -0.0035] | p_t=6.512e-02 | p_wilc=1.964e-01 | W/T/L=8/0/10
+    vs Calibrated_Shift_Only     : diff=-0.0095 | 95%CI_boot=[-0.0309, +0.0122] | p_t=4.144e-01 | p_wilc=1.850e-01 | W/T/L=4/1/13
+    vs ResMLP_AllFeats           : diff=-0.0317 | 95%CI_boot=[-0.0804, +0.0149] | p_t=2.196e-01 | p_wilc=2.121e-01 | W/T/L=7/0/11
+
+>>> Anchor: Calibrated_Shift_Only
+  [Ov-Orig]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1106 | 95%CI_boot=[+0.0580, +0.1664] | p_t=1.041e-03 | p_wilc=1.450e-04 | W/T/L=15/0/3
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0517 | 95%CI_boot=[+0.0219, +0.0873] | p_t=7.904e-03 | p_wilc=3.281e-04 | W/T/L=16/0/2
+    vs Evidence_MLP_Router       : diff=+0.0551 | 95%CI_boot=[+0.0172, +0.1058] | p_t=3.257e-02 | p_wilc=6.714e-04 | W/T/L=16/0/2
+    vs Calibrated_Uniform_Fusion : diff=+0.0019 | 95%CI_boot=[-0.0040, +0.0075] | p_t=5.317e-01 | p_wilc=2.462e-01 | W/T/L=13/0/5
+    vs SENSE_Router              : diff=-0.0063 | 95%CI_boot=[-0.0123, -0.0017] | p_t=3.837e-02 | p_wilc=7.982e-02 | W/T/L=6/2/10
+    vs ResMLP_AllFeats           : diff=+0.0023 | 95%CI_boot=[-0.0160, +0.0209] | p_t=8.111e-01 | p_wilc=1.987e-01 | W/T/L=12/0/6
+  [Uns-Orig]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1709 | 95%CI_boot=[+0.0912, +0.2646] | p_t=1.466e-03 | p_wilc=3.815e-05 | W/T/L=16/0/2
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0701 | 95%CI_boot=[+0.0412, +0.1033] | p_t=5.376e-04 | p_wilc=7.629e-06 | W/T/L=18/0/0
+    vs Evidence_MLP_Router       : diff=+0.0667 | 95%CI_boot=[+0.0328, +0.1114] | p_t=5.897e-03 | p_wilc=7.629e-06 | W/T/L=18/0/0
+    vs Calibrated_Uniform_Fusion : diff=+0.0068 | 95%CI_boot=[-0.0027, +0.0158] | p_t=1.777e-01 | p_wilc=4.828e-02 | W/T/L=15/0/3
+    vs SENSE_Router              : diff=-0.0025 | 95%CI_boot=[-0.0064, +0.0004] | p_t=1.915e-01 | p_wilc=5.382e-01 | W/T/L=9/1/8
+    vs ResMLP_AllFeats           : diff=-0.0059 | 95%CI_boot=[-0.0329, +0.0173] | p_t=6.610e-01 | p_wilc=4.951e-01 | W/T/L=11/0/7
+  [Ov-Indep]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.0916 | 95%CI_boot=[+0.0419, +0.1449] | p_t=3.205e-03 | p_wilc=1.579e-03 | W/T/L=13/0/5
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0415 | 95%CI_boot=[+0.0074, +0.0808] | p_t=4.810e-02 | p_wilc=9.874e-02 | W/T/L=11/0/7
+    vs Evidence_MLP_Router       : diff=+0.0439 | 95%CI_boot=[+0.0058, +0.0911] | p_t=7.060e-02 | p_wilc=1.187e-01 | W/T/L=10/0/8
+    vs Calibrated_Uniform_Fusion : diff=+0.0009 | 95%CI_boot=[-0.0054, +0.0067] | p_t=7.873e-01 | p_wilc=8.317e-01 | W/T/L=11/0/7
+    vs SENSE_Router              : diff=+0.0005 | 95%CI_boot=[-0.0092, +0.0099] | p_t=9.228e-01 | p_wilc=6.397e-01 | W/T/L=12/0/6
+    vs ResMLP_AllFeats           : diff=+0.0094 | 95%CI_boot=[-0.0113, +0.0310] | p_t=4.089e-01 | p_wilc=3.465e-01 | W/T/L=11/0/7
+  [Uns-Indep]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1266 | 95%CI_boot=[+0.0617, +0.1965] | p_t=2.350e-03 | p_wilc=1.930e-03 | W/T/L=13/0/5
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0462 | 95%CI_boot=[+0.0077, +0.0872] | p_t=4.288e-02 | p_wilc=8.977e-02 | W/T/L=11/0/7
+    vs Evidence_MLP_Router       : diff=+0.0405 | 95%CI_boot=[+0.0035, +0.0802] | p_t=6.169e-02 | p_wilc=1.084e-01 | W/T/L=11/0/7
+    vs Calibrated_Uniform_Fusion : diff=+0.0043 | 95%CI_boot=[-0.0093, +0.0172] | p_t=5.495e-01 | p_wilc=4.951e-01 | W/T/L=10/0/8
+    vs SENSE_Router              : diff=+0.0135 | 95%CI_boot=[-0.0031, +0.0312] | p_t=1.519e-01 | p_wilc=5.994e-02 | W/T/L=15/0/3
+    vs ResMLP_AllFeats           : diff=+0.0106 | 95%CI_boot=[-0.0210, +0.0398] | p_t=5.183e-01 | p_wilc=2.837e-01 | W/T/L=12/0/6
+  [Worst-O]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.2562 | 95%CI_boot=[+0.1357, +0.4002] | p_t=1.750e-03 | p_wilc=3.815e-05 | W/T/L=16/0/2
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.1073 | 95%CI_boot=[+0.0613, +0.1631] | p_t=9.814e-04 | p_wilc=2.289e-05 | W/T/L=17/0/1
+    vs Evidence_MLP_Router       : diff=+0.0830 | 95%CI_boot=[+0.0473, +0.1263] | p_t=1.094e-03 | p_wilc=2.289e-05 | W/T/L=17/0/1
+    vs Calibrated_Uniform_Fusion : diff=+0.0159 | 95%CI_boot=[+0.0031, +0.0288] | p_t=2.797e-02 | p_wilc=2.081e-02 | W/T/L=14/0/4
+    vs SENSE_Router              : diff=-0.0007 | 95%CI_boot=[-0.0035, +0.0019] | p_t=6.265e-01 | p_wilc=7.299e-01 | W/T/L=7/4/7
+    vs ResMLP_AllFeats           : diff=-0.0010 | 95%CI_boot=[-0.0407, +0.0354] | p_t=9.622e-01 | p_wilc=3.380e-01 | W/T/L=11/0/7
+  [Worst-I]
+    vs Calibrated_MLP_Hard_Gate  : diff=+0.1287 | 95%CI_boot=[+0.0370, +0.2308] | p_t=2.071e-02 | p_wilc=3.423e-02 | W/T/L=13/0/5
+    vs Calibrated_MLP_Soft_Gate  : diff=+0.0086 | 95%CI_boot=[-0.0515, +0.0740] | p_t=7.977e-01 | p_wilc=9.661e-01 | W/T/L=9/0/9
+    vs Evidence_MLP_Router       : diff=+0.0037 | 95%CI_boot=[-0.0519, +0.0570] | p_t=9.006e-01 | p_wilc=8.650e-01 | W/T/L=10/0/8
+    vs Calibrated_Uniform_Fusion : diff=-0.0289 | 95%CI_boot=[-0.0668, +0.0074] | p_t=1.579e-01 | p_wilc=2.288e-01 | W/T/L=7/0/11
+    vs SENSE_Router              : diff=+0.0095 | 95%CI_boot=[-0.0122, +0.0309] | p_t=4.144e-01 | p_wilc=1.850e-01 | W/T/L=13/1/4
+    vs ResMLP_AllFeats           : diff=-0.0223 | 95%CI_boot=[-0.0664, +0.0209] | p_t=3.445e-01 | p_wilc=3.247e-01 | W/T/L=7/0/11
+
+===============================================================================================
+RQ3: DISAGREEMENT-SAMPLE ACCURACY & WEIGHT ON CORRECT EXPERTS
+===============================================================================================
+
+--- Disagreement Fraction (% of test flows where 4 calibrated experts disagree) ---
+  unsw_nb15         : P0= 0.02% | Seen= 5.36% | Unseen-Orig=60.32% | Unseen-Indep=51.03%
+  ton_iot           : P0=28.26% | Seen=44.64% | Unseen-Orig=58.78% | Unseen-Indep=46.09%
+  cic_ids2018       : P0= 3.24% | Seen=19.20% | Unseen-Orig=16.82% | Unseen-Indep=39.27%
+  bot_iot_strict    : P0=19.08% | Seen=28.46% | Unseen-Orig=50.44% | Unseen-Indep=53.87%
+  cic_infiltration  : P0=41.30% | Seen=46.93% | Unseen-Orig=43.25% | Unseen-Indep=62.58%
+  ton_iot_crossday  : P0=89.03% | Seen=89.49% | Unseen-Orig=84.02% | Unseen-Indep=84.67%
+
+--- RQ3 Table: 6-DS Mean & Focus-3 Mean on Disagreement Samples ---
+Router                     | DisAcc(Seen) | DisAcc(UnsO) | DisAcc(UnsI) | WCorr(Seen) | WCorr(UnsO) | WCorr(UnsI) | F3 DisAcc(UO) | F3 WCorr(UO)
+Calibrated_Best_Val_Expert |       0.7804 |       0.6459 |       0.7382 |      0.7804 |      0.6459 |      0.7382 |        0.4584 |       0.4584
+Calibrated_MLP_Hard_Gate   |       0.7606 |       0.6400 |       0.6492 |      0.7606 |      0.6400 |      0.6492 |        0.5970 |       0.5970
+Calibrated_MLP_Soft_Gate   |       0.8153 |       0.7478 |       0.7423 |      0.7411 |      0.6828 |      0.6747 |        0.5767 |       0.5768
+Evidence_MLP_Router        |       0.8094 |       0.7603 |       0.7733 |      0.7536 |      0.6940 |      0.7070 |        0.5978 |       0.5870
+Calibrated_Uniform_Fusion  |       0.8577 |       0.8485 |       0.8055 |      0.6465 |      0.6529 |      0.6278 |        0.7310 |       0.5864
+Calibrated_Shift_Only      |       0.8587 |       0.8576 |       0.8218 |      0.7414 |      0.7479 |      0.7147 |        0.7395 |       0.6548
+SENSE_Router               |       0.8775 |       0.8625 |       0.8027 |      0.7879 |      0.7687 |      0.7360 |        0.7496 |       0.6656
+Oracle_Router              |       1.0000 |       1.0000 |       1.0000 |      1.0000 |      1.0000 |      1.0000 |        1.0000 |       1.0000
+
+--- RQ3 Per-Dataset Disagreement Accuracy (Unseen-Orig / Unseen-IndepBG) & WCorr (Unseen-Orig / Unseen-IndepBG) ---
+
+  [cic_infiltration]
+    Calibrated_Best_Val_Expert | DisAcc(UO/UI)=0.6803 / 0.8726 | WCorr(UO/UI)=0.6803 / 0.8726
+    Calibrated_MLP_Hard_Gate   | DisAcc(UO/UI)=0.6946 / 0.8795 | WCorr(UO/UI)=0.6946 / 0.8795
+    Calibrated_MLP_Soft_Gate   | DisAcc(UO/UI)=0.7068 / 0.8852 | WCorr(UO/UI)=0.7054 / 0.8821
+    Evidence_MLP_Router        | DisAcc(UO/UI)=0.7432 / 0.8780 | WCorr(UO/UI)=0.7382 / 0.8702
+    Calibrated_Uniform_Fusion  | DisAcc(UO/UI)=0.7451 / 0.8189 | WCorr(UO/UI)=0.5845 / 0.6016
+    Calibrated_Shift_Only      | DisAcc(UO/UI)=0.7937 / 0.8317 | WCorr(UO/UI)=0.7218 / 0.7314
+    SENSE_Router               | DisAcc(UO/UI)=0.8066 / 0.8874 | WCorr(UO/UI)=0.7565 / 0.8083
+    Oracle_Router              | DisAcc(UO/UI)=1.0000 / 1.0000 | WCorr(UO/UI)=1.0000 / 1.0000
+
+  [ton_iot]
+    Calibrated_Best_Val_Expert | DisAcc(UO/UI)=0.3323 / 0.5270 | WCorr(UO/UI)=0.3323 / 0.5270
+    Calibrated_MLP_Hard_Gate   | DisAcc(UO/UI)=0.6209 / 0.5801 | WCorr(UO/UI)=0.6209 / 0.5801
+    Calibrated_MLP_Soft_Gate   | DisAcc(UO/UI)=0.4474 / 0.5065 | WCorr(UO/UI)=0.4486 / 0.5003
+    Evidence_MLP_Router        | DisAcc(UO/UI)=0.5676 / 0.5634 | WCorr(UO/UI)=0.5522 / 0.5631
+    Calibrated_Uniform_Fusion  | DisAcc(UO/UI)=0.7724 / 0.6738 | WCorr(UO/UI)=0.6236 / 0.5777
+    Calibrated_Shift_Only      | DisAcc(UO/UI)=0.7182 / 0.7202 | WCorr(UO/UI)=0.6290 / 0.6332
+    SENSE_Router               | DisAcc(UO/UI)=0.7215 / 0.7066 | WCorr(UO/UI)=0.6186 / 0.6262
+    Oracle_Router              | DisAcc(UO/UI)=1.0000 / 1.0000 | WCorr(UO/UI)=1.0000 / 1.0000
+
+  [ton_iot_crossday]
+    Calibrated_Best_Val_Expert | DisAcc(UO/UI)=0.3625 / 0.4728 | WCorr(UO/UI)=0.3625 / 0.4728
+    Calibrated_MLP_Hard_Gate   | DisAcc(UO/UI)=0.4754 / 0.4182 | WCorr(UO/UI)=0.4754 / 0.4182
+    Calibrated_MLP_Soft_Gate   | DisAcc(UO/UI)=0.5759 / 0.4500 | WCorr(UO/UI)=0.5764 / 0.4539
+    Evidence_MLP_Router        | DisAcc(UO/UI)=0.4825 / 0.4859 | WCorr(UO/UI)=0.4706 / 0.4638
+    Calibrated_Uniform_Fusion  | DisAcc(UO/UI)=0.6755 / 0.6168 | WCorr(UO/UI)=0.5511 / 0.5415
+    Calibrated_Shift_Only      | DisAcc(UO/UI)=0.7065 / 0.6569 | WCorr(UO/UI)=0.6135 / 0.6091
+    SENSE_Router               | DisAcc(UO/UI)=0.7207 / 0.6405 | WCorr(UO/UI)=0.6219 / 0.6104
+    Oracle_Router              | DisAcc(UO/UI)=1.0000 / 1.0000 | WCorr(UO/UI)=1.0000 / 1.0000
+
+  [bot_iot_strict]
+    Calibrated_Best_Val_Expert | DisAcc(UO/UI)=0.5056 / 0.6735 | WCorr(UO/UI)=0.5056 / 0.6735
+    Calibrated_MLP_Hard_Gate   | DisAcc(UO/UI)=0.6788 / 0.6274 | WCorr(UO/UI)=0.6788 / 0.6274
+    Calibrated_MLP_Soft_Gate   | DisAcc(UO/UI)=0.8753 / 0.7962 | WCorr(UO/UI)=0.7396 / 0.6621
+    Evidence_MLP_Router        | DisAcc(UO/UI)=0.8701 / 0.8041 | WCorr(UO/UI)=0.7365 / 0.6787
+    Calibrated_Uniform_Fusion  | DisAcc(UO/UI)=0.9148 / 0.8401 | WCorr(UO/UI)=0.6865 / 0.6537
+    Calibrated_Shift_Only      | DisAcc(UO/UI)=0.9305 / 0.8728 | WCorr(UO/UI)=0.7230 / 0.6709
+    SENSE_Router               | DisAcc(UO/UI)=0.9293 / 0.8489 | WCorr(UO/UI)=0.7448 / 0.7091
+    Oracle_Router              | DisAcc(UO/UI)=1.0000 / 1.0000 | WCorr(UO/UI)=1.0000 / 1.0000
+
+--- Fitted Calibrated_Shift_Only Params Across Datasets ---
+  unsw_nb15         : lambda_g=[1.9741, 1.9741, 1.9741], tau_g=[0.8, 0.8, 0.8]
+  ton_iot           : lambda_g=[1.9741, 1.9741, 3.0025], tau_g=[0.8, 0.8, -0.4055]
+  cic_ids2018       : lambda_g=[1.9741, 1.9741, 1.9741], tau_g=[0.8, 0.8, 0.8]
+  bot_iot_strict    : lambda_g=[1.5332, 1.5962, 1.7929], tau_g=[1.7132, 1.5592, 1.1133]
+  cic_infiltration  : lambda_g=[1.9741, 1.9741, 1.9741], tau_g=[0.8, 0.8, 0.8]
+  ton_iot_crossday  : lambda_g=[1.9741, 1.9741, 1.9741], tau_g=[0.8, 0.8, 0.8]
