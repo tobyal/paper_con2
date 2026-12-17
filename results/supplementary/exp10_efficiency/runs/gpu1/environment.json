@@ -1,0 +1,160 @@
+{
+  "start": "2026-12-17T23:04:35.199",
+  "index": 1,
+  "name": "NVIDIA RTX A6000",
+  "pre": "1, GPU-5a65a6c0-9ca5-1743-4ced-c878cf037289, NVIDIA RTX A6000, 595.84, 5161, 100, 66, 144.63, 1590",
+  "pid": 1144321,
+  "torch": "2.3.1+cu118",
+  "cuda": "11.8",
+  "python": "3.10.17",
+  "visible": "GPU-5a65a6c0-9ca5-1743-4ced-c878cf037289",
+  "tf32": false,
+  "precision": "FP32 Eager",
+  "git": "1e286b4ff8d76eff5cd6790383bd5d6afc2704e5",
+  "params": {
+    "MalMoE": {
+      "total": 117510,
+      "routing": 60930,
+      "state_bytes": 470048,
+      "route_components": {
+        "0.weight": 43520,
+        "0.bias": 128,
+        "1.weight": 128,
+        "1.bias": 128,
+        "4.weight": 16384,
+        "4.bias": 128,
+        "5.weight": 128,
+        "5.bias": 128,
+        "8.weight": 256,
+        "8.bias": 2
+      }
+    },
+    "MalMoE_ParamMatched": {
+      "total": 186918,
+      "routing": 92226,
+      "state_bytes": 747680,
+      "route_components": {
+        "0.weight": 59840,
+        "0.bias": 176,
+        "1.weight": 176,
+        "1.bias": 176,
+        "4.weight": 30976,
+        "4.bias": 176,
+        "5.weight": 176,
+        "5.bias": 176,
+        "8.weight": 352,
+        "8.bias": 2
+      }
+    },
+    "GraphMETRO_Aligned": {
+      "total": 185612,
+      "routing": 50436,
+      "state_bytes": 742456,
+      "route_components": {
+        "0.weight": 32768,
+        "0.bias": 128,
+        "1.weight": 128,
+        "1.bias": 128,
+        "4.weight": 16384,
+        "4.bias": 128,
+        "5.weight": 128,
+        "5.bias": 128,
+        "8.weight": 512,
+        "8.bias": 4
+      }
+    },
+    "ResMLP_AllFeats": {
+      "total": 201962,
+      "routing": 0,
+      "state_bytes": 807848,
+      "route_components": {}
+    },
+    "E_GraphSAGE": {
+      "total": 94466,
+      "routing": 0,
+      "state_bytes": 377864,
+      "route_components": {}
+    },
+    "NetVigil_Unsup": {
+      "total": 49342,
+      "routing": 0,
+      "state_bytes": 197368,
+      "route_components": {}
+    },
+    "SENSE-MoE": {
+      "total": 199693,
+      "routing": 5,
+      "state_bytes": 810660,
+      "route_components": {
+        "raw_lambda_g": 1,
+        "tau_g": 1,
+        "raw_eta_e": 1,
+        "tau_e": 1,
+        "raw_alpha_c": 1
+      }
+    },
+    "FastSENSE_hash18": {
+      "total": 199693,
+      "routing": 0,
+      "state_bytes": 3675384,
+      "route_components": {}
+    },
+    "Uniform_Fusion": {
+      "total": 199693,
+      "routing": 0,
+      "state_bytes": 810660,
+      "route_components": {}
+    }
+  },
+  "weights": {
+    "E_GraphSAGE": {
+      "file": "E_GraphSAGE_cic_infiltration_seed42.pt",
+      "sha256": "5230095cb01e5e730320d3504eff6c117ec6909ed079dcc31f81f5e8f195d036"
+    },
+    "NetVigil_Unsup": {
+      "file": "NetVigil_Unsup_cic_infiltration_seed42.pt",
+      "sha256": "16b55ab17dc606aa7e17cdd4475e94c20612dda2fd2738cc319ab9b50f75e1ea",
+      "calibration": {
+        "split": "val",
+        "best_th": 0.011341449657741648,
+        "scale": 0.02917809784412384
+      }
+    },
+    "SENSE-MoE": {
+      "file": "SENSE_MoE_cic_infiltration_seed42.pt",
+      "sha256": "a872ceab329fee2ab45219ed5a9cd9d2a3a996b14560244deb329a36d7fdd2e3",
+      "missing_unused_buffers": [
+        "ref_dg_mean",
+        "ref_dg_std"
+      ],
+      "temps": [
+        0.7529176473617554,
+        1.5018646717071533,
+        1.1287940740585327,
+        1.1446034908294678
+      ],
+      "prior": [
+        -0.49247169494628906,
+        -0.040091849863529205,
+        0.04109048470854759,
+        0.4914730489253998
+      ]
+    }
+  },
+  "end": "2026-12-17T23:10:08.830",
+  "post": "1, GPU-5a65a6c0-9ca5-1743-4ced-c878cf037289, NVIDIA RTX A6000, 595.84, 4592, 13, 64, 163.84, 1890",
+  "checks": {
+    "scale_5000": {
+      "uniform_max_abs": 1.4901161193847656e-07
+    },
+    "scale_50000": {
+      "uniform_max_abs": 2.980232238769531e-07
+    },
+    "scale_200000": {
+      "uniform_max_abs": 2.980232238769531e-07
+    },
+    "unsw_nb15": {
+      "uniform_max_abs": 6.556510925292969e-07
+    }
+  }
+}

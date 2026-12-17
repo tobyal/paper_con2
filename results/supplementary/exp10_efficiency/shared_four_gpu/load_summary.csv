@@ -1,0 +1,5 @@
+device,samples,other_active_samples,other_active_pct,mean_worker_sm_pct,mean_other_sum_sm_pct
+gpu0,73,60,82.19,36.22,41.41
+gpu1,104,104,100.0,33.42,64.19
+gpu2,167,167,100.0,15.78,78.04
+gpu3,67,55,82.09,44.94,31.79

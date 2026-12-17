@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "unique_graphs": 1179,
+  "single_run_rows": 65676,
+  "shared_run_rows": 81876,
+  "cpu_records_reused": 3828,
+  "distinct_measured_calls": 143724,
+  "aggregations_verified": 300,
+  "exp9_detection_source_only": true,
+  "old_protocols_included": false
+}

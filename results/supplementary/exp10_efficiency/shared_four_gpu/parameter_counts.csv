@@ -1,0 +1,9 @@
+method,status,device,parameters,routing_parameters,trees,tree_nodes
+NetBeacon_RF,checkpoint,CPU,,0,100,440504
+E_GraphSAGE,checkpoint,RTX A6000,94466,0,,
+NetVigil_Unsup,checkpoint,RTX A6000,49342,0,,
+MalMoE,architecture-only,RTX A6000,117510,60930,,
+MalMoE_ParamMatched,architecture-only,RTX A6000,186918,92226,,
+GraphMETRO_Aligned,architecture-only,RTX A6000,185612,50436,,
+ResMLP_AllFeats,architecture-only,RTX A6000,201962,0,,
+SENSE-MoE,checkpoint,RTX A6000,199693,5,,

@@ -1,0 +1,354 @@
+{
+  "cpu": {
+    "file": "NetBeacon_RF_cic_infiltration_seed42.joblib",
+    "sha256": "c6900498865828ef3dabd7c12223b74d7824746f8f63d22f996db886d0baf2ca",
+    "threads": 16,
+    "trees": 100,
+    "nodes": 440504,
+    "start": "2026-12-17T23:01:17.372691",
+    "host": "ubuntu",
+    "sklearn": "1.6.1",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "end": "2026-12-17T23:03:39.319961",
+    "rows": 3828,
+    "reference": "cic_infiltration"
+  },
+  "gpu_workers": {
+    "single0": {
+      "start": "2026-12-17T23:09:41.550",
+      "index": 0,
+      "name": "NVIDIA RTX A6000",
+      "pre": "0, GPU-7064a7eb-1e6c-4b23-7ed0-b00c8bf32b26, NVIDIA RTX A6000, 595.84, 13524, 0, 42, 32.38, 210",
+      "pid": 1172771,
+      "torch": "2.3.1+cu118",
+      "cuda": "11.8",
+      "python": "3.10.17",
+      "visible": "GPU-7064a7eb-1e6c-4b23-7ed0-b00c8bf32b26",
+      "tf32": false,
+      "precision": "FP32 Eager",
+      "git": "1e286b4ff8d76eff5cd6790383bd5d6afc2704e5",
+      "params": {
+        "MalMoE": {
+          "total": 117510,
+          "routing": 60930,
+          "state_bytes": 470048,
+          "route_components": {
+            "0.weight": 43520,
+            "0.bias": 128,
+            "1.weight": 128,
+            "1.bias": 128,
+            "4.weight": 16384,
+            "4.bias": 128,
+            "5.weight": 128,
+            "5.bias": 128,
+            "8.weight": 256,
+            "8.bias": 2
+          }
+        },
+        "MalMoE_ParamMatched": {
+          "total": 186918,
+          "routing": 92226,
+          "state_bytes": 747680,
+          "route_components": {
+            "0.weight": 59840,
+            "0.bias": 176,
+            "1.weight": 176,
+            "1.bias": 176,
+            "4.weight": 30976,
+            "4.bias": 176,
+            "5.weight": 176,
+            "5.bias": 176,
+            "8.weight": 352,
+            "8.bias": 2
+          }
+        },
+        "GraphMETRO_Aligned": {
+          "total": 185612,
+          "routing": 50436,
+          "state_bytes": 742456,
+          "route_components": {
+            "0.weight": 32768,
+            "0.bias": 128,
+            "1.weight": 128,
+            "1.bias": 128,
+            "4.weight": 16384,
+            "4.bias": 128,
+            "5.weight": 128,
+            "5.bias": 128,
+            "8.weight": 512,
+            "8.bias": 4
+          }
+        },
+        "ResMLP_AllFeats": {
+          "total": 201962,
+          "routing": 0,
+          "state_bytes": 807848,
+          "route_components": {}
+        },
+        "E_GraphSAGE": {
+          "total": 94466,
+          "routing": 0,
+          "state_bytes": 377864,
+          "route_components": {}
+        },
+        "NetVigil_Unsup": {
+          "total": 49342,
+          "routing": 0,
+          "state_bytes": 197368,
+          "route_components": {}
+        },
+        "SENSE-MoE": {
+          "total": 199693,
+          "routing": 5,
+          "state_bytes": 810660,
+          "route_components": {
+            "raw_lambda_g": 1,
+            "tau_g": 1,
+            "raw_eta_e": 1,
+            "tau_e": 1,
+            "raw_alpha_c": 1
+          }
+        },
+        "FastSENSE_hash18": {
+          "total": 199693,
+          "routing": 0,
+          "state_bytes": 3675384,
+          "route_components": {}
+        },
+        "Uniform_Fusion": {
+          "total": 199693,
+          "routing": 0,
+          "state_bytes": 810660,
+          "route_components": {}
+        }
+      },
+      "weights": {
+        "E_GraphSAGE": {
+          "file": "E_GraphSAGE_cic_infiltration_seed42.pt",
+          "sha256": "5230095cb01e5e730320d3504eff6c117ec6909ed079dcc31f81f5e8f195d036"
+        },
+        "NetVigil_Unsup": {
+          "file": "NetVigil_Unsup_cic_infiltration_seed42.pt",
+          "sha256": "16b55ab17dc606aa7e17cdd4475e94c20612dda2fd2738cc319ab9b50f75e1ea",
+          "calibration": {
+            "split": "val",
+            "best_th": 0.011341449657741648,
+            "scale": 0.02917809784412384
+          }
+        },
+        "SENSE-MoE": {
+          "file": "SENSE_MoE_cic_infiltration_seed42.pt",
+          "sha256": "a872ceab329fee2ab45219ed5a9cd9d2a3a996b14560244deb329a36d7fdd2e3",
+          "missing_unused_buffers": [
+            "ref_dg_mean",
+            "ref_dg_std"
+          ],
+          "temps": [
+            0.7529176473617554,
+            1.5018646717071533,
+            1.1287940740585327,
+            1.1446034908294678
+          ],
+          "prior": [
+            -0.49247169494628906,
+            -0.040091849863529205,
+            0.04109048470854759,
+            0.4914730489253998
+          ]
+        }
+      },
+      "end": "2026-12-17T23:15:57.752",
+      "post": "0, GPU-7064a7eb-1e6c-4b23-7ed0-b00c8bf32b26, NVIDIA RTX A6000, 595.84, 12961, 100, 69, 257.70, 1890",
+      "checks": {
+        "scale_5000": {
+          "uniform_max_abs": 2.682209014892578e-07
+        },
+        "scale_50000": {
+          "uniform_max_abs": 2.5331974029541016e-07
+        },
+        "scale_200000": {
+          "uniform_max_abs": 2.980232238769531e-07
+        },
+        "unsw_nb15": {
+          "uniform_max_abs": 3.8743019104003906e-07
+        }
+      }
+    }
+  },
+  "raw_count": 65676,
+  "raw_sha256": "e06d99a8fc8bc96433eb1af43db9583156aea60aa6761bd1538bf1e5f56bbbc0",
+  "chunk_hashes": {
+    "runs/cpu.csv": "0e3561c2267b992b75a560403ea7adcaa3291bd77db9e88f4f06c90f29dd6d40",
+    "runs/single0/scale_5000.csv": "519def54e46b70d5f39acab7ebdddbc12a04d4c8267dcf423942df3f4ef4feaf",
+    "runs/single0/scale_50000.csv": "9df6090fc8955bbab6df990194e6e6f5b9f3bffe33e9799a691ee79655327d6c",
+    "runs/single0/scale_200000.csv": "c7b39eea178834d0aa71f1c180d3c07f0ab395e7a81ebd5ce8bbeb5265d6873b",
+    "runs/single0/unsw_nb15.csv": "e0a07ecbad20e11c12103e004bc2ce6f538563c92139a52add13029dd5c08d5a",
+    "runs/single0/ton_iot.csv": "2f5a4ce07e5789d4769d5f37195c68c7299015dcb0015bb9b1dd3ac554443194",
+    "runs/single0/cic_ids2018.csv": "2a19a98c2bc553c13867313879574705d52574d0098abbb01380df68ee69d8a4",
+    "runs/single0/bot_iot_strict.csv": "a47e3266726699918f080e1bfedb9b39a62d328b5fc838631c8ec5f8e5a17130",
+    "runs/single0/cic_infiltration.csv": "e009c12b6922ca9cb8bc49289d052c411be755b20aa83230e77a5b26be326ce6",
+    "runs/single0/ton_iot_crossday.csv": "b5268fd62d571cdb51b6b9dff699b2e2f37567f7afd4d4ed46dda00444df6252"
+  },
+  "graph_count": 1179,
+  "real_windows": 168,
+  "protocol_total_and_scored": {
+    "P0_IID": [
+      719000,
+      719000
+    ],
+    "P1_StatDrift": [
+      719000,
+      719000
+    ],
+    "P2_ScaleDown": [
+      174427,
+      174427
+    ],
+    "P3_JointDrift": [
+      181465,
+      181465
+    ],
+    "P4_Unseen_MultScale": [
+      719000,
+      719000
+    ],
+    "P5_IndepBG": [
+      2884000,
+      719000
+    ],
+    "P6_IndepBG": [
+      1580750,
+      455750
+    ]
+  },
+  "timing": "A6000; CUDA events for resident, synchronized wall for host",
+  "tf32": false,
+  "warmup_per_scale_and_scope": 20,
+  "scale_reps_per_device": 100,
+  "drift_reps_per_window": 3,
+  "drift_warmup_per_scope": 20,
+  "drift_rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "aggregation": "sum(all flows) / sum(seconds); unweighted graph repetitions; linear p95",
+  "devices_per_synthetic_graph": 1,
+  "drift_windows_per_device": 168,
+  "memory": "decimal MB: max per-call allocated increment + own model bytes + input (resident only); context and allocator reserve excluded",
+  "ref_f1_sha256": "0376dc9fcfb7824b1cd17aaf58cedd27d1d7fb1fae4c592bb731fc624e402d90",
+  "exp6_sha256": "8517a2a99f9a755aa19892d6840b6162ad90d964cc60e2640f4990eca329fdd5",
+  "model_fitting": false,
+  "source_types": {
+    "NetBeacon_RF": "checkpoint",
+    "E_GraphSAGE": "checkpoint",
+    "NetVigil_Unsup": "checkpoint",
+    "MalMoE": "architecture-only",
+    "MalMoE_ParamMatched": "architecture-only",
+    "GraphMETRO_Aligned": "architecture-only",
+    "ResMLP_AllFeats": "architecture-only",
+    "SENSE-MoE": "checkpoint"
+  },
+  "code_sha256": {
+    "scripts/exp10_common.py": "485424d535e15e9f5658a28c6fe60cf9cc135f63edf745069a1097e120604185",
+    "scripts/exp9_common.py": "3ea2a1b5f607d144b969726e5e45d9a0683452073603d3f96ca5a9203dff15a6",
+    "scripts/supp_exp10_cpu.py": "206c76c9f98d1fc982d41c00268c313279d58c806c5fdd261f95eea67622d4ac",
+    "scripts/supp_exp10_efficiency.py": "8198b2b7b3095c6a11b88c895e8b8f00de0212b8e9b02ef88cf982b6528ef202",
+    "scripts/supp_exp10_load.py": "d39105253f36f945c7ae69a9e94b28f47c5b5aba9141a0f81099535c7ef49e8a",
+    "scripts/supp_exp10_report.py": "7b9b1b1eb1160afe029a7c14790ebb4f4691e8ddd9b15927ad265e73fbb78910",
+    "scripts/supp_exp10_run.sh": "a9da21728fb29e32046dbd79abd3002b90fc6222181b7c608d4022394cf0201b",
+    "scripts/supp_exp10_summarize.py": "3d47c10a4d21cccc48f99a7304d11f3fe9123289e5fa4ab874088543ddeb7fea",
+    "scripts/supp_exp10_verify.py": "4c20a4bd0d4c79731b1e638a20e4aba8cbdb691b20e42c9f3982f829e3ce2c9c",
+    "scripts/supp_exp5_fairness.py": "cc2e0ca3878c764c02a7fe7685b7740a1706ff8c02bb138611d0aa8edadd6ac7",
+    "scripts/supp_exp6_system.py": "d04dc3efc79df9668a9e16a39362b4fe379e1bf7fcdd67df2a608e7a2a7bcb81",
+    "src/baselines.py": "e69915ad512091f157c3a61bbe6008909092d512414e02f091c97e20e3ba1112",
+    "src/eval_harness.py": "3db8b62c15de373e8d1a08e1d3ea79f68dee03f2ed7b7af44d708948e9085a53",
+    "src/fast_sense_moe.py": "3d7dcfe89933822d28349e0d28fc7d3c9cbb50e36f4f8ebb57578ba8445d1df9",
+    "src/invmoe.py": "201a0a9b3a8f30edb66e86f2734ead4ea156d4d54b9ed43785dda8f6832b9df5",
+    "src/invmoe_v3.py": "4091f692e27f7d5a8139ecf5dd9bf3133b6e986df7397fb98d47e105eaf73616",
+    "src/supp_eval_utils.py": "82333348b981a3ea634ef465b065f6df23783df7b537df73152b7d0a6e805a9c"
+  },
+  "n_paired_windows": 2520,
+  "n_routing_pairs": 7656,
+  "exp9_table_a": {
+    "NetBeacon_RF": {
+      "Method": "NetBeacon_RF",
+      "P0": "0.8832",
+      "Seen Drift": "0.6039",
+      "Unseen Drift": "0.6356",
+      "Overall Macro-F1": "0.6574",
+      "Overall ACC": "0.7090"
+    },
+    "E_GraphSAGE": {
+      "Method": "E_GraphSAGE",
+      "P0": "0.8583",
+      "Seen Drift": "0.7689",
+      "Unseen Drift": "0.6533",
+      "Overall Macro-F1": "0.7321",
+      "Overall ACC": "0.7683"
+    },
+    "NetVigil_Unsup": {
+      "Method": "NetVigil_Unsup",
+      "P0": "0.7085",
+      "Seen Drift": "0.4455",
+      "Unseen Drift": "0.4245",
+      "Overall Macro-F1": "0.4741",
+      "Overall ACC": "0.6100"
+    },
+    "MalMoE": {
+      "Method": "MalMoE",
+      "P0": "0.8747",
+      "Seen Drift": "0.8181",
+      "Unseen Drift": "0.7677",
+      "Overall Macro-F1": "0.8046",
+      "Overall ACC": "0.8219"
+    },
+    "MalMoE_ParamMatched": {
+      "Method": "MalMoE_ParamMatched",
+      "P0": "0.8819",
+      "Seen Drift": "0.8352",
+      "Unseen Drift": "0.7711",
+      "Overall Macro-F1": "0.8144",
+      "Overall ACC": "0.8312"
+    },
+    "GraphMETRO_Aligned": {
+      "Method": "GraphMETRO_Aligned",
+      "P0": "0.8725",
+      "Seen Drift": "0.8455",
+      "Unseen Drift": "0.7967",
+      "Overall Macro-F1": "0.8284",
+      "Overall ACC": "0.8469"
+    },
+    "ResMLP_AllFeats": {
+      "Method": "ResMLP_AllFeats",
+      "P0": "0.9168",
+      "Seen Drift": "0.8954",
+      "Unseen Drift": "0.8318",
+      "Overall Macro-F1": "0.8712",
+      "Overall ACC": "0.8801"
+    },
+    "SENSE-MoE": {
+      "Method": "SENSE-MoE",
+      "P0": "0.9280",
+      "Seen Drift": "0.9154",
+      "Unseen Drift": "0.8288",
+      "Overall Macro-F1": "0.8801",
+      "Overall ACC": "0.8915"
+    }
+  },
+  "timing_checks": "unique, complete, matched graph hashes, paired order, windows and Exp 9 flow counts verified",
+  "load_summary": [
+    {
+      "device": "gpu0",
+      "samples": "118",
+      "other_active_samples": "90",
+      "other_active_pct": "76.27",
+      "mean_worker_sm_pct": "47.47",
+      "mean_other_sum_sm_pct": "32.62"
+    }
+  ]
+}
