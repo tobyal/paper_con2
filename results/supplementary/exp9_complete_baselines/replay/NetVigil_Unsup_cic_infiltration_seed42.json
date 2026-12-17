@@ -1,0 +1,45 @@
+{
+  "method": "NetVigil_Unsup",
+  "dataset": "cic_infiltration",
+  "seed": 42,
+  "device": "cuda:0",
+  "source_sha256": "e79dc0a8046968ab9cf949c39caa54d8765cda71d7f0fa61df0a51a3e68a316b",
+  "checkpoint_sha256": "16b55ab17dc606aa7e17cdd4475e94c20612dda2fd2738cc319ab9b50f75e1ea",
+  "delta": {
+    "P0_IID": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    }
+  }
+}

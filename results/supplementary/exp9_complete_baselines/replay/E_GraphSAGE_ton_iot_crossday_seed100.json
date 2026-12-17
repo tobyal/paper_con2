@@ -1,0 +1,45 @@
+{
+  "method": "E_GraphSAGE",
+  "dataset": "ton_iot_crossday",
+  "seed": 100,
+  "device": "cuda:0",
+  "source_sha256": "be8eb0e3caeed1b79178c314b6f664dcd374acb2ff89fdd847e56cf2f7852170",
+  "checkpoint_sha256": "3ba7ec8e78c79f977b02b883e3b354264c13f37436ee695ee7e131983d8429c3",
+  "delta": {
+    "P0_IID": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    }
+  }
+}

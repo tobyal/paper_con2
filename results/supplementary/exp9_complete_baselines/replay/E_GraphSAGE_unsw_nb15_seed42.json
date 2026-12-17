@@ -1,0 +1,45 @@
+{
+  "method": "E_GraphSAGE",
+  "dataset": "unsw_nb15",
+  "seed": 42,
+  "device": "cuda:0",
+  "source_sha256": "e697feb2a81861cc3f19627d04a4bf7a23afc1ab6bb794c00505deaf0196c904",
+  "checkpoint_sha256": "d239a8479b035cff76eedc75db08e3ae5b5eeeb91cc4810bb5732af1c9b86597",
+  "delta": {
+    "P0_IID": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    }
+  }
+}

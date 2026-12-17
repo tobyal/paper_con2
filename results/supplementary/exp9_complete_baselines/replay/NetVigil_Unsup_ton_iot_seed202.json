@@ -1,0 +1,45 @@
+{
+  "method": "NetVigil_Unsup",
+  "dataset": "ton_iot",
+  "seed": 202,
+  "device": "cuda:0",
+  "source_sha256": "8fa02f4d08834e69ee74f9140352c6cb8d425c137318a27a937661c4e2821c0c",
+  "checkpoint_sha256": "09a15cc68f566f67e6e639381011c32055d3066bef90b7712296227785af906d",
+  "delta": {
+    "P0_IID": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.0,
+      "acc": 0.0,
+      "mal_f1": 0.0,
+      "roc_auc": 0.0,
+      "pr_auc": 0.0
+    }
+  }
+}

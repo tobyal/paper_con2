@@ -1,0 +1,40 @@
+{
+  "source": "paper_con2",
+  "working": "paper_con2_fig",
+  "git_head": "1a2287abaa617a424cc7a9f5d86313893a3e94a7",
+  "git_branch": "main",
+  "git_status": "",
+  "locked_diff": "",
+  "weights_by_folder": {
+    "results/sense_v3_1_logit/ckpts": 4,
+    "results/final_main/ckpts": 30,
+    "results/invmoe_v3_1/ckpts": 6,
+    "results/invmoe_v3/ckpts": 6,
+    "results/final_ablations/ckpts": 108,
+    "results/sense_final_cand/ckpts": 6,
+    "results/sense_v3_2/ckpts": 10,
+    "results/invmoe_v2/ckpts": 6,
+    "results/invmoe_v1/ckpts": 6,
+    "results/supplementary/exp1_audit/ckpts": 5,
+    "results/supplementary/exp8_realworld_temporal/ckpts": 30
+  },
+  "baseline_named_weights": [],
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "python": "3.10.17",
+  "packages": {
+    "torch": "2.3.1+cu118",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "joblib": "1.5.1"
+  },
+  "gpus": [
+    "index, name, memory.total [MiB], driver_version",
+    "0, NVIDIA RTX A6000, 49140 MiB, 595.84",
+    "1, NVIDIA RTX A6000, 49140 MiB, 595.84",
+    "2, NVIDIA RTX A6000, 49140 MiB, 595.84",
+    "3, NVIDIA RTX A6000, 49140 MiB, 595.84"
+  ],
+  "cpu_threads": 144,
+  "conda_env": "lkx_torch2.1"
+}

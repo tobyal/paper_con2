@@ -1,0 +1,117 @@
+{
+  "method": "E_GraphSAGE",
+  "dataset": "cic_infiltration",
+  "seed": 100,
+  "dataset_sha256": "334c17b063bc8f5554c8eba9a034c8792748baca13d9c6a8d9508df8449d96bd",
+  "code_sha256": {
+    "baselines": "e69915ad512091f157c3a61bbe6008909092d512414e02f091c97e20e3ba1112",
+    "eval_harness": "3db8b62c15de373e8d1a08e1d3ea79f68dee03f2ed7b7af44d708948e9085a53",
+    "supp_eval_utils": "82333348b981a3ea634ef465b065f6df23783df7b537df73152b7d0a6e805a9c"
+  },
+  "eval_seed": 2026,
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "calibration": null,
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9404,
+      "mal_f1": 0.9376,
+      "acc": 0.9406,
+      "roc_auc": 0.9789,
+      "pr_auc": 0.9731
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.7272,
+      "mal_f1": 0.6516,
+      "acc": 0.7482,
+      "roc_auc": 0.8254,
+      "pr_auc": 0.8414
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8882,
+      "mal_f1": 0.8836,
+      "acc": 0.8884,
+      "roc_auc": 0.9487,
+      "pr_auc": 0.9351
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.6344,
+      "mal_f1": 0.5461,
+      "acc": 0.6558,
+      "roc_auc": 0.7223,
+      "pr_auc": 0.7172
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.7791,
+      "mal_f1": 0.7345,
+      "acc": 0.7881,
+      "roc_auc": 0.8322,
+      "pr_auc": 0.8528
+    },
+    "P5_IndepBG": {
+      "macro_f1": 0.5481,
+      "mal_f1": 0.3508,
+      "acc": 0.6343,
+      "roc_auc": 0.7879,
+      "pr_auc": 0.8094
+    },
+    "P6_IndepBG": {
+      "macro_f1": 0.5301,
+      "mal_f1": 0.4092,
+      "acc": 0.5613,
+      "roc_auc": 0.6204,
+      "pr_auc": 0.6589
+    }
+  },
+  "total_and_evaluated": {
+    "P0_IID": [
+      115000,
+      115000
+    ],
+    "P1_StatDrift": [
+      115000,
+      115000
+    ],
+    "P2_ScaleDown": [
+      27668,
+      27668
+    ],
+    "P3_JointDrift": [
+      28663,
+      28663
+    ],
+    "P4_Unseen_MultScale": [
+      115000,
+      115000
+    ],
+    "P5_IndepBG": [
+      470000,
+      115000
+    ],
+    "P6_IndepBG": [
+      314482,
+      84482
+    ]
+  },
+  "bg_size": 31954,
+  "train_s": 20.694,
+  "ckpt_sha256": "7d6d59b34c4d15af7e0405fedd1327c07f3b6212bcb36b9fee676b3a21c322c2",
+  "resumed": false,
+  "device": "cuda:0",
+  "runtime": {
+    "python": "3.10.17",
+    "torch": "2.3.1+cu118",
+    "numpy": "2.2.6",
+    "sklearn": "1.6.1",
+    "cuda": "11.8",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "completed_utc": "2026-12-17T06:00:06.392883+00:00"
+}

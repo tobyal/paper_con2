@@ -1,0 +1,350 @@
+{
+  "unsw_nb15": {
+    "dataset_sha256": "587221e3ae456a716eb4c94aa4db7932ac9f3cd0c904730d64048c8884034c7b",
+    "graphs": {
+      "train": 72,
+      "val": 18,
+      "test": 30
+    },
+    "flows": {
+      "train": 360000,
+      "val": 90000,
+      "test": 150000
+    },
+    "val_benign": 80770,
+    "pool_source": "val",
+    "bg_size": 50000,
+    "pool_sha256": "4ad5a4fa45b553a4a1e593cccca8f6a52206e0d732cf3579a9c75711de6eb6ea",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        150000,
+        150000
+      ],
+      "P1_StatDrift": [
+        150000,
+        150000
+      ],
+      "P2_ScaleDown": [
+        36438,
+        36438
+      ],
+      "P3_JointDrift": [
+        38964,
+        38964
+      ],
+      "P4_Unseen_MultScale": [
+        150000,
+        150000
+      ],
+      "P5_IndepBG": [
+        590000,
+        150000
+      ],
+      "P6_IndepBG": [
+        427180,
+        112180
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 30,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 20,
+        "down": 10
+      }
+    }
+  },
+  "ton_iot": {
+    "dataset_sha256": "924975f9fd61ca3417cc303d27a819e083a38bc9e199dee2cc5bcb1ed093f2f3",
+    "graphs": {
+      "train": 77,
+      "val": 21,
+      "test": 28
+    },
+    "flows": {
+      "train": 308000,
+      "val": 84000,
+      "test": 112000
+    },
+    "val_benign": 41185,
+    "pool_source": "val",
+    "bg_size": 41185,
+    "pool_sha256": "2bd3ef23e47f859fb2b701b7e0b7629c5c4ea6508fa4147867efb67aaabb8b4a",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        112000,
+        112000
+      ],
+      "P1_StatDrift": [
+        112000,
+        112000
+      ],
+      "P2_ScaleDown": [
+        26903,
+        26903
+      ],
+      "P3_JointDrift": [
+        27227,
+        27227
+      ],
+      "P4_Unseen_MultScale": [
+        112000,
+        112000
+      ],
+      "P5_IndepBG": [
+        460000,
+        112000
+      ],
+      "P6_IndepBG": [
+        176581,
+        56581
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 28,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 9,
+        "down": 19
+      }
+    }
+  },
+  "cic_ids2018": {
+    "dataset_sha256": "6bf40a537a39148aea94c9c4513e5bb99891861c8d740d4c283e3fc253b02c33",
+    "graphs": {
+      "train": 94,
+      "val": 23,
+      "test": 39
+    },
+    "flows": {
+      "train": 376000,
+      "val": 92000,
+      "test": 156000
+    },
+    "val_benign": 40670,
+    "pool_source": "val",
+    "bg_size": 40670,
+    "pool_sha256": "a641a7d335583b3831a059fbc4377693b2ea5c1236561c1577013ec218b4cd85",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        156000,
+        156000
+      ],
+      "P1_StatDrift": [
+        156000,
+        156000
+      ],
+      "P2_ScaleDown": [
+        37297,
+        37297
+      ],
+      "P3_JointDrift": [
+        38254,
+        38254
+      ],
+      "P4_Unseen_MultScale": [
+        156000,
+        156000
+      ],
+      "P5_IndepBG": [
+        608000,
+        156000
+      ],
+      "P6_IndepBG": [
+        262284,
+        82284
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 39,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 14,
+        "down": 25
+      }
+    }
+  },
+  "bot_iot_strict": {
+    "dataset_sha256": "c98fa0b998fff879b561083ccc6592b304072a05bf27468b2cc97bd204c632c4",
+    "graphs": {
+      "train": 41,
+      "val": 11,
+      "test": 18
+    },
+    "flows": {
+      "train": 82000,
+      "val": 22000,
+      "test": 36000
+    },
+    "val_benign": 7302,
+    "pool_source": "val",
+    "bg_size": 7302,
+    "pool_sha256": "4eab11da6362c8527a71477f312777a05e7d1848bc97c98b5d5aa548f5e16dec",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        36000,
+        36000
+      ],
+      "P1_StatDrift": [
+        36000,
+        36000
+      ],
+      "P2_ScaleDown": [
+        9683,
+        9683
+      ],
+      "P3_JointDrift": [
+        9393,
+        9393
+      ],
+      "P4_Unseen_MultScale": [
+        36000,
+        36000
+      ],
+      "P5_IndepBG": [
+        136000,
+        36000
+      ],
+      "P6_IndepBG": [
+        47792,
+        17792
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 18,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 6,
+        "down": 12
+      }
+    }
+  },
+  "cic_infiltration": {
+    "dataset_sha256": "334c17b063bc8f5554c8eba9a034c8792748baca13d9c6a8d9508df8449d96bd",
+    "graphs": {
+      "train": 53,
+      "val": 13,
+      "test": 23
+    },
+    "flows": {
+      "train": 265000,
+      "val": 65000,
+      "test": 115000
+    },
+    "val_benign": 31954,
+    "pool_source": "val",
+    "bg_size": 31954,
+    "pool_sha256": "9def2fbdd0a3e69123ceb1059353f605aa9ec242803e95138a7574a540e85365",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        115000,
+        115000
+      ],
+      "P1_StatDrift": [
+        115000,
+        115000
+      ],
+      "P2_ScaleDown": [
+        27668,
+        27668
+      ],
+      "P3_JointDrift": [
+        28663,
+        28663
+      ],
+      "P4_Unseen_MultScale": [
+        115000,
+        115000
+      ],
+      "P5_IndepBG": [
+        470000,
+        115000
+      ],
+      "P6_IndepBG": [
+        314482,
+        84482
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 23,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 15,
+        "down": 8
+      }
+    }
+  },
+  "ton_iot_crossday": {
+    "dataset_sha256": "77dd8b906aa063d4e16299075f7fa2c4e07dc42be683064302f65bc1481907cc",
+    "graphs": {
+      "train": 72,
+      "val": 18,
+      "test": 30
+    },
+    "flows": {
+      "train": 360000,
+      "val": 90000,
+      "test": 150000
+    },
+    "val_benign": 29779,
+    "pool_source": "val",
+    "bg_size": 29779,
+    "pool_sha256": "172ec2e2554b6a464f0aab14f5ccfd2b2726bc7e375da4b6ed3390e470a1e1c1",
+    "label_flip_checked": true,
+    "total_and_evaluated": {
+      "P0_IID": [
+        150000,
+        150000
+      ],
+      "P1_StatDrift": [
+        150000,
+        150000
+      ],
+      "P2_ScaleDown": [
+        36438,
+        36438
+      ],
+      "P3_JointDrift": [
+        38964,
+        38964
+      ],
+      "P4_Unseen_MultScale": [
+        150000,
+        150000
+      ],
+      "P5_IndepBG": [
+        620000,
+        150000
+      ],
+      "P6_IndepBG": [
+        352431,
+        102431
+      ]
+    },
+    "branches": {
+      "P5_IndepBG": {
+        "up": 30,
+        "down": 0
+      },
+      "P6_IndepBG": {
+        "up": 17,
+        "down": 13
+      }
+    }
+  }
+}

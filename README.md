@@ -4,6 +4,8 @@ Research codebase, zero-leakage multi-drift benchmark suite, full 5-seed experim
 
 > Full Chinese research report: [`SENSE_MOE_MALMOE_RESEARCH_REPORT.md`](./SENSE_MOE_MALMOE_RESEARCH_REPORT.md)
 
+> **Exp 9 · Table I** — [Unified results across six benchmarks and three seeds](./results/supplementary/exp9_complete_baselines/tables.md) use the corrected BoT-IoT split and independent background traffic for P5/P6. The [report](./EXP9_BASELINE_COMPLETION_REPORT.md) documents the baseline reruns and historical differences. The five-seed results below use the original protocols.
+
 ## Key Highlights (6 Official NetFlow v3 Benchmarks × 7 Drift Protocols × 5 Seeds)
 
 | Method | IID (P0) | MalMoE Drift (P1–P3) | Unseen Drift (P4–P6) | All Drift (P1–P6) | **Overall Macro-F1** | **Overall ACC** |

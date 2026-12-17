@@ -100,9 +100,9 @@ def apply_indep_bg_drift(g: FlowGraph, protocol: str, bg_pool: np.ndarray, rng: 
     else:
         return apply_drift_to_graph(g, protocol, rng)
 
-def evaluate_with_indep_bg(predict_fn, test_graphs, bg_pool, seed=2026):
-    """Evaluate across standard P0..P6 PLUS P5_IndepBG & P6_IndepBG (and IndepBG summary)."""
-    all_protos = list(PROTOCOLS) + ["P5_IndepBG", "P6_IndepBG"]
+def evaluate_with_indep_bg(predict_fn, test_graphs, bg_pool, seed=2026, *, indep_only=False):
+    """Exp 9 can request just seven raw protocol records, skipping legacy background sampling."""
+    all_protos = list(PROTOCOLS[:5] if indep_only else PROTOCOLS) + ["P5_IndepBG", "P6_IndepBG"]
     results = {}
     for p_idx, proto in enumerate(all_protos):
         # Use same deterministic RNG offsets for P5_IndepBG (index 5) and P6_IndepBG (index 6)
@@ -121,6 +121,9 @@ def evaluate_with_indep_bg(predict_fn, test_graphs, bg_pool, seed=2026):
             ys.append(g.y[g.eval_mask])
             ps.append(pr[g.eval_mask])
         results[proto] = compute_metrics(np.concatenate(ys), np.concatenate(ps))
+
+    if indep_only:
+        return results
 
     def _avg(keys, m="macro_f1"):
         return round(float(np.mean([results[k][m] for k in keys])), 4)
