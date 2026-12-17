@@ -1,0 +1,76 @@
+{
+  "model": {
+    "checkpoint": "results/supplementary/exp8_realworld_temporal/ckpts/ugr16_realworld_s42_sense.pt",
+    "seed": 42,
+    "sha256": "48f4bf1e4f56d7d9a75ce76bcc73d0eba726a390842496c3b8820dd21e23d6b9",
+    "temperatures": [
+      0.8270389437675476,
+      0.971459150314331,
+      1.1524959802627563,
+      0.7050484418869019
+    ],
+    "prior": [
+      -0.7161427140235901,
+      -0.021500954404473305,
+      0.0009379432303830981,
+      0.7367057204246521
+    ],
+    "dims": [
+      22,
+      110,
+      110,
+      30
+    ],
+    "parameters": 171533,
+    "strict": true,
+    "state_tensors": 90
+  },
+  "gpu": {
+    "sample": 20,
+    "gpu": 2,
+    "name": "NVIDIA RTX A6000",
+    "uuid": "GPU-90abf0b0-aeca-7ad6-d660-84b5e92f163f",
+    "free_mib": 19205,
+    "util_pct": 84,
+    "driver": "595.84",
+    "time_utc": "2026-12-17T15:55:01.832454+00:00",
+    "idle": false,
+    "mean_util_pct": 95.0952380952381
+  },
+  "shared_allowed": true,
+  "python": "3.10.17",
+  "torch": "2.3.1+cu118",
+  "cuda": "11.8",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "threads": 1,
+  "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+  "git": "33513950c3699d4cdc0d4d58cece26d78576772d",
+  "mode": "FP32 Eager",
+  "tf32": false,
+  "training": false,
+  "refit": false,
+  "warmup_windows": 20,
+  "passes": 3,
+  "code_sha256": {
+    "scripts/supp_exp11_ugr16_efficiency.py": "d41ed5cf7c309dad23a1827c4e552529825c669c32215854fb3159911c097ba1",
+    "scripts/supp_exp11_extract.sh": "26806bf2232198bdf8ee6a260961ce6bc6e61b6495a3e0c3a0eeaed72d57f36d",
+    "scripts/supp_exp8_build_ugr16.py": "d4ce77671f488fc3eab0a451cd4c1e44402458061c27e9226c0416ca43298463",
+    "src/invmoe_v3.py": "4091f692e27f7d5a8139ecf5dd9bf3133b6e986df7397fb98d47e105eaf73616",
+    "src/invmoe.py": "201a0a9b3a8f30edb66e86f2734ead4ea156d4d54b9ed43785dda8f6832b9df5",
+    "src/eval_harness.py": "3db8b62c15de373e8d1a08e1d3ea79f68dee03f2ed7b7af44d708948e9085a53"
+  },
+  "start_utc": "2026-12-17T15:55:12.756038+00:00",
+  "end_utc": "2026-12-17T15:58:59.070021+00:00",
+  "memory": {
+    "samples": 399864,
+    "median_interval_us": 568.905,
+    "max_interval_us": 9237.252,
+    "sampler": "external /proc/PID/statm RSS"
+  },
+  "load": {
+    "samples": 213,
+    "other_active": 213,
+    "interval": "nvidia-smi pmon 1 s, after warmup through final measurement"
+  }
+}

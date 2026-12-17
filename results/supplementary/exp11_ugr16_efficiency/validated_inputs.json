@@ -1,0 +1,2392 @@
+[
+  {
+    "graph_id": 288,
+    "raw_sha256": "952c375909074b76be50e61c692fa2e06360d18ebb4f10f029654e9a46e46885",
+    "raw_rows": 41169,
+    "excluded": 128,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469923200,
+    "last_s": 1469923229
+  },
+  {
+    "graph_id": 289,
+    "raw_sha256": "2a446be6c5102294fd91db1d619b4e1ebae1b20e173672ca870907f97f23f2cd",
+    "raw_rows": 35912,
+    "excluded": 54,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469924100,
+    "last_s": 1469924129
+  },
+  {
+    "graph_id": 290,
+    "raw_sha256": "33fbdd65c2f006d648b530bc1c514aa6853fcb10e57822d0e21e5b4e5826d273",
+    "raw_rows": 34640,
+    "excluded": 67,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469925000,
+    "last_s": 1469925029
+  },
+  {
+    "graph_id": 291,
+    "raw_sha256": "fb23f4ab620f06b414a5e929bb536313ff5ce16071b36cd7806f00d6e3f140cb",
+    "raw_rows": 35957,
+    "excluded": 40,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469925900,
+    "last_s": 1469925929
+  },
+  {
+    "graph_id": 292,
+    "raw_sha256": "f3fc7d49eb86ba33aeed00b8abc0ee22b4fd364471f4ad2220c4904426e66deb",
+    "raw_rows": 37381,
+    "excluded": 102,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1469926800,
+    "last_s": 1469926829
+  },
+  {
+    "graph_id": 293,
+    "raw_sha256": "7c64f925513bb46933598bc027e82bf75530785caebf6e200d8e07bbbdb712b6",
+    "raw_rows": 37244,
+    "excluded": 152,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1469927700,
+    "last_s": 1469927729
+  },
+  {
+    "graph_id": 294,
+    "raw_sha256": "c22658b8293f93353bfdf387181f455aeb66d4f3d18582d30068b34b37706e1c",
+    "raw_rows": 36811,
+    "excluded": 121,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1469928600,
+    "last_s": 1469928629
+  },
+  {
+    "graph_id": 295,
+    "raw_sha256": "1dbbbd101021ad75c3b8c3564870d27a5e6a55e96bb15f449c1cd4a9b0440843",
+    "raw_rows": 35082,
+    "excluded": 100,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469929500,
+    "last_s": 1469929529
+  },
+  {
+    "graph_id": 296,
+    "raw_sha256": "48f4eacf657559ec12364ce7a3192533f978ea97a175b3b09e19b2f01689557d",
+    "raw_rows": 38147,
+    "excluded": 88,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469930400,
+    "last_s": 1469930429
+  },
+  {
+    "graph_id": 297,
+    "raw_sha256": "971902f4f6d5ff22d034679d5c1bf699267ff65bf62f800e445b782f99bd3e1a",
+    "raw_rows": 32910,
+    "excluded": 109,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469931300,
+    "last_s": 1469931329
+  },
+  {
+    "graph_id": 298,
+    "raw_sha256": "29ba36cdba35cad63b05c2ed35f57c187a872f10f7d9a1e62cdcb2b0c29ce8fb",
+    "raw_rows": 37833,
+    "excluded": 119,
+    "invalid": 0,
+    "duplicates": 176,
+    "first_s": 1469932200,
+    "last_s": 1469932229
+  },
+  {
+    "graph_id": 299,
+    "raw_sha256": "6fa8163bfbe3c97aaa02b9834dbe6786afc84f3818ca61872c2e727ad6852206",
+    "raw_rows": 36472,
+    "excluded": 38,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469933100,
+    "last_s": 1469933129
+  },
+  {
+    "graph_id": 300,
+    "raw_sha256": "815af8a24eb706ed9c77dcba7be7a69a9d78e701f8e8461886a20858d5eb5688",
+    "raw_rows": 38290,
+    "excluded": 37,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469934000,
+    "last_s": 1469934029
+  },
+  {
+    "graph_id": 301,
+    "raw_sha256": "5144b94c0dd3b5a79dfcc661e68027c4382b5f233455cb65c42fe35cf65799da",
+    "raw_rows": 35351,
+    "excluded": 82,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469934900,
+    "last_s": 1469934929
+  },
+  {
+    "graph_id": 302,
+    "raw_sha256": "445372a708e5fdebbb54747e3836c97caabcf75e2b2aeb05328d585e8f6f1198",
+    "raw_rows": 35759,
+    "excluded": 48,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1469935800,
+    "last_s": 1469935829
+  },
+  {
+    "graph_id": 303,
+    "raw_sha256": "b4b04730e3a0565c1cc00319aa69a7f67e0907dff75fb9b5e42d8c75c281df09",
+    "raw_rows": 33297,
+    "excluded": 49,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469936700,
+    "last_s": 1469936729
+  },
+  {
+    "graph_id": 304,
+    "raw_sha256": "7bc31b6d05b5d00ea7d127c347be082b8eec73b94041b871ac3f21d6ed2635fb",
+    "raw_rows": 38743,
+    "excluded": 79,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1469937600,
+    "last_s": 1469937629
+  },
+  {
+    "graph_id": 305,
+    "raw_sha256": "533faaa192ab4447d7d77b28416758e092f469091d1c36beb576ad874e6ce7fc",
+    "raw_rows": 35228,
+    "excluded": 92,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469938500,
+    "last_s": 1469938529
+  },
+  {
+    "graph_id": 306,
+    "raw_sha256": "7619a53f56d8d21d2787e1b5a133102685cf71506d39329da5de5b54080a8ac9",
+    "raw_rows": 38094,
+    "excluded": 86,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469939400,
+    "last_s": 1469939429
+  },
+  {
+    "graph_id": 307,
+    "raw_sha256": "9ae5006eb054b490eba4f894436560f542cf4a6873586db6fd733426a7af6f04",
+    "raw_rows": 39223,
+    "excluded": 29,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469940300,
+    "last_s": 1469940329
+  },
+  {
+    "graph_id": 308,
+    "raw_sha256": "f780f9d14aa027b6c9324f548cf15087e60df3015a743662aebed0091eb1b3fb",
+    "raw_rows": 35033,
+    "excluded": 31,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469941200,
+    "last_s": 1469941229
+  },
+  {
+    "graph_id": 309,
+    "raw_sha256": "6009ee922cf7765240af73f9851061c6404f856578fa68ef6843d703c0e356bb",
+    "raw_rows": 32166,
+    "excluded": 34,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1469942100,
+    "last_s": 1469942129
+  },
+  {
+    "graph_id": 310,
+    "raw_sha256": "f8054bd887ecff0879f9b6175b26db19b9d49c6d6a64a7e8cbe6fc7436f672e6",
+    "raw_rows": 34081,
+    "excluded": 27,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1469943000,
+    "last_s": 1469943029
+  },
+  {
+    "graph_id": 311,
+    "raw_sha256": "5062894a9d6b2fdccdbbd5c5e2edc78c8532c912df949089ff08c23b45cac4a5",
+    "raw_rows": 32747,
+    "excluded": 35,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1469943900,
+    "last_s": 1469943929
+  },
+  {
+    "graph_id": 312,
+    "raw_sha256": "fdffb8902a3e413cef31c85a9af748bca45190264fdb201947359c590aea4780",
+    "raw_rows": 44528,
+    "excluded": 48,
+    "invalid": 0,
+    "duplicates": 38,
+    "first_s": 1469944800,
+    "last_s": 1469944829
+  },
+  {
+    "graph_id": 313,
+    "raw_sha256": "2d55ef5a4d09defd228ff3702cad153d004d5a268d7ce952fed480abdd3719d6",
+    "raw_rows": 35708,
+    "excluded": 86,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1469945700,
+    "last_s": 1469945729
+  },
+  {
+    "graph_id": 314,
+    "raw_sha256": "c37fdd21017685077fac24cddf47fc1b7421f8dfc1edab53108291c2592646a3",
+    "raw_rows": 32726,
+    "excluded": 177,
+    "invalid": 0,
+    "duplicates": 69,
+    "first_s": 1469946600,
+    "last_s": 1469946629
+  },
+  {
+    "graph_id": 315,
+    "raw_sha256": "114557a73113c89276fc8ada8b1b7b1c1ed3bd2f57e48778b3dda5e11cf7ba59",
+    "raw_rows": 32236,
+    "excluded": 30,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1469947500,
+    "last_s": 1469947529
+  },
+  {
+    "graph_id": 316,
+    "raw_sha256": "2c963d1bc58ce8054bf5df1a59e8f57d5d6a792a2b1c4032cb9eee9b89079877",
+    "raw_rows": 38943,
+    "excluded": 39,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469948400,
+    "last_s": 1469948429
+  },
+  {
+    "graph_id": 317,
+    "raw_sha256": "edb0bc471c3c5b346ad6efb15bf92066f5335458515ce38ab7679c3637dc21c8",
+    "raw_rows": 37269,
+    "excluded": 63,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1469949300,
+    "last_s": 1469949329
+  },
+  {
+    "graph_id": 318,
+    "raw_sha256": "674815cb7922a23121244d186a7ec2835ff6051c7557ed771c676cd4a7f2d1b6",
+    "raw_rows": 34263,
+    "excluded": 87,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1469950200,
+    "last_s": 1469950229
+  },
+  {
+    "graph_id": 319,
+    "raw_sha256": "aa18f19fb46865ab4f72e7d7b51025a77b25f3753e5a5d621e0d20713d5a8af1",
+    "raw_rows": 33391,
+    "excluded": 45,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469951100,
+    "last_s": 1469951129
+  },
+  {
+    "graph_id": 320,
+    "raw_sha256": "853205414dcfc29e6e9f0db33d1e1f0120545a888b39d6d715bf480c808f320a",
+    "raw_rows": 38172,
+    "excluded": 61,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1469952000,
+    "last_s": 1469952029
+  },
+  {
+    "graph_id": 321,
+    "raw_sha256": "48fffa534e1b6b94c85619116e2c3d76ba34acbe1837a48c960ee2035bd0bb00",
+    "raw_rows": 34260,
+    "excluded": 40,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1469952900,
+    "last_s": 1469952929
+  },
+  {
+    "graph_id": 322,
+    "raw_sha256": "897117431ce74f8e6466763ee040c244015bf18045715ecca4765be7adaf3de9",
+    "raw_rows": 39210,
+    "excluded": 60,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1469953800,
+    "last_s": 1469953829
+  },
+  {
+    "graph_id": 323,
+    "raw_sha256": "feb1d6d16b91dcf8944e21a78b1a18ad9a2f155ff09583508854d97f38d952bf",
+    "raw_rows": 33282,
+    "excluded": 59,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1469954700,
+    "last_s": 1469954729
+  },
+  {
+    "graph_id": 324,
+    "raw_sha256": "464537b2e3cfd00d44071d81db651cabe8bf94ee91d20714543d98ce00a17b44",
+    "raw_rows": 36698,
+    "excluded": 69,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469955600,
+    "last_s": 1469955629
+  },
+  {
+    "graph_id": 325,
+    "raw_sha256": "b74ce4d66b5bb10232f3c1559fe56eb9bc9002a736a162f52fb1d8fac34b399e",
+    "raw_rows": 36111,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469956500,
+    "last_s": 1469956529
+  },
+  {
+    "graph_id": 326,
+    "raw_sha256": "51a93265ccf867690596bd0a5ffc930e5633869d2dfb4f64107e95588bcd89ec",
+    "raw_rows": 34045,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 33,
+    "first_s": 1469957400,
+    "last_s": 1469957429
+  },
+  {
+    "graph_id": 327,
+    "raw_sha256": "4667eb9aae3b3a6e1a5da5b2d5f4e6e67caf454e03f2b59ee4ce4ee128958fbc",
+    "raw_rows": 34598,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 88,
+    "first_s": 1469958300,
+    "last_s": 1469958329
+  },
+  {
+    "graph_id": 328,
+    "raw_sha256": "3bcf36789d9cd25ab5b76d9c1bbde66acbfbd787ab27de353851498c35aef371",
+    "raw_rows": 38282,
+    "excluded": 46,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469959200,
+    "last_s": 1469959229
+  },
+  {
+    "graph_id": 329,
+    "raw_sha256": "1f0ee642e5efb905e2462e3af5c046a9472c02de85d0bb1f4749027cae5fc755",
+    "raw_rows": 36298,
+    "excluded": 51,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1469960100,
+    "last_s": 1469960129
+  },
+  {
+    "graph_id": 330,
+    "raw_sha256": "6aed238989e58195d4864e6d9f7f222b7579855a0471c8ee18f281978c072141",
+    "raw_rows": 37238,
+    "excluded": 66,
+    "invalid": 0,
+    "duplicates": 21,
+    "first_s": 1469961000,
+    "last_s": 1469961029
+  },
+  {
+    "graph_id": 331,
+    "raw_sha256": "7ffb65b50f42679f6ff759c2996af39bb2df3a9b8746f34ca1303b07c7f97a2f",
+    "raw_rows": 40793,
+    "excluded": 47,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1469961900,
+    "last_s": 1469961929
+  },
+  {
+    "graph_id": 332,
+    "raw_sha256": "37560bec691b95b05bffcc5fddf17cb8aeac21b51d8c94356d124826319db1da",
+    "raw_rows": 38095,
+    "excluded": 108,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1469962800,
+    "last_s": 1469962829
+  },
+  {
+    "graph_id": 333,
+    "raw_sha256": "2acb9d650f10658b9b58229fccdf3869225ee710dced698b7af13c19716f3fbe",
+    "raw_rows": 37099,
+    "excluded": 77,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1469963700,
+    "last_s": 1469963729
+  },
+  {
+    "graph_id": 334,
+    "raw_sha256": "dfbdcf7588c9f8dd5ce3d4ef5e14dd0f560eb60a2fb4a6c82b26f60d95adb1b8",
+    "raw_rows": 39353,
+    "excluded": 37,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469964600,
+    "last_s": 1469964629
+  },
+  {
+    "graph_id": 335,
+    "raw_sha256": "e09ecee97ff8f7b0018b643c0695d93580aa207de2b203f3bbaac50ade944437",
+    "raw_rows": 35837,
+    "excluded": 69,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1469965500,
+    "last_s": 1469965529
+  },
+  {
+    "graph_id": 336,
+    "raw_sha256": "a0ac0583fc34e54a17a48d460d86aa7171fea8dea034a82b81b47e91fcfb268b",
+    "raw_rows": 41644,
+    "excluded": 34,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469966400,
+    "last_s": 1469966429
+  },
+  {
+    "graph_id": 337,
+    "raw_sha256": "9c1eabe8d351ea4a20433bb83d82f2c424d7616b1b1a84c81215614bf3abdbb6",
+    "raw_rows": 41386,
+    "excluded": 55,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469967300,
+    "last_s": 1469967329
+  },
+  {
+    "graph_id": 338,
+    "raw_sha256": "c6c701e2ab986c6d3b81dc3795339be9ca12f6c3609d44d534f34c022565efc1",
+    "raw_rows": 41208,
+    "excluded": 109,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469968200,
+    "last_s": 1469968229
+  },
+  {
+    "graph_id": 339,
+    "raw_sha256": "4f2011ed8fc466792ace2d1039b59252ff93478fa23b74b9880652b2e04ee340",
+    "raw_rows": 36936,
+    "excluded": 77,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469969100,
+    "last_s": 1469969129
+  },
+  {
+    "graph_id": 340,
+    "raw_sha256": "cb7089e9bd3c2fa3be74b41b1ac22bf7672e20cb54879da978b2f443cfbfa8ea",
+    "raw_rows": 43314,
+    "excluded": 53,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1469970000,
+    "last_s": 1469970029
+  },
+  {
+    "graph_id": 341,
+    "raw_sha256": "9096979e7ad7d74b3c7f80f75408d7d154b04a86506314121cc03ae344156402",
+    "raw_rows": 37275,
+    "excluded": 187,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1469970900,
+    "last_s": 1469970929
+  },
+  {
+    "graph_id": 342,
+    "raw_sha256": "29caa9d0ab23e36f19eb0e8b48ff24f06bd3efe0397d51da7c414088b4bf7830",
+    "raw_rows": 36548,
+    "excluded": 61,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1469971800,
+    "last_s": 1469971829
+  },
+  {
+    "graph_id": 343,
+    "raw_sha256": "ad65312473d3277d8d41f98d5f4df180a193bd39184c456e3feff42cb5772e8d",
+    "raw_rows": 34360,
+    "excluded": 46,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469972700,
+    "last_s": 1469972729
+  },
+  {
+    "graph_id": 344,
+    "raw_sha256": "93a4f319b60a264b40f108e7791d576b6d8b6e7b6335516ce43039a8467a3b1a",
+    "raw_rows": 39028,
+    "excluded": 87,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469973600,
+    "last_s": 1469973629
+  },
+  {
+    "graph_id": 345,
+    "raw_sha256": "b99db90c9368a9739afee1b4b1829daf1245df21633663bdb8c23d6c1c657eb7",
+    "raw_rows": 37698,
+    "excluded": 79,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1469974500,
+    "last_s": 1469974529
+  },
+  {
+    "graph_id": 346,
+    "raw_sha256": "a2bef2d0ff521037389d89709054ec4806b04eb76bbdc93b9c63b40704326be9",
+    "raw_rows": 36922,
+    "excluded": 38,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1469975400,
+    "last_s": 1469975429
+  },
+  {
+    "graph_id": 347,
+    "raw_sha256": "1b585311a424189018fac1496eaa177d3d2e57e5f0178c1a474bb99a6352cb57",
+    "raw_rows": 33319,
+    "excluded": 37,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469976300,
+    "last_s": 1469976329
+  },
+  {
+    "graph_id": 348,
+    "raw_sha256": "bbbe5effd47690aa276b6b28391cd87d54f97138400ea9780dddf405131a8b25",
+    "raw_rows": 37603,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 26,
+    "first_s": 1469977200,
+    "last_s": 1469977229
+  },
+  {
+    "graph_id": 349,
+    "raw_sha256": "998f2c937d2ab7a7ea76bc5edf8b9e42361cc5accea5edb664e365544ecd5c4a",
+    "raw_rows": 35755,
+    "excluded": 67,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1469978100,
+    "last_s": 1469978129
+  },
+  {
+    "graph_id": 350,
+    "raw_sha256": "097be27e9220b42c27bd56ec830fc8abdab3d5943d6b5aff4baeaf449c89a7db",
+    "raw_rows": 38468,
+    "excluded": 49,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1469979000,
+    "last_s": 1469979029
+  },
+  {
+    "graph_id": 351,
+    "raw_sha256": "1250894cfd71eff7cbe239206333a3b1b99141327f73e987c4137bb3490734fd",
+    "raw_rows": 39087,
+    "excluded": 206,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1469979900,
+    "last_s": 1469979929
+  },
+  {
+    "graph_id": 352,
+    "raw_sha256": "3110d03446cb1414b16b66fe6e7bf72a5f6f77773ba196c7c1fcc11d1a7837ee",
+    "raw_rows": 43587,
+    "excluded": 69,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1469980800,
+    "last_s": 1469980829
+  },
+  {
+    "graph_id": 353,
+    "raw_sha256": "5d183b936a6027ffaedff4e99d38570c95bf87bf2fbca80fe7f934c41ebb0b74",
+    "raw_rows": 41162,
+    "excluded": 58,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1469981700,
+    "last_s": 1469981729
+  },
+  {
+    "graph_id": 354,
+    "raw_sha256": "60c71f6cfbacc6a126fe991ee02f54fe3bd788893d62f181455bbf03c3270845",
+    "raw_rows": 43647,
+    "excluded": 67,
+    "invalid": 0,
+    "duplicates": 291,
+    "first_s": 1469982600,
+    "last_s": 1469982629
+  },
+  {
+    "graph_id": 355,
+    "raw_sha256": "41c76183f55876a2018570490f6ab969b3a26a7f8d2e52e315e53e701ee0abd1",
+    "raw_rows": 37381,
+    "excluded": 85,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469983500,
+    "last_s": 1469983529
+  },
+  {
+    "graph_id": 356,
+    "raw_sha256": "ed2003a519528b2eb865458627ec857f3fa64def67dd586cf771ce30b41e8d05",
+    "raw_rows": 41747,
+    "excluded": 98,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1469984400,
+    "last_s": 1469984429
+  },
+  {
+    "graph_id": 357,
+    "raw_sha256": "09f7755ca76dce0786c74d5cc4f430b4e18faddd372f603cbd1798cfca9fb9ee",
+    "raw_rows": 38843,
+    "excluded": 112,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1469985300,
+    "last_s": 1469985329
+  },
+  {
+    "graph_id": 358,
+    "raw_sha256": "dfbbf79e546f31a953caec910e5d0f591ac37c14179de3abdebfb42417b924f2",
+    "raw_rows": 39992,
+    "excluded": 40,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1469986200,
+    "last_s": 1469986229
+  },
+  {
+    "graph_id": 359,
+    "raw_sha256": "09013c317180739edb0930c9b01af80bd6b3b3e8a71fe5368d8308ba46040640",
+    "raw_rows": 39966,
+    "excluded": 114,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469987100,
+    "last_s": 1469987129
+  },
+  {
+    "graph_id": 360,
+    "raw_sha256": "ce7c8190e78b5effbdcfe4b641fbfc12dd03e5097ae6bb90197d72f608066471",
+    "raw_rows": 43734,
+    "excluded": 51,
+    "invalid": 0,
+    "duplicates": 20,
+    "first_s": 1469988000,
+    "last_s": 1469988029
+  },
+  {
+    "graph_id": 361,
+    "raw_sha256": "a8f4e328d08319015f86140c4c449a0b808839b96085f313a4db12c025113c1e",
+    "raw_rows": 37967,
+    "excluded": 120,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1469988900,
+    "last_s": 1469988929
+  },
+  {
+    "graph_id": 362,
+    "raw_sha256": "e88936265b8ea57c08e86dea8ae91d5b29298d98c1c89235d1a2b16108361ed5",
+    "raw_rows": 34270,
+    "excluded": 31,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1469989800,
+    "last_s": 1469989829
+  },
+  {
+    "graph_id": 363,
+    "raw_sha256": "5fa399d1ed2b24d85bdad32caeb313949bffa3624a9e2e2d9db7dd6063b67f72",
+    "raw_rows": 38015,
+    "excluded": 181,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1469990700,
+    "last_s": 1469990729
+  },
+  {
+    "graph_id": 364,
+    "raw_sha256": "45269550f10e7e2725c40b716d22eaa2af5eb103284b0c56a0dccf819e9d0e26",
+    "raw_rows": 50478,
+    "excluded": 51,
+    "invalid": 0,
+    "duplicates": 37,
+    "first_s": 1469991600,
+    "last_s": 1469991629
+  },
+  {
+    "graph_id": 365,
+    "raw_sha256": "8e6d329a7ee55d9ecbd2309bb13b3f3f42dd8005cc2480f08e206424a3fa4a61",
+    "raw_rows": 42651,
+    "excluded": 130,
+    "invalid": 0,
+    "duplicates": 52,
+    "first_s": 1469992500,
+    "last_s": 1469992529
+  },
+  {
+    "graph_id": 366,
+    "raw_sha256": "ddaa5e6aa16eb03b3b4fc0615d70de46857ff0798e9be20c5ee2c59bb27ca9e5",
+    "raw_rows": 64835,
+    "excluded": 48,
+    "invalid": 0,
+    "duplicates": 51,
+    "first_s": 1469993400,
+    "last_s": 1469993429
+  },
+  {
+    "graph_id": 367,
+    "raw_sha256": "3b55ffa1f13d1777b92f663d2f16879270eca2aa7727e348268b1a7143148372",
+    "raw_rows": 40545,
+    "excluded": 122,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469994300,
+    "last_s": 1469994329
+  },
+  {
+    "graph_id": 368,
+    "raw_sha256": "e31d737a6df4fa3ceda7ffdc518fe9392bd9ddc97b0d0a63173f40ee249d106b",
+    "raw_rows": 46865,
+    "excluded": 66,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1469995200,
+    "last_s": 1469995229
+  },
+  {
+    "graph_id": 369,
+    "raw_sha256": "f524ffb0b4d43c1d052dd64c932be297c794c9d2d398c0d8d68d8d4bf3081d30",
+    "raw_rows": 40984,
+    "excluded": 110,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1469996100,
+    "last_s": 1469996129
+  },
+  {
+    "graph_id": 370,
+    "raw_sha256": "56283b37826ba7281afa1b658408e3aba4c9388fc7d3a8af793eb28ccf25b36b",
+    "raw_rows": 43311,
+    "excluded": 37,
+    "invalid": 0,
+    "duplicates": 1,
+    "first_s": 1469997000,
+    "last_s": 1469997029
+  },
+  {
+    "graph_id": 371,
+    "raw_sha256": "791fc08c1298f97ebadbeb2b99e78e96b58118b47fea71e5e653e8a1ef57629b",
+    "raw_rows": 39874,
+    "excluded": 91,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1469997900,
+    "last_s": 1469997929
+  },
+  {
+    "graph_id": 372,
+    "raw_sha256": "bdcc42c7f71786d31c66a024a9929a277f24c1a0be0c1aecdd4eee0096a6ed44",
+    "raw_rows": 43272,
+    "excluded": 140,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1469998800,
+    "last_s": 1469998829
+  },
+  {
+    "graph_id": 373,
+    "raw_sha256": "578612884d7c1bcc765f3640440d948a5bf756fd80c5c839e2eb4bdaef6968b7",
+    "raw_rows": 40158,
+    "excluded": 140,
+    "invalid": 0,
+    "duplicates": 91,
+    "first_s": 1469999700,
+    "last_s": 1469999729
+  },
+  {
+    "graph_id": 374,
+    "raw_sha256": "a85d084c3c90057c07bc0e8533f18bf79679df79ccb5470f29c8e2316db5430d",
+    "raw_rows": 36526,
+    "excluded": 105,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1470000600,
+    "last_s": 1470000629
+  },
+  {
+    "graph_id": 375,
+    "raw_sha256": "c4b6d15bf60023ed2a6dafc0d68a7820ef6168270f308fee5a93ab8179a3f79d",
+    "raw_rows": 34793,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470001500,
+    "last_s": 1470001529
+  },
+  {
+    "graph_id": 376,
+    "raw_sha256": "5c41e3127fd2aa9bd99015935a5ea6cc7645787621083a4c62ed9edbc9525fbb",
+    "raw_rows": 36772,
+    "excluded": 65,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470002400,
+    "last_s": 1470002429
+  },
+  {
+    "graph_id": 377,
+    "raw_sha256": "4c6c4b927213896fb5dc3488cb82f422afe51d52edd4b28775f04c263b2d7ec0",
+    "raw_rows": 35588,
+    "excluded": 113,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470003300,
+    "last_s": 1470003329
+  },
+  {
+    "graph_id": 378,
+    "raw_sha256": "f2f2c17ad21e5cc253edb077c12a9f0a2fd216599fef4518e1259dc0343592ad",
+    "raw_rows": 40125,
+    "excluded": 40,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1470004200,
+    "last_s": 1470004229
+  },
+  {
+    "graph_id": 379,
+    "raw_sha256": "00635d4a0bcbcc8fac3f8a76e9f98b0ae065c296629668e3bc60e9535d2f5eac",
+    "raw_rows": 37845,
+    "excluded": 28,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470005100,
+    "last_s": 1470005129
+  },
+  {
+    "graph_id": 380,
+    "raw_sha256": "cf8f72abda1cdb0bec75d5ee6eb524ec7d2b3960f69c70ce0a201b7aa37a4fb3",
+    "raw_rows": 39976,
+    "excluded": 65,
+    "invalid": 0,
+    "duplicates": 31,
+    "first_s": 1470006000,
+    "last_s": 1470006029
+  },
+  {
+    "graph_id": 381,
+    "raw_sha256": "d152bfd54f613399c962660fd3f526715ed4776de87e1e3e15ebf120c83a01c6",
+    "raw_rows": 36899,
+    "excluded": 38,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470006900,
+    "last_s": 1470006929
+  },
+  {
+    "graph_id": 382,
+    "raw_sha256": "2ebc0a6dd6cd359b95f848b8deb0a4910db69eee5716ff693cfdd61c44980f5e",
+    "raw_rows": 47171,
+    "excluded": 102,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1470007800,
+    "last_s": 1470007829
+  },
+  {
+    "graph_id": 383,
+    "raw_sha256": "82c83fda68e8c1bf980cafe1599094feeb5fa044103a992ced798783359a6fa9",
+    "raw_rows": 39057,
+    "excluded": 55,
+    "invalid": 0,
+    "duplicates": 28,
+    "first_s": 1470008700,
+    "last_s": 1470008729
+  },
+  {
+    "graph_id": 384,
+    "raw_sha256": "bd408385463b552e3b1bba89caf4f641817bf444320e1daeaca0ee64c865329f",
+    "raw_rows": 36689,
+    "excluded": 66,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470010500,
+    "last_s": 1470010529
+  },
+  {
+    "graph_id": 385,
+    "raw_sha256": "ebf95b159aaff102d661a967432de67c47ed07b485c24576d8da890d3c07ae00",
+    "raw_rows": 41372,
+    "excluded": 108,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470011400,
+    "last_s": 1470011429
+  },
+  {
+    "graph_id": 386,
+    "raw_sha256": "47dd739dd08fd2b3f8c31f6b66db45c8b877f0f41febddf1da9b52ec74498dda",
+    "raw_rows": 35863,
+    "excluded": 91,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470012300,
+    "last_s": 1470012329
+  },
+  {
+    "graph_id": 387,
+    "raw_sha256": "5078a91ce541fadf03c821b29bbf9d7494189161291de8cbcf629f425db53188",
+    "raw_rows": 41271,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470013200,
+    "last_s": 1470013229
+  },
+  {
+    "graph_id": 388,
+    "raw_sha256": "c664af56eae285750d6519aa3ddbe3c0f70e443b96d14c0934fe78c4666345a9",
+    "raw_rows": 33688,
+    "excluded": 41,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470014100,
+    "last_s": 1470014129
+  },
+  {
+    "graph_id": 389,
+    "raw_sha256": "ed1a330f54a1e4ae1e19a2a23514f310e43411c27c48c54dcac8a4fbe0d664da",
+    "raw_rows": 34642,
+    "excluded": 41,
+    "invalid": 0,
+    "duplicates": 34,
+    "first_s": 1470015000,
+    "last_s": 1470015029
+  },
+  {
+    "graph_id": 390,
+    "raw_sha256": "6b7ef02b9347983b016b3eaa3476cf2d97e5fb2f7c707f68510f8f05c75bbbf7",
+    "raw_rows": 34086,
+    "excluded": 99,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1470015900,
+    "last_s": 1470015929
+  },
+  {
+    "graph_id": 391,
+    "raw_sha256": "262185d514fb8bbc7bef202a4f806f87b5a7dddc01f2f6675cc32c3341d1dcec",
+    "raw_rows": 35787,
+    "excluded": 56,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470016800,
+    "last_s": 1470016829
+  },
+  {
+    "graph_id": 392,
+    "raw_sha256": "bbd5cf1c31b3d324016f23033cfe99e81210000ab33095c2b4ddb437a7ee1653",
+    "raw_rows": 31933,
+    "excluded": 45,
+    "invalid": 0,
+    "duplicates": 76,
+    "first_s": 1470017700,
+    "last_s": 1470017729
+  },
+  {
+    "graph_id": 393,
+    "raw_sha256": "af151b5af9a874f4536fec7caf4967d0f205bc9e60602661dfd859b40ad51f6f",
+    "raw_rows": 35651,
+    "excluded": 72,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470018600,
+    "last_s": 1470018629
+  },
+  {
+    "graph_id": 394,
+    "raw_sha256": "49f9b7578b65c5c7e15da33c17bf316cce9e80e9ad1ff01c0cd469ff39d44287",
+    "raw_rows": 31248,
+    "excluded": 56,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470019500,
+    "last_s": 1470019529
+  },
+  {
+    "graph_id": 395,
+    "raw_sha256": "21bceed6e40ff08e3d5e74d3a6254df5ed9803b7e49ab38154feb16e4b8a1cd5",
+    "raw_rows": 33923,
+    "excluded": 52,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470020400,
+    "last_s": 1470020429
+  },
+  {
+    "graph_id": 396,
+    "raw_sha256": "28bd1ad609c12b288a843cf6cab87e08e2818828df5902ba5f7020887a98b5b2",
+    "raw_rows": 31000,
+    "excluded": 76,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1470021300,
+    "last_s": 1470021329
+  },
+  {
+    "graph_id": 397,
+    "raw_sha256": "01d0792588acf01a561c03716ab3739551acb23a6de904901f0a0f7202b26e73",
+    "raw_rows": 35315,
+    "excluded": 84,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470022200,
+    "last_s": 1470022229
+  },
+  {
+    "graph_id": 398,
+    "raw_sha256": "616024039b98705d975075146c7b45283ca02ec78c7af35918c70edb7202a2b1",
+    "raw_rows": 33365,
+    "excluded": 82,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470023100,
+    "last_s": 1470023129
+  },
+  {
+    "graph_id": 399,
+    "raw_sha256": "8b6e07e16b3eb47444744d24b46a979d1df440d8bf97e486bc0798c145a27fa7",
+    "raw_rows": 35417,
+    "excluded": 88,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1470024000,
+    "last_s": 1470024029
+  },
+  {
+    "graph_id": 400,
+    "raw_sha256": "c5098fb7811792177ee6b221eb63ff799e86fcbb2ea2117a69db236cb9d8e81f",
+    "raw_rows": 30509,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470024900,
+    "last_s": 1470024929
+  },
+  {
+    "graph_id": 401,
+    "raw_sha256": "bed32e4a2839832c6f857f3e4a40381e3ced0c245206ff0fabc0659673216844",
+    "raw_rows": 33474,
+    "excluded": 54,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470025800,
+    "last_s": 1470025829
+  },
+  {
+    "graph_id": 402,
+    "raw_sha256": "44fb8a547f665e7c46c2291c8e8e13c827bae21c800ccb4efaa5849054b59224",
+    "raw_rows": 29926,
+    "excluded": 41,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470026700,
+    "last_s": 1470026729
+  },
+  {
+    "graph_id": 403,
+    "raw_sha256": "a611611f589a8e6e8a20a38b50e35a98625b048ec7bbaf42d242a6e813e3423e",
+    "raw_rows": 36660,
+    "excluded": 74,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1470027600,
+    "last_s": 1470027629
+  },
+  {
+    "graph_id": 404,
+    "raw_sha256": "5ae6c1c18996ed0bdb9ccd8e089391b73684a7190f3c055d7e4c361598aae890",
+    "raw_rows": 29577,
+    "excluded": 46,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470028500,
+    "last_s": 1470028529
+  },
+  {
+    "graph_id": 405,
+    "raw_sha256": "bbd76e86a13b7dbe3fdb298f840cc990382bb2a46a9fa417aeff0d5d2b881938",
+    "raw_rows": 32738,
+    "excluded": 129,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470029400,
+    "last_s": 1470029429
+  },
+  {
+    "graph_id": 406,
+    "raw_sha256": "c82e6d46ecc848991a37e0200528333ab8a016a5659f271909e3e1bda788409d",
+    "raw_rows": 30497,
+    "excluded": 46,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1470030300,
+    "last_s": 1470030329
+  },
+  {
+    "graph_id": 407,
+    "raw_sha256": "cc9ee0cd751c2a3b10e579b7775c27b52761cca754064f240677c1134303469a",
+    "raw_rows": 37634,
+    "excluded": 107,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470031200,
+    "last_s": 1470031229
+  },
+  {
+    "graph_id": 408,
+    "raw_sha256": "3880bbef8917ca2e2ef5159c422a3b26edd49c0b637fb1d45b91a1e687acd4f9",
+    "raw_rows": 32316,
+    "excluded": 47,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470032100,
+    "last_s": 1470032129
+  },
+  {
+    "graph_id": 409,
+    "raw_sha256": "e2e624d988ed01eabf8685f880651c296ef0abe0acf902bc63baaeeae38c7d3a",
+    "raw_rows": 35846,
+    "excluded": 60,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470033000,
+    "last_s": 1470033029
+  },
+  {
+    "graph_id": 410,
+    "raw_sha256": "9f012d4ce45fce3cd22db51df39e2227494fc8e4854ddfdf13fd9d800d26e347",
+    "raw_rows": 32440,
+    "excluded": 81,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470033900,
+    "last_s": 1470033929
+  },
+  {
+    "graph_id": 411,
+    "raw_sha256": "2e23c03444230b1c9e20a7e3d5a89fb194d9b375b92c8475d635673bdf3041f3",
+    "raw_rows": 37471,
+    "excluded": 55,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470034800,
+    "last_s": 1470034829
+  },
+  {
+    "graph_id": 412,
+    "raw_sha256": "b873fb93cb5cfee978b9775cc05d498bed92b0b418f9e4d90b740339564ecb64",
+    "raw_rows": 33307,
+    "excluded": 67,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470035700,
+    "last_s": 1470035729
+  },
+  {
+    "graph_id": 413,
+    "raw_sha256": "70091e072a789086017e3b1e33d3a47c21050c3449d1525251d602ad75cee8c2",
+    "raw_rows": 38939,
+    "excluded": 30,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1470036600,
+    "last_s": 1470036629
+  },
+  {
+    "graph_id": 414,
+    "raw_sha256": "037219920ec9858c6e146e2230dbc3158e51ec46219c67fd1ed4838d076359dc",
+    "raw_rows": 34101,
+    "excluded": 54,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470037500,
+    "last_s": 1470037529
+  },
+  {
+    "graph_id": 415,
+    "raw_sha256": "11617808960c030b4187091f6de6690a4540f2babdadaad4ad2fa32dc1f9a89d",
+    "raw_rows": 47636,
+    "excluded": 34,
+    "invalid": 0,
+    "duplicates": 57,
+    "first_s": 1470038400,
+    "last_s": 1470038429
+  },
+  {
+    "graph_id": 416,
+    "raw_sha256": "078ea443745be3085211708b38ac98fc65e6a9bc01dfeca2cebb9e9841dcebed",
+    "raw_rows": 37648,
+    "excluded": 52,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470039300,
+    "last_s": 1470039329
+  },
+  {
+    "graph_id": 417,
+    "raw_sha256": "663878ea6ddf52aab15f0f21e41eef0a47da8de78560e3e0a1bba415560743e2",
+    "raw_rows": 40172,
+    "excluded": 63,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470040200,
+    "last_s": 1470040229
+  },
+  {
+    "graph_id": 418,
+    "raw_sha256": "dc1b32b6547434ba453fa16d93b19e4ad597909b1c2b4302371b106db6f57f3b",
+    "raw_rows": 41368,
+    "excluded": 84,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470041100,
+    "last_s": 1470041129
+  },
+  {
+    "graph_id": 419,
+    "raw_sha256": "a55d9785f070db9568304d594656ca3238a8fcc6f79c405893e24357a9e0f8cd",
+    "raw_rows": 51753,
+    "excluded": 198,
+    "invalid": 0,
+    "duplicates": 24,
+    "first_s": 1470042000,
+    "last_s": 1470042029
+  },
+  {
+    "graph_id": 420,
+    "raw_sha256": "45bc7412274afc7bdaa812b89aea39a7a9c27e1f3c3842bd942b3cdfb01eb18d",
+    "raw_rows": 44746,
+    "excluded": 32,
+    "invalid": 0,
+    "duplicates": 36,
+    "first_s": 1470042900,
+    "last_s": 1470042929
+  },
+  {
+    "graph_id": 421,
+    "raw_sha256": "3c0dfaa2d562c53a98f382901537888613174ccab2fbc0a6dd6d69844a10ded6",
+    "raw_rows": 46820,
+    "excluded": 39,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470043800,
+    "last_s": 1470043829
+  },
+  {
+    "graph_id": 422,
+    "raw_sha256": "6d69668269af840db75d39485eadfc4e571349608eeb7d43e5f61eaf5692bf5b",
+    "raw_rows": 45048,
+    "excluded": 179,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470044700,
+    "last_s": 1470044729
+  },
+  {
+    "graph_id": 423,
+    "raw_sha256": "5d603ddafa0674f7b5c478166315914911d19de29d7c281093c7ff798fc1d389",
+    "raw_rows": 50411,
+    "excluded": 160,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470045600,
+    "last_s": 1470045629
+  },
+  {
+    "graph_id": 424,
+    "raw_sha256": "9cf4d41f354e4f667fc1131459417b40d086c8c711b729afed98e0b020b3cb19",
+    "raw_rows": 46148,
+    "excluded": 80,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470046500,
+    "last_s": 1470046529
+  },
+  {
+    "graph_id": 425,
+    "raw_sha256": "e50d87ae06ef40bf62de4f140e0080b4131590af4e849b7e03e74a61e774f412",
+    "raw_rows": 55654,
+    "excluded": 71,
+    "invalid": 0,
+    "duplicates": 339,
+    "first_s": 1470047400,
+    "last_s": 1470047429
+  },
+  {
+    "graph_id": 426,
+    "raw_sha256": "8007f3f6ade2e8ed1111d52bafb19f92c9e65f8bd777918fc4ebaeb0e746a9ae",
+    "raw_rows": 46891,
+    "excluded": 84,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470048300,
+    "last_s": 1470048329
+  },
+  {
+    "graph_id": 427,
+    "raw_sha256": "7d61a0f69ef572974cc42abb6262b26356bbdab70f414d1d5424fc1fe1fb953b",
+    "raw_rows": 50734,
+    "excluded": 89,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1470049200,
+    "last_s": 1470049229
+  },
+  {
+    "graph_id": 428,
+    "raw_sha256": "64816b42cba39617398856b246b0f44f6c1e652536fcc83dad580ea1df986054",
+    "raw_rows": 45154,
+    "excluded": 174,
+    "invalid": 0,
+    "duplicates": 21,
+    "first_s": 1470050100,
+    "last_s": 1470050129
+  },
+  {
+    "graph_id": 429,
+    "raw_sha256": "99a70d9fa78e9e10890c20ef661e351fa670470c95d69340ed807599a8c66f70",
+    "raw_rows": 46283,
+    "excluded": 57,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470051000,
+    "last_s": 1470051029
+  },
+  {
+    "graph_id": 430,
+    "raw_sha256": "0025bcac380a44aa420f318da82435d5b6a603bbe85142e3b7a3c5116d614d20",
+    "raw_rows": 45387,
+    "excluded": 188,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1470051900,
+    "last_s": 1470051929
+  },
+  {
+    "graph_id": 431,
+    "raw_sha256": "260af93b4c35365a047fcc96d468c4647d8471290478974a41a697d2851c1a06",
+    "raw_rows": 56682,
+    "excluded": 103,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1470052800,
+    "last_s": 1470052829
+  },
+  {
+    "graph_id": 432,
+    "raw_sha256": "e66990373d6f33ab0e3e88772453b1241779f9e96a2d9b0d81cfcff7e99e60a8",
+    "raw_rows": 54873,
+    "excluded": 101,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470053700,
+    "last_s": 1470053729
+  },
+  {
+    "graph_id": 433,
+    "raw_sha256": "e1c84deb3488155aa5237f8cf0c19c6bc3a53345622e45a78b553460b2acd692",
+    "raw_rows": 47191,
+    "excluded": 63,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470054600,
+    "last_s": 1470054629
+  },
+  {
+    "graph_id": 434,
+    "raw_sha256": "5c542b4fd6c9d338ae1c324ffd291a9b0bc48745dec1ec4807b190ffe0603609",
+    "raw_rows": 50886,
+    "excluded": 119,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1470055500,
+    "last_s": 1470055529
+  },
+  {
+    "graph_id": 435,
+    "raw_sha256": "265c2652621ee65b5af0347aeb1f3d9395e3cdbb11acb8e555b3f9e292f7b13a",
+    "raw_rows": 50211,
+    "excluded": 145,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1470056400,
+    "last_s": 1470056429
+  },
+  {
+    "graph_id": 436,
+    "raw_sha256": "64f088d12de7b932575360909c4cced7416cf3dfd6150ca6de339fa768eec1a4",
+    "raw_rows": 44223,
+    "excluded": 59,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1470057300,
+    "last_s": 1470057329
+  },
+  {
+    "graph_id": 437,
+    "raw_sha256": "447a7fceb466dcb7ad113f75a53da059b06bd120ed5970a51542761ea6864c5c",
+    "raw_rows": 88638,
+    "excluded": 55,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470058200,
+    "last_s": 1470058229
+  },
+  {
+    "graph_id": 438,
+    "raw_sha256": "8f410583737b2f0f0076c8714cf7a154d47a48a9a97d7abe6eb47d2f52847315",
+    "raw_rows": 49326,
+    "excluded": 120,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470059100,
+    "last_s": 1470059129
+  },
+  {
+    "graph_id": 439,
+    "raw_sha256": "847dc3a2c1a178b2c98b1c35e22f3cd4ba548e6b9e357a676e4220199156be62",
+    "raw_rows": 47514,
+    "excluded": 144,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470060000,
+    "last_s": 1470060029
+  },
+  {
+    "graph_id": 440,
+    "raw_sha256": "3a9ce94f6cc25740d1490ef039ba3d64fbf6ec2482a195ad7f11d97c84a3753b",
+    "raw_rows": 179011,
+    "excluded": 166,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1470060900,
+    "last_s": 1470060929
+  },
+  {
+    "graph_id": 441,
+    "raw_sha256": "2bc8915f040f5806aea44417ca138510b0e3f422253be5abba070f99a8567284",
+    "raw_rows": 48085,
+    "excluded": 102,
+    "invalid": 0,
+    "duplicates": 39,
+    "first_s": 1470061800,
+    "last_s": 1470061829
+  },
+  {
+    "graph_id": 442,
+    "raw_sha256": "4118eeebe93dd64dec3819d944c5ac40905a5dc85fd8a8d426e8b53fc50778ab",
+    "raw_rows": 52569,
+    "excluded": 179,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470062700,
+    "last_s": 1470062729
+  },
+  {
+    "graph_id": 443,
+    "raw_sha256": "48ea6736ac1b8b572b24a8e0f7d68f268e6a0c4103ed1a203784c22d3825bab5",
+    "raw_rows": 48338,
+    "excluded": 266,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470063600,
+    "last_s": 1470063629
+  },
+  {
+    "graph_id": 444,
+    "raw_sha256": "9cf1d9a1ed5abe2faaf2f79a8376311644a3c8c449571a4a28d95d444b584d9b",
+    "raw_rows": 48515,
+    "excluded": 166,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470064500,
+    "last_s": 1470064529
+  },
+  {
+    "graph_id": 445,
+    "raw_sha256": "c9a92bc42c3e70511195ab294d8354be20de18089920af9d7bf6129c4f8147d6",
+    "raw_rows": 52465,
+    "excluded": 108,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470065400,
+    "last_s": 1470065429
+  },
+  {
+    "graph_id": 446,
+    "raw_sha256": "26abdabef90be0abe3d79b3464f729e7356ea3acbe5df93a84eb62b2cb816426",
+    "raw_rows": 46178,
+    "excluded": 138,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470066300,
+    "last_s": 1470066329
+  },
+  {
+    "graph_id": 447,
+    "raw_sha256": "3ef40d2c882a2cc45194a6031db96de215db2bff7b379098f93cd94e13e534bc",
+    "raw_rows": 51427,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470067200,
+    "last_s": 1470067229
+  },
+  {
+    "graph_id": 448,
+    "raw_sha256": "1bd6db40c9e0ce1ce16d11c298078b274b957126a0ca1b86cbb1e2cf9645149c",
+    "raw_rows": 46151,
+    "excluded": 121,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470068100,
+    "last_s": 1470068129
+  },
+  {
+    "graph_id": 449,
+    "raw_sha256": "2f82cf5c39fe1e1adc8efbf6153a280174d4bd91bc440c87f91c1ad2015c137e",
+    "raw_rows": 47945,
+    "excluded": 99,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470069000,
+    "last_s": 1470069029
+  },
+  {
+    "graph_id": 450,
+    "raw_sha256": "bf868cddd4f86f32bb54c26b6a2614107ea1b8bd6627281bd7e14ebc12a2c005",
+    "raw_rows": 48857,
+    "excluded": 289,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470069900,
+    "last_s": 1470069929
+  },
+  {
+    "graph_id": 451,
+    "raw_sha256": "696f7400ea39c6838b9a8e71204836dfc05642da1ecf5176199cfb96e797aab3",
+    "raw_rows": 50590,
+    "excluded": 212,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470070800,
+    "last_s": 1470070829
+  },
+  {
+    "graph_id": 452,
+    "raw_sha256": "a0f113242b3df16d476a119d67171e8669b0f5c467d936e2df970f4740128c0b",
+    "raw_rows": 54853,
+    "excluded": 97,
+    "invalid": 0,
+    "duplicates": 69,
+    "first_s": 1470071700,
+    "last_s": 1470071729
+  },
+  {
+    "graph_id": 453,
+    "raw_sha256": "9388ee933fd683e374f1dab327dce3614d61ffeb303ac70789c249692d1c109e",
+    "raw_rows": 51426,
+    "excluded": 77,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470072600,
+    "last_s": 1470072629
+  },
+  {
+    "graph_id": 454,
+    "raw_sha256": "6ae2cc3602d2494b63d845c8a1c85d72dbf33671bc690f2eba718d9521d99cbe",
+    "raw_rows": 54411,
+    "excluded": 233,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470073500,
+    "last_s": 1470073529
+  },
+  {
+    "graph_id": 455,
+    "raw_sha256": "2614d1be76725d0db3bb538088f8843af0b8d5c6fa6a353b1189176bab7a266b",
+    "raw_rows": 48316,
+    "excluded": 150,
+    "invalid": 0,
+    "duplicates": 24,
+    "first_s": 1470074400,
+    "last_s": 1470074429
+  },
+  {
+    "graph_id": 456,
+    "raw_sha256": "0767f91adb0d1bfc06aca26c0f33e2dbadc6174ecb5bd139921f4199c8542336",
+    "raw_rows": 47619,
+    "excluded": 91,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470075300,
+    "last_s": 1470075329
+  },
+  {
+    "graph_id": 457,
+    "raw_sha256": "10bfd758adb068ea212bb15284d48986e3b5489f63a68557319581811c10457f",
+    "raw_rows": 52266,
+    "excluded": 103,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470076200,
+    "last_s": 1470076229
+  },
+  {
+    "graph_id": 458,
+    "raw_sha256": "a64d4cec6239d50b43831c394d440023aac7b929076647a9916e5ea07234457c",
+    "raw_rows": 46314,
+    "excluded": 79,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470077100,
+    "last_s": 1470077129
+  },
+  {
+    "graph_id": 459,
+    "raw_sha256": "46c6e8f9e858631f4675e50417d1fa9ae73020a6b964de0d2dd6009235ce4c25",
+    "raw_rows": 50058,
+    "excluded": 115,
+    "invalid": 0,
+    "duplicates": 20,
+    "first_s": 1470078000,
+    "last_s": 1470078029
+  },
+  {
+    "graph_id": 460,
+    "raw_sha256": "9e8404d34c47b89f58648a60ac4e7184d4fc5dc523cccca21db2e766bf303f39",
+    "raw_rows": 50295,
+    "excluded": 95,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470078900,
+    "last_s": 1470078929
+  },
+  {
+    "graph_id": 461,
+    "raw_sha256": "311f22b5acf91519fd249bfc8d11408b713a421466ed9055c7fe86db2a0030a6",
+    "raw_rows": 51069,
+    "excluded": 254,
+    "invalid": 0,
+    "duplicates": 7,
+    "first_s": 1470079800,
+    "last_s": 1470079829
+  },
+  {
+    "graph_id": 462,
+    "raw_sha256": "40af4cbfcb9db763ec13eae5328cd20411db061b11f6d414a7aa2da565a199e8",
+    "raw_rows": 48577,
+    "excluded": 92,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470080700,
+    "last_s": 1470080729
+  },
+  {
+    "graph_id": 463,
+    "raw_sha256": "c37876c0a89e7f0ee44cb60e8978c98ef2186e58dc7353aeb2948a832e1b9a5f",
+    "raw_rows": 55180,
+    "excluded": 72,
+    "invalid": 0,
+    "duplicates": 31,
+    "first_s": 1470081600,
+    "last_s": 1470081629
+  },
+  {
+    "graph_id": 464,
+    "raw_sha256": "bc639fad05065a28aedc5616ca33ed22986eb317b7469366ca49a738895842fe",
+    "raw_rows": 52064,
+    "excluded": 58,
+    "invalid": 0,
+    "duplicates": 33,
+    "first_s": 1470082500,
+    "last_s": 1470082529
+  },
+  {
+    "graph_id": 465,
+    "raw_sha256": "104e9234908feeea72afb6b1beec068c2729f7b64cdb2e26c0cd150a5d95993c",
+    "raw_rows": 48830,
+    "excluded": 129,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470083400,
+    "last_s": 1470083429
+  },
+  {
+    "graph_id": 466,
+    "raw_sha256": "14b2453dc477e5a18cacf9eaf970847aa5571d32a9d9f0f8abfe71d9babcfa2f",
+    "raw_rows": 48605,
+    "excluded": 103,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470084300,
+    "last_s": 1470084329
+  },
+  {
+    "graph_id": 467,
+    "raw_sha256": "4e92334fd875395b612cb2b581bd950b648f40e4a7130d05ce7f9c924e82e8be",
+    "raw_rows": 49935,
+    "excluded": 135,
+    "invalid": 0,
+    "duplicates": 23,
+    "first_s": 1470085200,
+    "last_s": 1470085229
+  },
+  {
+    "graph_id": 468,
+    "raw_sha256": "efedc60fff90d6401eed5a0e7764e2b67c9fb673522f521237390c6729eb5ba0",
+    "raw_rows": 42998,
+    "excluded": 76,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470086100,
+    "last_s": 1470086129
+  },
+  {
+    "graph_id": 469,
+    "raw_sha256": "8396f5e3c919f9d3559543a951447321ac87b96e1b077e6a1fb8ad275d918e49",
+    "raw_rows": 47657,
+    "excluded": 96,
+    "invalid": 0,
+    "duplicates": 59,
+    "first_s": 1470087000,
+    "last_s": 1470087029
+  },
+  {
+    "graph_id": 470,
+    "raw_sha256": "1d92defd09ecd932550543668562fe87d74b66d13fbe26a2e17255a2b5b8c3b3",
+    "raw_rows": 41031,
+    "excluded": 37,
+    "invalid": 0,
+    "duplicates": 99,
+    "first_s": 1470087900,
+    "last_s": 1470087929
+  },
+  {
+    "graph_id": 471,
+    "raw_sha256": "5c1b8a91577644963221c4eae59ee6081d9a5aaca3bc1f73fd5f1d5107a289e1",
+    "raw_rows": 46261,
+    "excluded": 156,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470088800,
+    "last_s": 1470088829
+  },
+  {
+    "graph_id": 472,
+    "raw_sha256": "2b06463cb0b4483db282ea29c25ce2ad178355069174bbdad22bf19f7548940f",
+    "raw_rows": 46351,
+    "excluded": 210,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470089700,
+    "last_s": 1470089729
+  },
+  {
+    "graph_id": 473,
+    "raw_sha256": "badf3e0d9b72295b79957f896c0d6eea97bb0cde5ac9bfb9c22653661daa197e",
+    "raw_rows": 44733,
+    "excluded": 82,
+    "invalid": 0,
+    "duplicates": 15,
+    "first_s": 1470090600,
+    "last_s": 1470090629
+  },
+  {
+    "graph_id": 474,
+    "raw_sha256": "94f03e582a0a5056914bca67985f20753a9736865b3cbfe9b4fcad1e75d7f42a",
+    "raw_rows": 42644,
+    "excluded": 133,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1470091500,
+    "last_s": 1470091529
+  },
+  {
+    "graph_id": 475,
+    "raw_sha256": "ba94cd5c4586cc59555925b68c85b5e6c722b7cbe554cce43c4e0592c7608773",
+    "raw_rows": 57250,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470092400,
+    "last_s": 1470092429
+  },
+  {
+    "graph_id": 476,
+    "raw_sha256": "d0705d2ad522724be166eaa15aa92f80336064c138f7f9b8cbbf336c09e5c97e",
+    "raw_rows": 42937,
+    "excluded": 73,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470093300,
+    "last_s": 1470093329
+  },
+  {
+    "graph_id": 477,
+    "raw_sha256": "3dea24ae0524b9f00fcf0017f0dc9a6b30ba78fd0dc2e4e0a4217dfd5035decb",
+    "raw_rows": 43291,
+    "excluded": 102,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470094200,
+    "last_s": 1470094229
+  },
+  {
+    "graph_id": 478,
+    "raw_sha256": "f61094ebfa1868212bd920c64dcb0ce88a69b1786e4737142de463b97fc8f5ac",
+    "raw_rows": 38998,
+    "excluded": 171,
+    "invalid": 0,
+    "duplicates": 1,
+    "first_s": 1470095100,
+    "last_s": 1470095129
+  },
+  {
+    "graph_id": 479,
+    "raw_sha256": "36f8521f39a3d330fee0bd40a500961ac520ef794562b7f79107578e7bd34b7c",
+    "raw_rows": 49432,
+    "excluded": 127,
+    "invalid": 0,
+    "duplicates": 24,
+    "first_s": 1470096000,
+    "last_s": 1470096029
+  },
+  {
+    "graph_id": 480,
+    "raw_sha256": "73c5f134a8753068695c708a7118c987877140f35b36a6fb681768e7fb493383",
+    "raw_rows": 40068,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 20,
+    "first_s": 1470096900,
+    "last_s": 1470096929
+  },
+  {
+    "graph_id": 481,
+    "raw_sha256": "617ff3fe0cd448af47dd9ed81c306de3c20b8ba8848aec54d166fa469dfbf78e",
+    "raw_rows": 43595,
+    "excluded": 120,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470097800,
+    "last_s": 1470097829
+  },
+  {
+    "graph_id": 482,
+    "raw_sha256": "e3977d368e13a9d24dea4d7b3aaf7fdb7b4cb28f093127712975ea7b100efa8a",
+    "raw_rows": 38244,
+    "excluded": 161,
+    "invalid": 0,
+    "duplicates": 6,
+    "first_s": 1470098700,
+    "last_s": 1470098729
+  },
+  {
+    "graph_id": 483,
+    "raw_sha256": "8cdbae48b67ac604b06c35b4c5e4f23f4346633e8f419894d38a138fd7ab0403",
+    "raw_rows": 46659,
+    "excluded": 109,
+    "invalid": 0,
+    "duplicates": 23,
+    "first_s": 1470099600,
+    "last_s": 1470099629
+  },
+  {
+    "graph_id": 484,
+    "raw_sha256": "a3d9b25059ffa9e0fa3c6c01cb2e7c723f7d0666c11b18e8f9cdb1ba80891361",
+    "raw_rows": 39021,
+    "excluded": 159,
+    "invalid": 0,
+    "duplicates": 26,
+    "first_s": 1470100500,
+    "last_s": 1470100529
+  },
+  {
+    "graph_id": 485,
+    "raw_sha256": "42e2d3675f4f08db3bd30848df279a67953b361b6667dc14ec218ceaf422fbd9",
+    "raw_rows": 39618,
+    "excluded": 76,
+    "invalid": 0,
+    "duplicates": 0,
+    "first_s": 1470101400,
+    "last_s": 1470101429
+  },
+  {
+    "graph_id": 486,
+    "raw_sha256": "01372e4530ff42e648248d0eabcd70f93a17e03eff5ff1e449fd3bcc6ada3aed",
+    "raw_rows": 37256,
+    "excluded": 139,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470102300,
+    "last_s": 1470102329
+  },
+  {
+    "graph_id": 487,
+    "raw_sha256": "7e4d0a078823a9f727ba3fe5771fb9be49b9eaf8e5e233cfc454fa36a79c144b",
+    "raw_rows": 39670,
+    "excluded": 87,
+    "invalid": 0,
+    "duplicates": 19,
+    "first_s": 1470103200,
+    "last_s": 1470103229
+  },
+  {
+    "graph_id": 488,
+    "raw_sha256": "0d99f5442e2b62e8fd247c2955cb04651c8646f1e4e717bafb7ff37a9610ad80",
+    "raw_rows": 36210,
+    "excluded": 73,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470104100,
+    "last_s": 1470104129
+  },
+  {
+    "graph_id": 489,
+    "raw_sha256": "04d534b83274c7f9d077df2e9bf11b8e01e071cf60c868f5bac3f6497d9403d9",
+    "raw_rows": 36829,
+    "excluded": 47,
+    "invalid": 0,
+    "duplicates": 11,
+    "first_s": 1470105000,
+    "last_s": 1470105029
+  },
+  {
+    "graph_id": 490,
+    "raw_sha256": "4a43a71f11f165674dbc3c2cd9e91f1b5ca36b2784868927a20bb2d9356a2c08",
+    "raw_rows": 33272,
+    "excluded": 71,
+    "invalid": 0,
+    "duplicates": 24,
+    "first_s": 1470105900,
+    "last_s": 1470105929
+  },
+  {
+    "graph_id": 491,
+    "raw_sha256": "cebf4718fbb84256e63cc4509186c6d2a01719b016c7689bbf01c9e3c7c1da99",
+    "raw_rows": 37425,
+    "excluded": 65,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470106800,
+    "last_s": 1470106829
+  },
+  {
+    "graph_id": 492,
+    "raw_sha256": "e2f1c2503b433ddc060d9c374dcd5bb0933e4a0dd22640a536726eb98c21321d",
+    "raw_rows": 37686,
+    "excluded": 171,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470107700,
+    "last_s": 1470107729
+  },
+  {
+    "graph_id": 493,
+    "raw_sha256": "62526944e9ec15293f1e3a76721fd5e921bb093e1fa17799a5a12995fe51ee06",
+    "raw_rows": 38432,
+    "excluded": 75,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470108600,
+    "last_s": 1470108629
+  },
+  {
+    "graph_id": 494,
+    "raw_sha256": "26cdb6f70dda36716a438870e29c92f280229196819a855cb019666a93b5d0af",
+    "raw_rows": 35869,
+    "excluded": 45,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470109500,
+    "last_s": 1470109529
+  },
+  {
+    "graph_id": 495,
+    "raw_sha256": "20cb73405dda7214eb9f290b0f45a9f589561147ca060cb40d754aff48b7bba5",
+    "raw_rows": 40390,
+    "excluded": 79,
+    "invalid": 0,
+    "duplicates": 33,
+    "first_s": 1470110400,
+    "last_s": 1470110429
+  },
+  {
+    "graph_id": 496,
+    "raw_sha256": "1def369af2474fc146620db0a004e6fb71b3a0087c4262b5bd3a15811699f17f",
+    "raw_rows": 36451,
+    "excluded": 71,
+    "invalid": 0,
+    "duplicates": 1,
+    "first_s": 1470111300,
+    "last_s": 1470111329
+  },
+  {
+    "graph_id": 497,
+    "raw_sha256": "f5f8465911157fd00a3fd3f44a53968beaf3bc0958cec45377c34cc6adbe0c3a",
+    "raw_rows": 37579,
+    "excluded": 102,
+    "invalid": 0,
+    "duplicates": 24,
+    "first_s": 1470112200,
+    "last_s": 1470112229
+  },
+  {
+    "graph_id": 498,
+    "raw_sha256": "f48422cf70240aef9e07080fdfb647d5faea5b6f93df5a6227a5e8421c0255b7",
+    "raw_rows": 45712,
+    "excluded": 63,
+    "invalid": 0,
+    "duplicates": 12,
+    "first_s": 1470113100,
+    "last_s": 1470113129
+  },
+  {
+    "graph_id": 499,
+    "raw_sha256": "c38a750614d2ffedf3cb6bf8c938a1b5ad5c0c6d409b47ede51a8c9dd48648dd",
+    "raw_rows": 38808,
+    "excluded": 115,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470114000,
+    "last_s": 1470114029
+  },
+  {
+    "graph_id": 500,
+    "raw_sha256": "01d1335c3b0ec19102be074527ae578e1c8e048ff75db96b160e2f677b05af61",
+    "raw_rows": 35537,
+    "excluded": 152,
+    "invalid": 0,
+    "duplicates": 0,
+    "first_s": 1470114900,
+    "last_s": 1470114929
+  },
+  {
+    "graph_id": 501,
+    "raw_sha256": "03870e94b365c2faf903332aa8324a010e446efe424eec0685dbc447d170291e",
+    "raw_rows": 35464,
+    "excluded": 601,
+    "invalid": 0,
+    "duplicates": 18,
+    "first_s": 1470115800,
+    "last_s": 1470115829
+  },
+  {
+    "graph_id": 502,
+    "raw_sha256": "1cb4352088e97c59b3c1b06c3cb3d93183da6ede3714bd810c2f82fc29e7db65",
+    "raw_rows": 31823,
+    "excluded": 187,
+    "invalid": 0,
+    "duplicates": 21,
+    "first_s": 1470116700,
+    "last_s": 1470116729
+  },
+  {
+    "graph_id": 503,
+    "raw_sha256": "2a73d06cb084c93d06610dac10f59089f9117104ac438209e4d79c927201a596",
+    "raw_rows": 39734,
+    "excluded": 114,
+    "invalid": 0,
+    "duplicates": 20,
+    "first_s": 1470117600,
+    "last_s": 1470117629
+  },
+  {
+    "graph_id": 504,
+    "raw_sha256": "84e45e08cabc402cf85ff8c2d0bab521890fbe4cf0a9fa58d376c50abd7020d5",
+    "raw_rows": 33258,
+    "excluded": 183,
+    "invalid": 0,
+    "duplicates": 3,
+    "first_s": 1470118500,
+    "last_s": 1470118529
+  },
+  {
+    "graph_id": 505,
+    "raw_sha256": "98fb152d0f8c9df0eaccd69f8c15a6569e24a808bd34a74f2750abd3374147d7",
+    "raw_rows": 34649,
+    "excluded": 130,
+    "invalid": 0,
+    "duplicates": 17,
+    "first_s": 1470119400,
+    "last_s": 1470119429
+  },
+  {
+    "graph_id": 506,
+    "raw_sha256": "97ccef453d7eeac9caba8ffee18be9b3185437a767f462241d70c98d53333712",
+    "raw_rows": 33442,
+    "excluded": 91,
+    "invalid": 0,
+    "duplicates": 10,
+    "first_s": 1470120300,
+    "last_s": 1470120329
+  },
+  {
+    "graph_id": 507,
+    "raw_sha256": "9134879a3ef2b304280ff9b6dda315a24290b847baf51386fb0a2e5459d23082",
+    "raw_rows": 41300,
+    "excluded": 87,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470121200,
+    "last_s": 1470121229
+  },
+  {
+    "graph_id": 508,
+    "raw_sha256": "5de0991ac4dd6f7d593619c2c6932a5b1dbbdd675e8db8db879b5319b6f500de",
+    "raw_rows": 37481,
+    "excluded": 120,
+    "invalid": 0,
+    "duplicates": 2,
+    "first_s": 1470122100,
+    "last_s": 1470122129
+  },
+  {
+    "graph_id": 509,
+    "raw_sha256": "1fec4949fd7ae7074075bf2a13eaba3304ea6d0cbfbc19d060cdefb2be3d9f8c",
+    "raw_rows": 40679,
+    "excluded": 192,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470123000,
+    "last_s": 1470123029
+  },
+  {
+    "graph_id": 510,
+    "raw_sha256": "d2930067bd0913f961c723f4bd7b966ea97ad8fe1f441518d8f6f1a44ca50bc2",
+    "raw_rows": 35722,
+    "excluded": 95,
+    "invalid": 0,
+    "duplicates": 1,
+    "first_s": 1470123900,
+    "last_s": 1470123929
+  },
+  {
+    "graph_id": 511,
+    "raw_sha256": "f3bc08eecf9c6ec8b0b8ef0f82ccf2e273585fc2b1ed52336b6fcc2d032f9a31",
+    "raw_rows": 40194,
+    "excluded": 114,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470124800,
+    "last_s": 1470124829
+  },
+  {
+    "graph_id": 512,
+    "raw_sha256": "f50047e3d8ea243dc8d39a87af241d32a95fe5f7108ce87de2de118ad54d33af",
+    "raw_rows": 38213,
+    "excluded": 109,
+    "invalid": 0,
+    "duplicates": 0,
+    "first_s": 1470125700,
+    "last_s": 1470125729
+  },
+  {
+    "graph_id": 513,
+    "raw_sha256": "a2f06cd99fece030f4197195a8c8fad1eda271e6b4a84be581787feee73995a9",
+    "raw_rows": 41896,
+    "excluded": 94,
+    "invalid": 0,
+    "duplicates": 16,
+    "first_s": 1470126600,
+    "last_s": 1470126629
+  },
+  {
+    "graph_id": 514,
+    "raw_sha256": "bab91931682f2409bfd12e2abdac182848553ee8dacbd878aecaa3e8a96b839c",
+    "raw_rows": 40505,
+    "excluded": 85,
+    "invalid": 0,
+    "duplicates": 5,
+    "first_s": 1470127500,
+    "last_s": 1470127529
+  },
+  {
+    "graph_id": 515,
+    "raw_sha256": "d709a34ddd71cd0c31ca0a82d854ca637573a8e08b5515ef4e9984f76e15727f",
+    "raw_rows": 50644,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470128400,
+    "last_s": 1470128429
+  },
+  {
+    "graph_id": 516,
+    "raw_sha256": "65ee11c9b9273a4307064daba81118626b49fa07ef8990bd5ffe1ebcc85ea28f",
+    "raw_rows": 46592,
+    "excluded": 82,
+    "invalid": 0,
+    "duplicates": 9,
+    "first_s": 1470129300,
+    "last_s": 1470129329
+  },
+  {
+    "graph_id": 517,
+    "raw_sha256": "51733cf87d1c4edf9fac1dc07ae1063e36bdf8cc009421cb3c949cd96d6a8263",
+    "raw_rows": 51855,
+    "excluded": 179,
+    "invalid": 0,
+    "duplicates": 14,
+    "first_s": 1470130200,
+    "last_s": 1470130229
+  },
+  {
+    "graph_id": 518,
+    "raw_sha256": "aec9a62f0df5040a0567cad5859a5c73d95c820cf20a3b80186b8064484f207e",
+    "raw_rows": 50446,
+    "excluded": 62,
+    "invalid": 0,
+    "duplicates": 45,
+    "first_s": 1470131100,
+    "last_s": 1470131129
+  },
+  {
+    "graph_id": 519,
+    "raw_sha256": "f4debc82b0366f9174d022b56eaff218b10529a3649d3b5922e63dbf5de5e3d2",
+    "raw_rows": 62788,
+    "excluded": 125,
+    "invalid": 0,
+    "duplicates": 125,
+    "first_s": 1470132000,
+    "last_s": 1470132029
+  },
+  {
+    "graph_id": 520,
+    "raw_sha256": "21686296ab093796274ed23b21d1616e31e7b2a8d8a4ec602ef26c584d86e64f",
+    "raw_rows": 48095,
+    "excluded": 159,
+    "invalid": 0,
+    "duplicates": 20,
+    "first_s": 1470132900,
+    "last_s": 1470132929
+  },
+  {
+    "graph_id": 521,
+    "raw_sha256": "709da08fc320db7990a22a870848d31e8adb2bf5b983b148735e179d694a3021",
+    "raw_rows": 57136,
+    "excluded": 71,
+    "invalid": 0,
+    "duplicates": 8,
+    "first_s": 1470133800,
+    "last_s": 1470133829
+  },
+  {
+    "graph_id": 522,
+    "raw_sha256": "08595d461fe9546ebed59dbd6ff72d27cf986d1aa812f01765f13c2425de9467",
+    "raw_rows": 54136,
+    "excluded": 67,
+    "invalid": 0,
+    "duplicates": 13,
+    "first_s": 1470134700,
+    "last_s": 1470134729
+  },
+  {
+    "graph_id": 523,
+    "raw_sha256": "50a4a07c7a4055e6da6faefb79f80c72e6405d68f5c6e734ecb1856bbc8315ef",
+    "raw_rows": 52136,
+    "excluded": 68,
+    "invalid": 0,
+    "duplicates": 22,
+    "first_s": 1470135600,
+    "last_s": 1470135629
+  },
+  {
+    "graph_id": 524,
+    "raw_sha256": "ae0ff351cd660b905f809e167f4c89f8309bade8b8323e8988492caa55882273",
+    "raw_rows": 52394,
+    "excluded": 94,
+    "invalid": 0,
+    "duplicates": 23,
+    "first_s": 1470136500,
+    "last_s": 1470136529
+  },
+  {
+    "graph_id": 525,
+    "raw_sha256": "5381846e12e1b011d02e54b4f3e4d19664440ead4576a5b2a35918de6a0b8570",
+    "raw_rows": 53231,
+    "excluded": 64,
+    "invalid": 0,
+    "duplicates": 4,
+    "first_s": 1470137400,
+    "last_s": 1470137429
+  },
+  {
+    "graph_id": 526,
+    "raw_sha256": "2f258ad7ed54ff038f4c7dde12a37e01377ef0a1d92656d5ef3d8034c44400a1",
+    "raw_rows": 49900,
+    "excluded": 121,
+    "invalid": 0,
+    "duplicates": 23,
+    "first_s": 1470138300,
+    "last_s": 1470138329
+  }
+]

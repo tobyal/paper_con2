@@ -1,0 +1,2 @@
+windows,observations,flows,raw_rows,max_flows,deadline_misses,windows_exceeding_30s,exceeding_pct,mean_budget_pct,p95_budget_pct,max_budget_pct,raw_rows_per_s,average_flows_per_graph,overall_flows_s,mean_ms,median_ms,p95_ms,max_ms,largest_graph_utc,largest_graph_mean_ms,largest_graph_max_ms
+239,717,9987507,10014250,178842,0,0,0.0,1.013558,1.359337,3.745704,137800.407845,41788.732218,137432.412607,304.067515,289.784924,407.801122,1123.711057,2016-08-01 14:15:00,1103.922557,1123.711057

@@ -1,0 +1,11 @@
+{
+  "scope": "untimed duplicate exact forward on each independently reconstructed raw graph",
+  "checkpoint_sha256": "48f4bf1e4f56d7d9a75ce76bcc73d0eba726a390842496c3b8820dd21e23d6b9",
+  "script_sha256": "19957c778ebd5eaf4229b107ee0c256b42fd6c18d930284689dea57970e6c7ed",
+  "windows": 239,
+  "flows": 9987507,
+  "max_abs_diff": 8.493661880493164e-07,
+  "mean_abs_diff": 2.6984605947146243e-10,
+  "above_1e_minus_5": 0,
+  "threshold_crossings": 0
+}
