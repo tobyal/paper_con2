@@ -1,0 +1,21 @@
+variant,condition,full_minus_ablation_pp,relative_to_original_pp,full_wins,ties,ablation_wins,unsw_nb15,cic_infiltration,ton_iot_crossday
+w/o Flow,Original,+1.5344,+0.0000,3,3,3,+0.0000,-0.2333,+4.8367
+w/o Flow,Seen Drift,+0.2119,-1.3226,2,1,6,-0.0067,-0.1811,+0.8233
+w/o Flow,Flow Statistic Drift,+0.2167,-1.3178,3,3,3,+0.0000,-0.0267,+0.6767
+w/o Flow,Graph Expansion,+0.6400,-0.8944,4,0,5,+5.3400,-0.0533,-3.3667
+w/o Flow,Combined Drift,-5.0422,-6.5767,2,0,7,-9.5233,-0.3767,-5.2267
+w/o Phys,Original,+0.8111,+0.0000,6,2,1,+0.0033,+0.0667,+2.3633
+w/o Phys,Seen Drift,+0.3293,-0.4819,5,0,4,-0.0022,-0.0022,+0.9922
+w/o Phys,Flow Statistic Drift,+0.0844,-0.7267,5,3,1,+0.0000,+0.0967,+0.1567
+w/o Phys,Graph Expansion,-0.1222,-0.9333,2,2,5,-0.0067,-5.3767,+5.0167
+w/o Phys,Combined Drift,-4.5756,-5.3867,2,0,7,-8.8967,-4.7300,-0.1000
+w/o Rel,Original,+11.4356,+0.0000,3,3,3,+0.0000,-0.4667,+34.7733
+w/o Rel,Seen Drift,+5.7089,-5.7267,4,2,3,+0.0200,-0.3967,+17.5033
+w/o Rel,Flow Statistic Drift,+4.8878,-6.5478,3,0,6,-0.0100,-0.3333,+15.0067
+w/o Rel,Graph Expansion,-4.1922,-15.6278,6,0,3,+0.0133,+2.4967,-15.0867
+w/o Rel,Combined Drift,-1.1633,-12.5989,6,0,3,+1.0300,+3.1733,-7.6933
+w/o Topo,Original,+7.0044,+0.0000,6,3,0,+0.0000,+5.1600,+15.8533
+w/o Topo,Seen Drift,+9.6315,+2.6270,8,1,0,+0.0056,+9.0111,+19.8778
+w/o Topo,Flow Statistic Drift,+9.6911,+2.6867,6,3,0,+0.0000,+7.6567,+21.4167
+w/o Topo,Graph Expansion,+5.1556,-1.8489,4,2,3,-0.0067,+17.8233,-2.3500
+w/o Topo,Combined Drift,+3.5811,-3.4233,6,0,3,-8.4367,+17.1467,+2.0333

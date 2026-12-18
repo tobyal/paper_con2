@@ -1,0 +1,42 @@
+{
+  "id": "wo_Phys_ton_iot_crossday_seed100",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.8168,
+      "mal_f1": 0.8601,
+      "acc": 0.827,
+      "roc_auc": 0.8637,
+      "pr_auc": 0.827
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.7892,
+      "mal_f1": 0.8439,
+      "acc": 0.8034,
+      "roc_auc": 0.8419,
+      "pr_auc": 0.7944
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8084,
+      "mal_f1": 0.8473,
+      "acc": 0.8163,
+      "roc_auc": 0.8567,
+      "pr_auc": 0.7974
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.8051,
+      "mal_f1": 0.8446,
+      "acc": 0.8131,
+      "roc_auc": 0.8605,
+      "pr_auc": 0.7997
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.7997,
+      "mal_f1": 0.85,
+      "acc": 0.8123,
+      "roc_auc": 0.8475,
+      "pr_auc": 0.8059
+    }
+  },
+  "differences": [],
+  "passed": true
+}

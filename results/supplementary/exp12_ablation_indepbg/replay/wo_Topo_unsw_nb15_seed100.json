@@ -1,0 +1,42 @@
+{
+  "id": "wo_Topo_unsw_nb15_seed100",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9999
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9995,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9995
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9995,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9994,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9994
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9992
+    }
+  },
+  "differences": [],
+  "passed": true
+}

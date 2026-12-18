@@ -1,0 +1,42 @@
+{
+  "id": "wo_Phys_cic_infiltration_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9724,
+      "mal_f1": 0.9701,
+      "acc": 0.9726,
+      "roc_auc": 0.9952,
+      "pr_auc": 0.9931
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9741,
+      "mal_f1": 0.9719,
+      "acc": 0.9742,
+      "roc_auc": 0.9946,
+      "pr_auc": 0.992
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9422,
+      "mal_f1": 0.9358,
+      "acc": 0.9429,
+      "roc_auc": 0.9885,
+      "pr_auc": 0.9869
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9425,
+      "mal_f1": 0.9365,
+      "acc": 0.9431,
+      "roc_auc": 0.9856,
+      "pr_auc": 0.9835
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9728,
+      "mal_f1": 0.9706,
+      "acc": 0.973,
+      "roc_auc": 0.995,
+      "pr_auc": 0.9927
+    }
+  },
+  "differences": [],
+  "passed": true
+}

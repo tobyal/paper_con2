@@ -1,0 +1,77 @@
+{
+  "id": "wo_Phys_cic_infiltration_seed100",
+  "dataset": "cic_infiltration",
+  "seed": 100,
+  "variant": "wo_Phys",
+  "active_experts": [
+    true,
+    false,
+    true,
+    true
+  ],
+  "checkpoint": "results/final_ablations/ckpts/wo_Phys_cic_infiltration_seed100.pt",
+  "sha256": "9f79578b60a17285f0ea0a1d3d474cbff17dbf29393d7abc4b6d2fe1839288d5",
+  "eval_seed": 2026,
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9747,
+      "mal_f1": 0.9726,
+      "acc": 0.9749,
+      "roc_auc": 0.9947,
+      "pr_auc": 0.9924
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9766,
+      "mal_f1": 0.9748,
+      "acc": 0.9767,
+      "roc_auc": 0.9941,
+      "pr_auc": 0.9916
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9463,
+      "mal_f1": 0.9405,
+      "acc": 0.9469,
+      "roc_auc": 0.9876,
+      "pr_auc": 0.9862
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9507,
+      "mal_f1": 0.9459,
+      "acc": 0.9512,
+      "roc_auc": 0.9855,
+      "pr_auc": 0.9835
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9754,
+      "mal_f1": 0.9735,
+      "acc": 0.9756,
+      "roc_auc": 0.9946,
+      "pr_auc": 0.9923
+    },
+    "P5_IndepBG": {
+      "macro_f1": 0.9295,
+      "mal_f1": 0.9204,
+      "acc": 0.9307,
+      "roc_auc": 0.9803,
+      "pr_auc": 0.9788
+    },
+    "P6_IndepBG": {
+      "macro_f1": 0.9479,
+      "mal_f1": 0.9456,
+      "acc": 0.948,
+      "roc_auc": 0.9826,
+      "pr_auc": 0.9796
+    }
+  },
+  "full_exp9_differences": [],
+  "passed": true
+}

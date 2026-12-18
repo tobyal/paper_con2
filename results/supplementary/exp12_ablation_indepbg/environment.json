@@ -1,0 +1,44 @@
+{
+  "git": "9abdc1eba3f3526e7446aa914aa135007b262dc2",
+  "python": "3.10.17",
+  "torch": "2.3.1+cu118",
+  "cuda": "11.8",
+  "numpy": "2.2.6",
+  "sklearn": "1.6.1",
+  "gpu": "NVIDIA RTX A6000",
+  "visible": "GPU-90abf0b0-aeca-7ad6-d660-84b5e92f163f",
+  "protocols": [
+    "P0_IID",
+    "P1_StatDrift",
+    "P2_ScaleDown",
+    "P3_JointDrift",
+    "P4_Unseen_MultScale",
+    "P5_IndepBG",
+    "P6_IndepBG"
+  ],
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "fuse_mode": "prob",
+  "precision": "FP32",
+  "training": false,
+  "recalibration": false,
+  "sha256": {
+    "scripts/supp_exp12_ablation_indepbg.py": "17800144ae8e56985cfee3df6f5844a8122e0462e34c908108ab2357a56c022c",
+    "scripts/exp9_common.py": "3ea2a1b5f607d144b969726e5e45d9a0683452073603d3f96ca5a9203dff15a6",
+    "scripts/run_invmoe_v3.py": "8a88e739f29d196d6185ed24ac7f07b484acce88da41182ff7e6b30fbfb3071d",
+    "scripts/run_ablations_6w.sh": "725ce5e475f8334174d55a255a503e2fa986f63b5b44e73d6c2c16e22e62e6a6",
+    "src/invmoe_v3.py": "4091f692e27f7d5a8139ecf5dd9bf3133b6e986df7397fb98d47e105eaf73616",
+    "src/invmoe.py": "201a0a9b3a8f30edb66e86f2734ead4ea156d4d54b9ed43785dda8f6832b9df5",
+    "src/eval_harness.py": "3db8b62c15de373e8d1a08e1d3ea79f68dee03f2ed7b7af44d708948e9085a53",
+    "src/supp_eval_utils.py": "82333348b981a3ea634ef465b065f6df23783df7b537df73152b7d0a6e805a9c",
+    "results/supplementary/exp9_complete_baselines/data_audit.json": "555f103675c5e209cd36445940ed9cfbe08882919804f23a67902dc86002204d",
+    "results/supplementary/exp9_complete_baselines/all_protocols.csv": "6cb80095e97999e0b953c182457ae7fd6415e0a79960e45477a575b58dfd4144"
+  }
+}

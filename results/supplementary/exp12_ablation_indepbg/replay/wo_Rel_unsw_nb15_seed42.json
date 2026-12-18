@@ -1,0 +1,42 @@
+{
+  "id": "wo_Rel_unsw_nb15_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9999,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 1.0,
+      "mal_f1": 1.0,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9998,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9978,
+      "mal_f1": 0.996,
+      "acc": 0.9993,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 1.0,
+      "mal_f1": 1.0,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    }
+  },
+  "differences": [],
+  "passed": true
+}

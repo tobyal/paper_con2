@@ -1,0 +1,77 @@
+{
+  "id": "wo_Topo_unsw_nb15_seed100",
+  "dataset": "unsw_nb15",
+  "seed": 100,
+  "variant": "wo_Topo",
+  "active_experts": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "checkpoint": "results/final_ablations/ckpts/wo_Topo_unsw_nb15_seed100.pt",
+  "sha256": "65256e5bcb52d72a00eb7107e15b36e03500b89b68ad9f98d8c18acaa0b37a99",
+  "eval_seed": 2026,
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9999
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9995,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9995
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9995,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9997,
+      "mal_f1": 0.9994,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9994
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9997,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9992
+    },
+    "P5_IndepBG": {
+      "macro_f1": 0.9996,
+      "mal_f1": 0.9992,
+      "acc": 0.9999,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9998
+    },
+    "P6_IndepBG": {
+      "macro_f1": 0.9509,
+      "mal_f1": 0.9098,
+      "acc": 0.9852,
+      "roc_auc": 0.9995,
+      "pr_auc": 0.9959
+    }
+  },
+  "full_exp9_differences": [],
+  "passed": true
+}

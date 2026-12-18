@@ -1,0 +1,42 @@
+{
+  "id": "wo_Flow_ton_iot_crossday_seed202",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.7446,
+      "mal_f1": 0.8203,
+      "acc": 0.767,
+      "roc_auc": 0.8622,
+      "pr_auc": 0.8265
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.7499,
+      "mal_f1": 0.8201,
+      "acc": 0.7696,
+      "roc_auc": 0.802,
+      "pr_auc": 0.7618
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8411,
+      "mal_f1": 0.8686,
+      "acc": 0.8458,
+      "roc_auc": 0.855,
+      "pr_auc": 0.8041
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.7501,
+      "mal_f1": 0.805,
+      "acc": 0.7621,
+      "roc_auc": 0.8088,
+      "pr_auc": 0.7577
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.7648,
+      "mal_f1": 0.8297,
+      "acc": 0.7827,
+      "roc_auc": 0.8137,
+      "pr_auc": 0.7748
+    }
+  },
+  "differences": [],
+  "passed": true
+}

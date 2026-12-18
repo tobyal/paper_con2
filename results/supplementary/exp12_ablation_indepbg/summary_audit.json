@@ -1,0 +1,156 @@
+{
+  "inventory": 45,
+  "loaded": 45,
+  "missing_unused": [
+    "SENSE_MoE_unsw_nb15_seed42",
+    "SENSE_MoE_cic_infiltration_seed42",
+    "SENSE_MoE_ton_iot_crossday_seed42"
+  ],
+  "eligible": 45,
+  "exclusions": [],
+  "matched_pairs": [
+    [
+      "unsw_nb15",
+      42
+    ],
+    [
+      "unsw_nb15",
+      100
+    ],
+    [
+      "unsw_nb15",
+      202
+    ],
+    [
+      "cic_infiltration",
+      42
+    ],
+    [
+      "cic_infiltration",
+      100
+    ],
+    [
+      "cic_infiltration",
+      202
+    ],
+    [
+      "ton_iot_crossday",
+      42
+    ],
+    [
+      "ton_iot_crossday",
+      100
+    ],
+    [
+      "ton_iot_crossday",
+      202
+    ]
+  ],
+  "raw_rows": 315,
+  "new_rows": 90,
+  "old_comparisons": {
+    "exact": 1125
+  },
+  "exp9_comparisons": {
+    "exact": 315
+  },
+  "graphs_checked": 581,
+  "full_scope": true,
+  "table_complete": true,
+  "metric_sha256": {
+    "environment.json": "06bbe8c7a8a12f4556e29865f59285af45d36194b3c18b0936f0b4a72d862ec1",
+    "graph_audit.json": "f9873bc57b243c97ddcc6fba4b5d356052c69ccd994cd04fd42c8a00152989ef",
+    "inventory.json": "409b513564a7dd8dfdaaef488d3e59a22a3f0dfce26839aaf3fc80b682d17919",
+    "raw/SENSE_MoE_cic_infiltration_seed100.json": "f5e5e150b590d696df57cc9050f7dbd852ebf416c88b6692f61662857d678e10",
+    "raw/SENSE_MoE_cic_infiltration_seed202.json": "54f2daf056d833d82bfc73edd5480adacd61f594aef96b37dad60b32f6f8e39c",
+    "raw/SENSE_MoE_cic_infiltration_seed42.json": "c63c82956c02becf2053db7c4ec92dc3d3957c6a15ee6f405da4402947237329",
+    "raw/SENSE_MoE_ton_iot_crossday_seed100.json": "d0ca43bce0015f07d425d817b76e4d4fa76d7731eb256c6e876b6c34683a9245",
+    "raw/SENSE_MoE_ton_iot_crossday_seed202.json": "6305878fa95eca616b0d64a2f14a7ec1f6cf881deccc8a403aad8ad25fb31f2a",
+    "raw/SENSE_MoE_ton_iot_crossday_seed42.json": "9e46e8818d2628381c1495fc4a8e251777be0814f88bb1a9f580f9628123a4ff",
+    "raw/SENSE_MoE_unsw_nb15_seed100.json": "fcd0e2d9a7d07596b83e9cfb40caed0066b6415ce60194a2444b9e5f85529da7",
+    "raw/SENSE_MoE_unsw_nb15_seed202.json": "1365854a4e2cd0b5297e9cf28552490b0beb6e3a71ae5c1031d01bf481ea2f78",
+    "raw/SENSE_MoE_unsw_nb15_seed42.json": "7ae214a4d98d2d420d820ac7be4608fdf719ff5d0c770d1ccfcc12fc0777bac5",
+    "raw/wo_Flow_cic_infiltration_seed100.json": "97148aeb83879d1c070262f403636b5af44b9d17217a1b7b0ee36338dc3d00d3",
+    "raw/wo_Flow_cic_infiltration_seed202.json": "58724ad6e718669785a0b77203d7daf712de4088a190f0682be1400e2c6df458",
+    "raw/wo_Flow_cic_infiltration_seed42.json": "c3bd3a64df11184eb871f8b1588b11e98a7a263de8ed8e99c3c006fd33d63cb2",
+    "raw/wo_Flow_ton_iot_crossday_seed100.json": "b95f45216da8bf365c3f910e9534040eeb58537e33471b6620cf57caccf0d698",
+    "raw/wo_Flow_ton_iot_crossday_seed202.json": "73c23819674e3125f1a8189e4f851a55583503239119b92997183c299f27de11",
+    "raw/wo_Flow_ton_iot_crossday_seed42.json": "e4ac16609e559e13937450981a3f0d9c1ac95d0be5e15c5c3a02b28a9624f0ef",
+    "raw/wo_Flow_unsw_nb15_seed100.json": "fb31583a2dcdcad70ec6ef91673ee746ad7d5f9255be5a9e259bed265ed52dbf",
+    "raw/wo_Flow_unsw_nb15_seed202.json": "d83ea4131ac8e640d7f17e6409b2716f49191b3facd0367041874a9ceae13a00",
+    "raw/wo_Flow_unsw_nb15_seed42.json": "6cd4836ea0ca23329145effe18f3fb0aaefc2bc2c77001167c79fb09e2334412",
+    "raw/wo_Phys_cic_infiltration_seed100.json": "9c82ffa690e8ac3ae61ecb82ebaa1981aaf99e2ada48eaccd1140616fd9557c0",
+    "raw/wo_Phys_cic_infiltration_seed202.json": "4ee08eac7bac344de86ae3dac1ca509ad3cc2e5f5a8d74869220327f7da7127d",
+    "raw/wo_Phys_cic_infiltration_seed42.json": "e4775fd293aff63c39ba582bbffaae9d7a95c5f57da2b080f8359d091c672c7a",
+    "raw/wo_Phys_ton_iot_crossday_seed100.json": "2ab35495ce4d95975271f3d424612a27f78310007ec8ac94883804147f00a414",
+    "raw/wo_Phys_ton_iot_crossday_seed202.json": "e32e0d0d9dde0ee40908b64f665e3239e8c0ea9b47d2600ddd1cf273a6695e70",
+    "raw/wo_Phys_ton_iot_crossday_seed42.json": "72eebc41a1dba08251951025d4c324e39519e60fc46c7848a7ee40bc58c166e5",
+    "raw/wo_Phys_unsw_nb15_seed100.json": "322b2895a6b80ec349060cf217813f9c715346a029168cb734ed5312736871b4",
+    "raw/wo_Phys_unsw_nb15_seed202.json": "338f160b6a96e327967da25d38b82408b571e7ff10c66a82f6bef6074ddeca8f",
+    "raw/wo_Phys_unsw_nb15_seed42.json": "fc74e0480c63536bdb602113e5d3effb366551fe49e75d946dab8ef029a1feee",
+    "raw/wo_Rel_cic_infiltration_seed100.json": "5054648f2825011c73967583b5b347d551d24218a5ce042cebca9f10e7c8f86b",
+    "raw/wo_Rel_cic_infiltration_seed202.json": "6a46a0783c003001c08be55687dac2cbcedc8fe266bee04b3666efa9031148cd",
+    "raw/wo_Rel_cic_infiltration_seed42.json": "e086b688f5b1daad70314662043cd7232949fcc67ae068f34f363e016e1504ac",
+    "raw/wo_Rel_ton_iot_crossday_seed100.json": "aca81c78d669863b1b52bd0e395e5ea4169e193edbcff8638edd5d9136db8e9f",
+    "raw/wo_Rel_ton_iot_crossday_seed202.json": "09ba5355e4a4cd5f129a807aa25bbe70c76b1c9e6ec217341b772eb288802c74",
+    "raw/wo_Rel_ton_iot_crossday_seed42.json": "33f362d3075bcfcdf97245fba9f2de17f2b85a11ed89834955a2104ef9d50fa6",
+    "raw/wo_Rel_unsw_nb15_seed100.json": "824bdc574d0078e4f1bfe40cc0b713108e65d4c3b04df599563c91400964dcc6",
+    "raw/wo_Rel_unsw_nb15_seed202.json": "1c1c6cb47e3073f027a9ae9196f754dc35f250b2a4eef9098f7473cdf1e27d7b",
+    "raw/wo_Rel_unsw_nb15_seed42.json": "7e367e7f7ccb4e54dc31644a742d147d504cd62170c05aeb422ca2c64890c6ea",
+    "raw/wo_Topo_cic_infiltration_seed100.json": "0b2f8a67907bfdae7fc30c6bafe3cf971c8a0cdfcc6237bc777055b867766cb0",
+    "raw/wo_Topo_cic_infiltration_seed202.json": "e9b1da6352374f4d2e09ab56b24205a5cc4362b4a3b02a9e08a9d90104708de1",
+    "raw/wo_Topo_cic_infiltration_seed42.json": "2880a04c598b6d207e4e6ea961429a987ef1cca5c9e9390a45c9bc793af69fa1",
+    "raw/wo_Topo_ton_iot_crossday_seed100.json": "fcabc7fe08af9db8aec2c15919060324218e25673291031d859613a54213dcf0",
+    "raw/wo_Topo_ton_iot_crossday_seed202.json": "aefd7ba269432d1e2413545ad6e5c08b1549e5d32113dd938add2a8968dcf4bc",
+    "raw/wo_Topo_ton_iot_crossday_seed42.json": "25c9247e1d4bcdc54691a08bffc47fba20d95d0cc235305a9b8d27c1e2bf76b3",
+    "raw/wo_Topo_unsw_nb15_seed100.json": "7a1a94e36b2f9376ad1e8355e37df8e5adb79ec3c7fdfb090d70469c0c5a4a4e",
+    "raw/wo_Topo_unsw_nb15_seed202.json": "445488e754d112d9e7ec27ab2371ba6eb8266e2ff4332e8724e4e7e30d072ea0",
+    "raw/wo_Topo_unsw_nb15_seed42.json": "4f7d4fc8bbc4e37e95cc70702021c656ce0436c28ac2e6ba2097481094b12f82",
+    "replay/SENSE_MoE_cic_infiltration_seed100.json": "2f15acaf2e2ba6d8fdafa3b0eaabfce27bfb68660f7f6b2c6900a9937e5191bb",
+    "replay/SENSE_MoE_cic_infiltration_seed202.json": "fd7107acae65ce45a683f49e4dc8b851bb0589758050439d78539c110dc6c7b4",
+    "replay/SENSE_MoE_cic_infiltration_seed42.json": "6483826cf06f11d86a49b9457dab40215348fa56efa5da5b7796a3163c304ee8",
+    "replay/SENSE_MoE_ton_iot_crossday_seed100.json": "4ddf4542222d86004a61fba6ac2e6eca2503ecc29825ab5c2aab13658478a7bf",
+    "replay/SENSE_MoE_ton_iot_crossday_seed202.json": "2d38b6ed483a1b9330e34e5239a060617ddb00ed51d038811db6b9874fd3b162",
+    "replay/SENSE_MoE_ton_iot_crossday_seed42.json": "40dfd8a1fa551f12c98b41cf9991b6c9fdeb7ff7799cc6cf50245069e49e8ad8",
+    "replay/SENSE_MoE_unsw_nb15_seed100.json": "0ee83e38fb0f8e649837a7bf51d9f96e29f1900a0a38fbff9047f8fd841060e9",
+    "replay/SENSE_MoE_unsw_nb15_seed202.json": "5517984303b1c22f519597fc6e0e12c23c145cb364529d8906cac04dc7762d65",
+    "replay/SENSE_MoE_unsw_nb15_seed42.json": "3216f319ab4a0ca49067213e5fce08c1fc70f100cbd2cd642a53af243c15e9b7",
+    "replay/wo_Flow_cic_infiltration_seed100.json": "fa2f65f723132c84223e4eb41409e2c1488d8a9f975e23430aa415119f276273",
+    "replay/wo_Flow_cic_infiltration_seed202.json": "ebaa0dc1db5e505f952ec03d24c6cffcd67400f4e7ad38be132414e327131364",
+    "replay/wo_Flow_cic_infiltration_seed42.json": "cc0d20ddf515f034442b0e3eba7dd2a14d3b1eaf97fc1127db933bccf866c87c",
+    "replay/wo_Flow_ton_iot_crossday_seed100.json": "4e5e28a3de042ad8f9167fa1e49e4ed5ccdc5d88c8d293d3476afcc270b2f615",
+    "replay/wo_Flow_ton_iot_crossday_seed202.json": "3c78a511da132d666235ae8fc9393b6467018f5f5375e63da1c99b3ad5d7edbb",
+    "replay/wo_Flow_ton_iot_crossday_seed42.json": "c92bc0bb6686ba1740a35d5474139aa2646ecf582d9611d8eeeeb7edb136401c",
+    "replay/wo_Flow_unsw_nb15_seed100.json": "c024e5c431f718c6d0a82eda7947f1eb7538176761a89059f4a978287e091a34",
+    "replay/wo_Flow_unsw_nb15_seed202.json": "52672ea468885b19d072d56377615c7bcbc029b741b2b61db52bc1de108512cc",
+    "replay/wo_Flow_unsw_nb15_seed42.json": "3e88efd023ab15bb8632e3f1ca7c187abe1e9ef2cbe4ef9a40b6fba15f1103f0",
+    "replay/wo_Phys_cic_infiltration_seed100.json": "523c1501a9f6cee646810400b79d2478168d199f8d052a6eaa24dbe705b5b29b",
+    "replay/wo_Phys_cic_infiltration_seed202.json": "5590058e1be8c357b796f28dd69bf836ce38a31e0352d21291698a5b034f1080",
+    "replay/wo_Phys_cic_infiltration_seed42.json": "1e0a06e2b5dafececcfb8e668f62ebc2a7ca4241fef95c1f8d808a60c10c314e",
+    "replay/wo_Phys_ton_iot_crossday_seed100.json": "0919e9a5504febee6a52553c8f9ae5f941d15b60dc1746beee1a6cbcbdaeca9b",
+    "replay/wo_Phys_ton_iot_crossday_seed202.json": "c720c7a4550f186c8adfe9b5573a302c3adde88937bbf9a4e2e3b615116c3790",
+    "replay/wo_Phys_ton_iot_crossday_seed42.json": "b95a165122f3ae6b1214195031e853b03f5c5bf3380ad984f77564ca5dbc00b2",
+    "replay/wo_Phys_unsw_nb15_seed100.json": "5468af4e47891db1ffcdd305f217f868f6c27c4013f91b83c51da460dd9dd80d",
+    "replay/wo_Phys_unsw_nb15_seed202.json": "f2c9d21253fef037f2989bd1dc360e4c41f5c1ab5be081aeafa0c37b89b0ff97",
+    "replay/wo_Phys_unsw_nb15_seed42.json": "ee68022fc2dd588e4b956414956fa10db8f7b32d7b4ebe85bdd4b53e44cf6bbb",
+    "replay/wo_Rel_cic_infiltration_seed100.json": "e80dc492e611661bb263d6ffed045eb30344d16e0e80571b9c0b46daa3e4e240",
+    "replay/wo_Rel_cic_infiltration_seed202.json": "ba82f45061f9e73473371c9376e3c17f100fb09c425fdb919298044a20a1fba9",
+    "replay/wo_Rel_cic_infiltration_seed42.json": "9808af954385c4acb3dc2ab97d64e60e2ab441d8d80d51d2c7e54e60e0bde034",
+    "replay/wo_Rel_ton_iot_crossday_seed100.json": "afdc6540bf3a4e849807ceae40f6299593a18c475db652c302eaabdabbdd356a",
+    "replay/wo_Rel_ton_iot_crossday_seed202.json": "62d71c05ad18c0ee123f0c2c191d8f2962f1d37fa89455639f1b64216463af3c",
+    "replay/wo_Rel_ton_iot_crossday_seed42.json": "6fc01e7f86be40552aaa013f507bae8f0a38761a68a284f70e4e72981a49f61b",
+    "replay/wo_Rel_unsw_nb15_seed100.json": "2186bef60a6cee34c5e289c5f288667833a2845cf77e89d6b77a0a6758c7e70e",
+    "replay/wo_Rel_unsw_nb15_seed202.json": "432a4f1fce6dfee73c8f680c454498cc3789a35e19998edef19ee3a718400242",
+    "replay/wo_Rel_unsw_nb15_seed42.json": "787659306a33f49b2afed1151717e98365b5acd7447cd8ff35dc2b60265f7537",
+    "replay/wo_Topo_cic_infiltration_seed100.json": "1ce7def53e106e881bf25d278a37c244786d92c4b8138b1bbb1ec3facbe21409",
+    "replay/wo_Topo_cic_infiltration_seed202.json": "a6d02f32b7b5ac87836a9c4d0392de9300ce8c307efa8effa44e2aa4e993b82b",
+    "replay/wo_Topo_cic_infiltration_seed42.json": "8d45dee523e44c86792bf23d81364629252838637aa71115ffb9f2e4f79cf92f",
+    "replay/wo_Topo_ton_iot_crossday_seed100.json": "374a64c7234358a0b4ab42af9d845a7f68c7598ca37394148a8887208833bea5",
+    "replay/wo_Topo_ton_iot_crossday_seed202.json": "80256fbe696c4d3c5a43dd8fd555cbededeaddc1b5bab7629ce2331c2e0aeb51",
+    "replay/wo_Topo_ton_iot_crossday_seed42.json": "24db94d8bb4ccce840ba8b46c1394831365ed2a7246c07dff220a8da5005ba43",
+    "replay/wo_Topo_unsw_nb15_seed100.json": "3294d796e74c21f6f1ea2f4a804cb434df13de2dcd81d1b1afff30440ba060e6",
+    "replay/wo_Topo_unsw_nb15_seed202.json": "408b90f546bb1d36ea9a467657fd35d474b42ae4dc34c825960964dfa245df93",
+    "replay/wo_Topo_unsw_nb15_seed42.json": "ec7c60d9a4e5838079a6a1998eda6aef0ddadb454c4e5c79cad429ba3b18fe4c",
+    "replay_gate.json": "ca464d7d52c10100904c23dcd5f24b6f8780795ac8498353d2580e571454887a"
+  }
+}

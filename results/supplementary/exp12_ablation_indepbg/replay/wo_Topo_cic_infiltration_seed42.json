@@ -1,0 +1,42 @@
+{
+  "id": "wo_Topo_cic_infiltration_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9209,
+      "mal_f1": 0.9118,
+      "acc": 0.9219,
+      "roc_auc": 0.9812,
+      "pr_auc": 0.9775
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.8497,
+      "mal_f1": 0.829,
+      "acc": 0.8526,
+      "roc_auc": 0.9443,
+      "pr_auc": 0.9315
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8878,
+      "mal_f1": 0.8735,
+      "acc": 0.8897,
+      "roc_auc": 0.9638,
+      "pr_auc": 0.9582
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.8347,
+      "mal_f1": 0.8101,
+      "acc": 0.8384,
+      "roc_auc": 0.9389,
+      "pr_auc": 0.9252
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.8927,
+      "mal_f1": 0.8794,
+      "acc": 0.8943,
+      "roc_auc": 0.9692,
+      "pr_auc": 0.9616
+    }
+  },
+  "differences": [],
+  "passed": true
+}

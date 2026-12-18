@@ -1,0 +1,42 @@
+{
+  "id": "wo_Rel_cic_infiltration_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9787,
+      "mal_f1": 0.9771,
+      "acc": 0.9788,
+      "roc_auc": 0.9951,
+      "pr_auc": 0.9925
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9791,
+      "mal_f1": 0.9776,
+      "acc": 0.9792,
+      "roc_auc": 0.9944,
+      "pr_auc": 0.991
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9499,
+      "mal_f1": 0.945,
+      "acc": 0.9504,
+      "roc_auc": 0.9877,
+      "pr_auc": 0.9859
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9505,
+      "mal_f1": 0.946,
+      "acc": 0.9509,
+      "roc_auc": 0.9852,
+      "pr_auc": 0.9811
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9791,
+      "mal_f1": 0.9776,
+      "acc": 0.9792,
+      "roc_auc": 0.9943,
+      "pr_auc": 0.9909
+    }
+  },
+  "differences": [],
+  "passed": true
+}

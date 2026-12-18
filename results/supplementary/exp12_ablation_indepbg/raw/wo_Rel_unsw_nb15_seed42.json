@@ -1,0 +1,77 @@
+{
+  "id": "wo_Rel_unsw_nb15_seed42",
+  "dataset": "unsw_nb15",
+  "seed": 42,
+  "variant": "wo_Rel",
+  "active_experts": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "checkpoint": "results/final_ablations/ckpts/wo_Rel_unsw_nb15_seed42.pt",
+  "sha256": "a3f46eb9c6b23b50b895fb712209820c44a49bf7b9364f186d20b44d37e71fe6",
+  "eval_seed": 2026,
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9999,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P1_StatDrift": {
+      "macro_f1": 1.0,
+      "mal_f1": 1.0,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9999,
+      "mal_f1": 0.9998,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9978,
+      "mal_f1": 0.996,
+      "acc": 0.9993,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 1.0,
+      "mal_f1": 1.0,
+      "acc": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "P5_IndepBG": {
+      "macro_f1": 0.9992,
+      "mal_f1": 0.9986,
+      "acc": 0.9998,
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9995
+    },
+    "P6_IndepBG": {
+      "macro_f1": 0.7379,
+      "mal_f1": 0.5414,
+      "acc": 0.8851,
+      "roc_auc": 0.9209,
+      "pr_auc": 0.7229
+    }
+  },
+  "full_exp9_differences": [],
+  "passed": true
+}

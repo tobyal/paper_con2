@@ -1,0 +1,42 @@
+{
+  "id": "wo_Topo_ton_iot_crossday_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.6075,
+      "mal_f1": 0.5481,
+      "acc": 0.6165,
+      "roc_auc": 0.8179,
+      "pr_auc": 0.7659
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.5349,
+      "mal_f1": 0.4707,
+      "acc": 0.5437,
+      "roc_auc": 0.6741,
+      "pr_auc": 0.6575
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.6184,
+      "mal_f1": 0.5514,
+      "acc": 0.6301,
+      "roc_auc": 0.8222,
+      "pr_auc": 0.756
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.5428,
+      "mal_f1": 0.4681,
+      "acc": 0.5549,
+      "roc_auc": 0.6781,
+      "pr_auc": 0.6522
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.5526,
+      "mal_f1": 0.4978,
+      "acc": 0.5593,
+      "roc_auc": 0.703,
+      "pr_auc": 0.6863
+    }
+  },
+  "differences": [],
+  "passed": true
+}

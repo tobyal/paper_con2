@@ -1,0 +1,42 @@
+{
+  "id": "SENSE_MoE_ton_iot_crossday_seed202",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.8141,
+      "mal_f1": 0.8584,
+      "acc": 0.8247,
+      "roc_auc": 0.8447,
+      "pr_auc": 0.8093
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.801,
+      "mal_f1": 0.8493,
+      "acc": 0.8127,
+      "roc_auc": 0.8203,
+      "pr_auc": 0.781
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8417,
+      "mal_f1": 0.869,
+      "acc": 0.8464,
+      "roc_auc": 0.8405,
+      "pr_auc": 0.7809
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.7962,
+      "mal_f1": 0.8301,
+      "acc": 0.8018,
+      "roc_auc": 0.8314,
+      "pr_auc": 0.7767
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.8101,
+      "mal_f1": 0.8556,
+      "acc": 0.821,
+      "roc_auc": 0.8261,
+      "pr_auc": 0.7885
+    }
+  },
+  "differences": [],
+  "passed": true
+}

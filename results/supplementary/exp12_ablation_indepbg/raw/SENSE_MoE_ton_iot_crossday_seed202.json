@@ -1,0 +1,77 @@
+{
+  "id": "SENSE_MoE_ton_iot_crossday_seed202",
+  "dataset": "ton_iot_crossday",
+  "seed": 202,
+  "variant": "SENSE_MoE",
+  "active_experts": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "checkpoint": "results/final_main/ckpts/SENSE_MoE_ton_iot_crossday_seed202.pt",
+  "sha256": "d89d8f622d61b85cb42dbcf62d65ce3a9768944cb0d5885b5e2abf9087db20b9",
+  "eval_seed": 2026,
+  "rng": {
+    "P0_IID": 2026,
+    "P1_StatDrift": 2126,
+    "P2_ScaleDown": 2226,
+    "P3_JointDrift": 2326,
+    "P4_Unseen_MultScale": 2426,
+    "P5_IndepBG": 2526,
+    "P6_IndepBG": 2626
+  },
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.8141,
+      "mal_f1": 0.8584,
+      "acc": 0.8247,
+      "roc_auc": 0.8447,
+      "pr_auc": 0.8093
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.801,
+      "mal_f1": 0.8493,
+      "acc": 0.8127,
+      "roc_auc": 0.8203,
+      "pr_auc": 0.781
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.8417,
+      "mal_f1": 0.869,
+      "acc": 0.8464,
+      "roc_auc": 0.8405,
+      "pr_auc": 0.7809
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.7962,
+      "mal_f1": 0.8301,
+      "acc": 0.8018,
+      "roc_auc": 0.8314,
+      "pr_auc": 0.7767
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.8101,
+      "mal_f1": 0.8556,
+      "acc": 0.821,
+      "roc_auc": 0.8261,
+      "pr_auc": 0.7885
+    },
+    "P5_IndepBG": {
+      "macro_f1": 0.3334,
+      "mal_f1": 0.5239,
+      "acc": 0.3878,
+      "roc_auc": 0.5018,
+      "pr_auc": 0.6233
+    },
+    "P6_IndepBG": {
+      "macro_f1": 0.4602,
+      "mal_f1": 0.5808,
+      "acc": 0.4871,
+      "roc_auc": 0.5241,
+      "pr_auc": 0.5969
+    }
+  },
+  "full_exp9_differences": [],
+  "passed": true
+}

@@ -1,0 +1,42 @@
+{
+  "id": "wo_Flow_cic_infiltration_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9741,
+      "mal_f1": 0.9721,
+      "acc": 0.9743,
+      "roc_auc": 0.9952,
+      "pr_auc": 0.9931
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9739,
+      "mal_f1": 0.9718,
+      "acc": 0.9741,
+      "roc_auc": 0.9946,
+      "pr_auc": 0.992
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9472,
+      "mal_f1": 0.9421,
+      "acc": 0.9477,
+      "roc_auc": 0.9883,
+      "pr_auc": 0.9867
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9428,
+      "mal_f1": 0.9371,
+      "acc": 0.9434,
+      "roc_auc": 0.9851,
+      "pr_auc": 0.983
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.9729,
+      "mal_f1": 0.9707,
+      "acc": 0.9731,
+      "roc_auc": 0.9949,
+      "pr_auc": 0.9926
+    }
+  },
+  "differences": [],
+  "passed": true
+}

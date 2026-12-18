@@ -1,0 +1,42 @@
+{
+  "id": "SENSE_MoE_cic_infiltration_seed42",
+  "metrics": {
+    "P0_IID": {
+      "macro_f1": 0.9728,
+      "mal_f1": 0.9706,
+      "acc": 0.973,
+      "roc_auc": 0.9949,
+      "pr_auc": 0.9928
+    },
+    "P1_StatDrift": {
+      "macro_f1": 0.9737,
+      "mal_f1": 0.9716,
+      "acc": 0.9739,
+      "roc_auc": 0.9944,
+      "pr_auc": 0.9916
+    },
+    "P2_ScaleDown": {
+      "macro_f1": 0.9438,
+      "mal_f1": 0.9381,
+      "acc": 0.9443,
+      "roc_auc": 0.9876,
+      "pr_auc": 0.9859
+    },
+    "P3_JointDrift": {
+      "macro_f1": 0.9416,
+      "mal_f1": 0.9356,
+      "acc": 0.9422,
+      "roc_auc": 0.9851,
+      "pr_auc": 0.9828
+    },
+    "P4_Unseen_MultScale": {
+      "macro_f1": 0.973,
+      "mal_f1": 0.9707,
+      "acc": 0.9731,
+      "roc_auc": 0.9948,
+      "pr_auc": 0.9924
+    }
+  },
+  "differences": [],
+  "passed": true
+}

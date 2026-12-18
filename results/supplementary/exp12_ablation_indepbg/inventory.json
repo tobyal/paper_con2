@@ -1,0 +1,4428 @@
+{
+  "variants": [
+    "wo_Flow",
+    "wo_Phys",
+    "wo_Rel",
+    "wo_Topo",
+    "SENSE_MoE"
+  ],
+  "order": [
+    "Flow",
+    "Phys",
+    "Rel",
+    "Topo"
+  ],
+  "search_roots": [
+    ".",
+    "../paper_con2_fig"
+  ],
+  "directories": {
+    "results/sense_v3_1_logit/ckpts": 2,
+    "results/final_main/ckpts": 15,
+    "results/invmoe_v3_1/ckpts": 3,
+    "results/invmoe_v3/ckpts": 3,
+    "results/final_ablations/ckpts": 81,
+    "results/sense_final_cand/ckpts": 3,
+    "results/sense_v3_2/ckpts": 5,
+    "results/invmoe_v2/ckpts": 3,
+    "results/invmoe_v1/ckpts": 3,
+    "../paper_con2_fig/results/supplementary/exp9_complete_baselines/ckpts": 18
+  },
+  "entries": [
+    {
+      "id": "wo_Flow_unsw_nb15_seed42",
+      "variant": "wo_Flow",
+      "dataset": "unsw_nb15",
+      "seed": 42,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_unsw_nb15_seed42.pt",
+      "archive": "results/final_ablations/wo_Flow_unsw_nb15_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841542,
+      "sha256": "ee0264c2ba15bab6e17a998c7313077ce9111c3dbfa9b63706c20d257ccd09d1",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "2accf226d4d66370187aa16693199dd1aad1358be97d9c0801ad1da6afc6a869",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9996,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        1.030881643295288,
+        1.0636966228485107,
+        0.5
+      ],
+      "prior": [
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_f1s": [
+        0.26942160725593567,
+        0.9998189806938171,
+        0.9998491406440735,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.4029637575149536,
+        "tau_g": 0.4405699372291565,
+        "raw_eta_e": -1.3728033304214478,
+        "tau_e": 2.381791114807129,
+        "raw_alpha_c": 1.0137097835540771
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_unsw_nb15_seed100",
+      "variant": "wo_Flow",
+      "dataset": "unsw_nb15",
+      "seed": 100,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_unsw_nb15_seed100.pt",
+      "archive": "results/final_ablations/wo_Flow_unsw_nb15_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "1069a64bdd60f20c36986896a865edcb132680503f8523b83b366c9873d7ea0a",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "4a325affccfe96cd652ba2b629f5874e885976c612d42fa8070ab5880eef0639",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.917061984539032,
+        0.9648492932319641,
+        1.0287420749664307,
+        0.5
+      ],
+      "prior": [
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_f1s": [
+        0.4965634047985077,
+        0.9997283816337585,
+        0.9998793005943298,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_unsw_nb15_seed202",
+      "variant": "wo_Flow",
+      "dataset": "unsw_nb15",
+      "seed": 202,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_unsw_nb15_seed202.pt",
+      "archive": "results/final_ablations/wo_Flow_unsw_nb15_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "9a998c0c668d40a19d46177f74cf79abdeb06ab4bc9539ba8e6263f9f3eb5491",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "b2f57ecd6cc6a715726b2a84b9234b816acb940fb87eabd32bda78bd389b1950",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        0.9889641404151917,
+        1.0134341716766357,
+        0.9103935956954956
+      ],
+      "prior": [
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "val_f1s": [
+        0.2802402079105377,
+        0.9994871616363525,
+        0.9998793005943298,
+        0.9999698400497437
+      ],
+      "router": {
+        "raw_lambda_g": 1.8683314323425293,
+        "tau_g": 0.04119635000824928,
+        "raw_eta_e": -0.9233218431472778,
+        "tau_e": 1.3921022415161133,
+        "raw_alpha_c": 1.2155812978744507
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_cic_infiltration_seed42",
+      "variant": "wo_Flow",
+      "dataset": "cic_infiltration",
+      "seed": 42,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_cic_infiltration_seed42.pt",
+      "archive": "results/final_ablations/wo_Flow_cic_infiltration_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "35de62f0483b6de5fb434a33551fdc65e7670ed801306177eee448495b479b39",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "423af86748d79e226b75479132ee4216aac33516ce7c13dd2c53580b47c07622",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9741,
+          "acc": 0.9743,
+          "mal_f1": 0.9721,
+          "roc_auc": 0.9952,
+          "pr_auc": 0.9931
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9739,
+          "acc": 0.9741,
+          "mal_f1": 0.9718,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.992
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9472,
+          "acc": 0.9477,
+          "mal_f1": 0.9421,
+          "roc_auc": 0.9883,
+          "pr_auc": 0.9867
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9428,
+          "acc": 0.9434,
+          "mal_f1": 0.9371,
+          "roc_auc": 0.9851,
+          "pr_auc": 0.983
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9729,
+          "acc": 0.9731,
+          "mal_f1": 0.9707,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9926
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        1.5367847681045532,
+        1.1318819522857666,
+        1.1857620477676392
+      ],
+      "prior": [
+        -1.567015528678894,
+        -0.1980811059474945,
+        -0.11810271441936493,
+        0.31618380546569824
+      ],
+      "val_f1s": [
+        0.31458812952041626,
+        0.908309280872345,
+        0.9262241721153259,
+        0.9681186676025391
+      ],
+      "router": {
+        "raw_lambda_g": -0.5416306257247925,
+        "tau_g": 1.8405898809432983,
+        "raw_eta_e": 1.6242542266845703,
+        "tau_e": 0.520178496837616,
+        "raw_alpha_c": 3.8729658126831055
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_cic_infiltration_seed100",
+      "variant": "wo_Flow",
+      "dataset": "cic_infiltration",
+      "seed": 100,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_cic_infiltration_seed100.pt",
+      "archive": "results/final_ablations/wo_Flow_cic_infiltration_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "41aa8d26281a11923f0d4b0676010c04f78a0b36cdb04941731ac21276911859",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "f5d05498d4f5b0201665623407c2c8cdc6ed336a7486401f178a4bd4dd380a77",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9789,
+          "acc": 0.979,
+          "mal_f1": 0.9773,
+          "roc_auc": 0.9953,
+          "pr_auc": 0.9932
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.978,
+          "acc": 0.9781,
+          "mal_f1": 0.9763,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9921
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9537,
+          "acc": 0.9541,
+          "mal_f1": 0.9496,
+          "roc_auc": 0.9884,
+          "pr_auc": 0.9869
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9518,
+          "acc": 0.9522,
+          "mal_f1": 0.9474,
+          "roc_auc": 0.9861,
+          "pr_auc": 0.9839
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9783,
+          "acc": 0.9784,
+          "mal_f1": 0.9767,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9924
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        1.241726040840149,
+        1.1397926807403564,
+        1.152912974357605
+      ],
+      "prior": [
+        -1.5457922220230103,
+        -0.17984455823898315,
+        -0.15446960926055908,
+        0.33431416749954224
+      ],
+      "val_f1s": [
+        0.6079064607620239,
+        0.9144591093063354,
+        0.9162652492523193,
+        0.9685754776000977
+      ],
+      "router": {
+        "raw_lambda_g": -0.2785830795764923,
+        "tau_g": 1.9199293851852417,
+        "raw_eta_e": 1.6379681825637817,
+        "tau_e": 0.13450172543525696,
+        "raw_alpha_c": 3.2256321907043457
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_cic_infiltration_seed202",
+      "variant": "wo_Flow",
+      "dataset": "cic_infiltration",
+      "seed": 202,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_cic_infiltration_seed202.pt",
+      "archive": "results/final_ablations/wo_Flow_cic_infiltration_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "6eb12619209383e22deb73f73027f3e021b9e43c4918a0eb4dd70ddedec6c2ed",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "22caabff19d060b568104d4815b8446c0080bca4fd2ad346b0917180f97cf34a",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9783,
+          "acc": 0.9784,
+          "mal_f1": 0.9766,
+          "roc_auc": 0.9952,
+          "pr_auc": 0.993
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9783,
+          "acc": 0.9784,
+          "mal_f1": 0.9767,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9922
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9522,
+          "acc": 0.9526,
+          "mal_f1": 0.9478,
+          "roc_auc": 0.9885,
+          "pr_auc": 0.9868
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9508,
+          "acc": 0.9513,
+          "mal_f1": 0.9462,
+          "roc_auc": 0.9859,
+          "pr_auc": 0.984
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9776,
+          "acc": 0.9778,
+          "mal_f1": 0.9759,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9922
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        1.519126057624817,
+        1.2236623764038086,
+        1.055823564529419
+      ],
+      "prior": [
+        -1.565767765045166,
+        -0.15017978847026825,
+        -0.18835259974002838,
+        0.33853238821029663
+      ],
+      "val_f1s": [
+        0.5585947036743164,
+        0.9221646785736084,
+        0.9107136726379395,
+        0.9696603417396545
+      ],
+      "router": {
+        "raw_lambda_g": -0.3193962574005127,
+        "tau_g": 1.8615515232086182,
+        "raw_eta_e": 1.6787108182907104,
+        "tau_e": 0.4626521170139313,
+        "raw_alpha_c": 3.934629201889038
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_ton_iot_crossday_seed42",
+      "variant": "wo_Flow",
+      "dataset": "ton_iot_crossday",
+      "seed": 42,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_ton_iot_crossday_seed42.pt",
+      "archive": "results/final_ablations/wo_Flow_ton_iot_crossday_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "0a2c6f46003c24f84db45007779807d67f5968d76f5a587f97b1d2bfb994b2c1",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "e9b81b1c682c2572c6dab8f26e32266242f100aa4aa0ada939707e8fe294042a",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8191,
+          "acc": 0.829,
+          "mal_f1": 0.8614,
+          "roc_auc": 0.8622,
+          "pr_auc": 0.8132
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.856,
+          "acc": 0.8618,
+          "mal_f1": 0.885,
+          "roc_auc": 0.8539,
+          "pr_auc": 0.7969
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8225,
+          "acc": 0.8286,
+          "mal_f1": 0.8552,
+          "roc_auc": 0.8477,
+          "pr_auc": 0.7856
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8644,
+          "acc": 0.8666,
+          "mal_f1": 0.8817,
+          "roc_auc": 0.8718,
+          "pr_auc": 0.8026
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8603,
+          "acc": 0.8658,
+          "mal_f1": 0.8879,
+          "roc_auc": 0.8561,
+          "pr_auc": 0.8063
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        5.0,
+        2.5977783203125,
+        2.59759783744812
+      ],
+      "prior": [
+        -0.8725847601890564,
+        -0.4180052876472473,
+        -0.021799728274345398,
+        0.4398050010204315
+      ],
+      "val_f1s": [
+        0.4724469482898712,
+        0.5520721077919006,
+        0.7593650817871094,
+        0.888481616973877
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_ton_iot_crossday_seed100",
+      "variant": "wo_Flow",
+      "dataset": "ton_iot_crossday",
+      "seed": 100,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_ton_iot_crossday_seed100.pt",
+      "archive": "results/final_ablations/wo_Flow_ton_iot_crossday_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "b3a13542e05ac011d3e6c7c70c07b3930abf7dd490305e0cecc1568b5750b9e4",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "94833ce075712fb9eb2343fb0b34ac92e6973139175171140706c655c9ce3f9c",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8234,
+          "acc": 0.8328,
+          "mal_f1": 0.8641,
+          "roc_auc": 0.8694,
+          "pr_auc": 0.8249
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8334,
+          "acc": 0.8407,
+          "mal_f1": 0.8683,
+          "roc_auc": 0.8548,
+          "pr_auc": 0.803
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8513,
+          "acc": 0.8552,
+          "mal_f1": 0.8756,
+          "roc_auc": 0.8676,
+          "pr_auc": 0.8015
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8493,
+          "acc": 0.853,
+          "mal_f1": 0.8729,
+          "roc_auc": 0.8719,
+          "pr_auc": 0.8114
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8392,
+          "acc": 0.8462,
+          "mal_f1": 0.8727,
+          "roc_auc": 0.8583,
+          "pr_auc": 0.811
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        5.0,
+        1.5860378742218018,
+        2.508742570877075
+      ],
+      "prior": [
+        -0.9187818169593811,
+        -0.34175971150398254,
+        -0.03321780636906624,
+        0.3749774992465973
+      ],
+      "val_f1s": [
+        0.5221318006515503,
+        0.6126325130462646,
+        0.7619467377662659,
+        0.8858781456947327
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Flow_ton_iot_crossday_seed202",
+      "variant": "wo_Flow",
+      "dataset": "ton_iot_crossday",
+      "seed": 202,
+      "active_experts": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Flow_ton_iot_crossday_seed202.pt",
+      "archive": "results/final_ablations/wo_Flow_ton_iot_crossday_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "c07aed41cb6e6d978fbe749be6ac140dd336dbfac6f7f461a2fba254a5fc17f0",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "57f1d8fbeafa6b48f10b5ac15f7902c81b78585322371222f7448bb2a8f03ae3",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.7446,
+          "acc": 0.767,
+          "mal_f1": 0.8203,
+          "roc_auc": 0.8622,
+          "pr_auc": 0.8265
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.7499,
+          "acc": 0.7696,
+          "mal_f1": 0.8201,
+          "roc_auc": 0.802,
+          "pr_auc": 0.7618
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8411,
+          "acc": 0.8458,
+          "mal_f1": 0.8686,
+          "roc_auc": 0.855,
+          "pr_auc": 0.8041
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.7501,
+          "acc": 0.7621,
+          "mal_f1": 0.805,
+          "roc_auc": 0.8088,
+          "pr_auc": 0.7577
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.7648,
+          "acc": 0.7827,
+          "mal_f1": 0.8297,
+          "roc_auc": 0.8137,
+          "pr_auc": 0.7748
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9161481857299805,
+        5.0,
+        0.9372838735580444,
+        3.2293577194213867
+      ],
+      "prior": [
+        -1.0119986534118652,
+        -0.5755205154418945,
+        0.27965766191482544,
+        0.2958628535270691
+      ],
+      "val_f1s": [
+        0.49200326204299927,
+        0.54305100440979,
+        0.9053394794464111,
+        0.8877638578414917
+      ],
+      "router": {
+        "raw_lambda_g": 0.17231351137161255,
+        "tau_g": 1.757866382598877,
+        "raw_eta_e": 0.1759270876646042,
+        "tau_e": -0.15178218483924866,
+        "raw_alpha_c": 4.648374080657959
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_unsw_nb15_seed42",
+      "variant": "wo_Phys",
+      "dataset": "unsw_nb15",
+      "seed": 42,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_unsw_nb15_seed42.pt",
+      "archive": "results/final_ablations/wo_Phys_unsw_nb15_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841542,
+      "sha256": "73238e880d1b68a13cc84e90c8d41ff4b2d404d70c1cce45c42e45110907b500",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "00e7172332a3fb9bd7b7dd038b7b434871062725d17544255648f98e11eca527",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9996,
+          "acc": 0.9999,
+          "mal_f1": 0.9993,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9445703625679016,
+        5.0,
+        1.0665099620819092,
+        0.5
+      ],
+      "prior": [
+        -0.392164945602417,
+        -2.0,
+        0.1960824728012085,
+        0.1960824728012085
+      ],
+      "val_f1s": [
+        0.9988831281661987,
+        0.08145539462566376,
+        0.9998793005943298,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.5979321002960205,
+        "tau_g": 0.29711034893989563,
+        "raw_eta_e": -1.6338844299316406,
+        "tau_e": 2.7725608348846436,
+        "raw_alpha_c": 0.9175489544868469
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_unsw_nb15_seed100",
+      "variant": "wo_Phys",
+      "dataset": "unsw_nb15",
+      "seed": 100,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_unsw_nb15_seed100.pt",
+      "archive": "results/final_ablations/wo_Phys_unsw_nb15_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "6f3c208feea119acf440bcacba123a04d4834b4b171f646bb247601047f57fbd",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "42ded686657d096486fa1e850b154cb3720178da87550a69f83b40b6a7b2d933",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9995,
+          "acc": 0.9998,
+          "mal_f1": 0.999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9776004552841187,
+        0.638566792011261,
+        1.0932821035385132,
+        0.5
+      ],
+      "prior": [
+        -0.3112378418445587,
+        -2.0,
+        0.15561892092227936,
+        0.15561892092227936
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.4696144461631775,
+        0.9998793005943298,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.5597560405731201,
+        "tau_g": 0.33314821124076843,
+        "raw_eta_e": -1.2560120820999146,
+        "tau_e": 2.180135726928711,
+        "raw_alpha_c": 1.0504337549209595
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_unsw_nb15_seed202",
+      "variant": "wo_Phys",
+      "dataset": "unsw_nb15",
+      "seed": 202,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_unsw_nb15_seed202.pt",
+      "archive": "results/final_ablations/wo_Phys_unsw_nb15_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "e58f8fc0d27f07d408e77476c965480313c8f7c243942de1ec2e75db542f12db",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "755273d1942165ae9b30d35b314826ffb91e80fb5775940ca33410fc8dd934a4",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9996,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.0388513803482056,
+        5.0,
+        1.159346103668213,
+        0.8799217939376831
+      ],
+      "prior": [
+        -0.2600521743297577,
+        -2.0,
+        0.13002608716487885,
+        0.13002608716487885
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.3937135338783264,
+        0.9998793005943298,
+        0.9999698400497437
+      ],
+      "router": {
+        "raw_lambda_g": 1.6429461240768433,
+        "tau_g": 0.2514253854751587,
+        "raw_eta_e": -1.370650291442871,
+        "tau_e": 2.4004931449890137,
+        "raw_alpha_c": 0.8920287489891052
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_cic_infiltration_seed42",
+      "variant": "wo_Phys",
+      "dataset": "cic_infiltration",
+      "seed": 42,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_cic_infiltration_seed42.pt",
+      "archive": "results/final_ablations/wo_Phys_cic_infiltration_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "98f9b2bf56d45b7d8e0300437c8a836b5baa8e3f523490b03ae4c705073a73fc",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "c87d1ff57caf95e84c77b60ac3042e92d79e0d4f6ad3b3d04a0059ef6c1cdd0e",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9724,
+          "acc": 0.9726,
+          "mal_f1": 0.9701,
+          "roc_auc": 0.9952,
+          "pr_auc": 0.9931
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9741,
+          "acc": 0.9742,
+          "mal_f1": 0.9719,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.992
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9422,
+          "acc": 0.9429,
+          "mal_f1": 0.9358,
+          "roc_auc": 0.9885,
+          "pr_auc": 0.9869
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9425,
+          "acc": 0.9431,
+          "mal_f1": 0.9365,
+          "roc_auc": 0.9856,
+          "pr_auc": 0.9835
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9728,
+          "acc": 0.973,
+          "mal_f1": 0.9706,
+          "roc_auc": 0.995,
+          "pr_auc": 0.9927
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.8062291741371155,
+        5.0,
+        1.1413240432739258,
+        1.2221283912658691
+      ],
+      "prior": [
+        -0.5121288299560547,
+        -1.411742925643921,
+        0.031111983582377434,
+        0.4810168743133545
+      ],
+      "val_f1s": [
+        0.7760137319564819,
+        0.26118987798690796,
+        0.9257099032402039,
+        0.9687496423721313
+      ],
+      "router": {
+        "raw_lambda_g": -1.4511687755584717,
+        "tau_g": 2.395890235900879,
+        "raw_eta_e": 1.5833133459091187,
+        "tau_e": 1.1826878786087036,
+        "raw_alpha_c": 3.8892624378204346
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_cic_infiltration_seed100",
+      "variant": "wo_Phys",
+      "dataset": "cic_infiltration",
+      "seed": 100,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_cic_infiltration_seed100.pt",
+      "archive": "results/final_ablations/wo_Phys_cic_infiltration_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "9f79578b60a17285f0ea0a1d3d474cbff17dbf29393d7abc4b6d2fe1839288d5",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "515784008274ea7769c9d5bba43780253c1588e31b16a014b800111ae4ad6383",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9747,
+          "acc": 0.9749,
+          "mal_f1": 0.9726,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9924
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9766,
+          "acc": 0.9767,
+          "mal_f1": 0.9748,
+          "roc_auc": 0.9941,
+          "pr_auc": 0.9916
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9463,
+          "acc": 0.9469,
+          "mal_f1": 0.9405,
+          "roc_auc": 0.9876,
+          "pr_auc": 0.9862
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9507,
+          "acc": 0.9512,
+          "mal_f1": 0.9459,
+          "roc_auc": 0.9855,
+          "pr_auc": 0.9835
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9754,
+          "acc": 0.9756,
+          "mal_f1": 0.9735,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.9923
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.4950095415115356,
+        5.0,
+        1.1387182474136353,
+        1.0983519554138184
+      ],
+      "prior": [
+        -0.47801142930984497,
+        -1.3913027048110962,
+        -0.013563694432377815,
+        0.49157512187957764
+      ],
+      "val_f1s": [
+        0.7709963917732239,
+        0.3386164605617523,
+        0.9107471108436584,
+        0.9684624671936035
+      ],
+      "router": {
+        "raw_lambda_g": -1.4313653707504272,
+        "tau_g": 2.146660089492798,
+        "raw_eta_e": 1.8125919103622437,
+        "tau_e": 1.1592081785202026,
+        "raw_alpha_c": 4.248200416564941
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_cic_infiltration_seed202",
+      "variant": "wo_Phys",
+      "dataset": "cic_infiltration",
+      "seed": 202,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_cic_infiltration_seed202.pt",
+      "archive": "results/final_ablations/wo_Phys_cic_infiltration_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "c057eef895a07d2745a05860f4c144241d80ad8022503e2e815017becc718952",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "728d502f8c122a046f37229b3fa717f80c0722963d4195431917cca87c2a4c3d",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9752,
+          "acc": 0.9754,
+          "mal_f1": 0.9733,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9923
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.977,
+          "acc": 0.9771,
+          "mal_f1": 0.9752,
+          "roc_auc": 0.9941,
+          "pr_auc": 0.9913
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9493,
+          "acc": 0.9498,
+          "mal_f1": 0.9442,
+          "roc_auc": 0.9883,
+          "pr_auc": 0.9865
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9539,
+          "acc": 0.9542,
+          "mal_f1": 0.9497,
+          "roc_auc": 0.9863,
+          "pr_auc": 0.9839
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9769,
+          "acc": 0.9771,
+          "mal_f1": 0.9752,
+          "roc_auc": 0.9945,
+          "pr_auc": 0.992
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.1396743059158325,
+        5.0,
+        1.1845449209213257,
+        1.1494582891464233
+      ],
+      "prior": [
+        -0.4616095721721649,
+        -1.404884696006775,
+        -0.029059916734695435,
+        0.49066948890686035
+      ],
+      "val_f1s": [
+        0.7806732654571533,
+        0.3150893449783325,
+        0.911129891872406,
+        0.9687601923942566
+      ],
+      "router": {
+        "raw_lambda_g": -1.167556881904602,
+        "tau_g": 2.112161636352539,
+        "raw_eta_e": 1.312313437461853,
+        "tau_e": 1.2660324573516846,
+        "raw_alpha_c": 3.929570198059082
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_ton_iot_crossday_seed42",
+      "variant": "wo_Phys",
+      "dataset": "ton_iot_crossday",
+      "seed": 42,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_ton_iot_crossday_seed42.pt",
+      "archive": "results/final_ablations/wo_Phys_ton_iot_crossday_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "6d235c42da32705f858ebdb25eb9771d973cf7bcfe8b21d1238e2f545b9f043f",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "e182d69375eb0fc46bd04fd08a990e4054df73078620dc31e5030436458c2ef2",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8292,
+          "acc": 0.8378,
+          "mal_f1": 0.8677,
+          "roc_auc": 0.8657,
+          "pr_auc": 0.8163
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8495,
+          "acc": 0.8556,
+          "mal_f1": 0.8799,
+          "roc_auc": 0.8516,
+          "pr_auc": 0.795
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8323,
+          "acc": 0.8373,
+          "mal_f1": 0.8614,
+          "roc_auc": 0.8423,
+          "pr_auc": 0.782
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8339,
+          "acc": 0.8353,
+          "mal_f1": 0.8495,
+          "roc_auc": 0.8642,
+          "pr_auc": 0.7978
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8548,
+          "acc": 0.8606,
+          "mal_f1": 0.8837,
+          "roc_auc": 0.8548,
+          "pr_auc": 0.8037
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.4927051067352295,
+        1.4599769115447998,
+        2.389421224594116,
+        2.727898359298706
+      ],
+      "prior": [
+        -0.2058945596218109,
+        -1.0192261934280396,
+        -0.08669853210449219,
+        0.2925930917263031
+      ],
+      "val_f1s": [
+        0.7469724416732788,
+        0.41965821385383606,
+        0.791865348815918,
+        0.8896955251693726
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_ton_iot_crossday_seed100",
+      "variant": "wo_Phys",
+      "dataset": "ton_iot_crossday",
+      "seed": 100,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_ton_iot_crossday_seed100.pt",
+      "archive": "results/final_ablations/wo_Phys_ton_iot_crossday_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "5f4c8db5e35cb8e638e45bb2cf8990f6b445d71e351633e2e909ca811fed585b",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "247fcb3cc7baa9332c6664595efda1344acf61c972942d9c93198caa7c372c34",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8168,
+          "acc": 0.827,
+          "mal_f1": 0.8601,
+          "roc_auc": 0.8637,
+          "pr_auc": 0.827
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.7892,
+          "acc": 0.8034,
+          "mal_f1": 0.8439,
+          "roc_auc": 0.8419,
+          "pr_auc": 0.7944
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8084,
+          "acc": 0.8163,
+          "mal_f1": 0.8473,
+          "roc_auc": 0.8567,
+          "pr_auc": 0.7974
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8051,
+          "acc": 0.8131,
+          "mal_f1": 0.8446,
+          "roc_auc": 0.8605,
+          "pr_auc": 0.7997
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.7997,
+          "acc": 0.8123,
+          "mal_f1": 0.85,
+          "roc_auc": 0.8475,
+          "pr_auc": 0.8059
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        2.5438709259033203,
+        5.0,
+        1.5477632284164429,
+        2.835115432739258
+      ],
+      "prior": [
+        -0.14020797610282898,
+        -1.0752207040786743,
+        -0.09360529482364655,
+        0.23381327092647552
+      ],
+      "val_f1s": [
+        0.8023354411125183,
+        0.24650847911834717,
+        0.7973599433898926,
+        0.8880299925804138
+      ],
+      "router": {
+        "raw_lambda_g": 0.7829101085662842,
+        "tau_g": 1.1943014860153198,
+        "raw_eta_e": -1.5247410535812378,
+        "tau_e": 2.69750714302063,
+        "raw_alpha_c": 3.1720848083496094
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Phys_ton_iot_crossday_seed202",
+      "variant": "wo_Phys",
+      "dataset": "ton_iot_crossday",
+      "seed": 202,
+      "active_experts": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Phys_ton_iot_crossday_seed202.pt",
+      "archive": "results/final_ablations/wo_Phys_ton_iot_crossday_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "19611b6888906fa697c220f3e0cacc0ac678612d7f456b25cb2030d56df9a76a",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "b46884f72345b30021a126439e0a74eaa2aa8c7f02ade054de9621e8af5b4cb1",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8153,
+          "acc": 0.8257,
+          "mal_f1": 0.8592,
+          "roc_auc": 0.8632,
+          "pr_auc": 0.8091
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8187,
+          "acc": 0.8286,
+          "mal_f1": 0.861,
+          "roc_auc": 0.8387,
+          "pr_auc": 0.7831
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8376,
+          "acc": 0.8426,
+          "mal_f1": 0.8661,
+          "roc_auc": 0.857,
+          "pr_auc": 0.7842
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8281,
+          "acc": 0.8326,
+          "mal_f1": 0.8559,
+          "roc_auc": 0.8555,
+          "pr_auc": 0.7932
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8254,
+          "acc": 0.8345,
+          "mal_f1": 0.8653,
+          "roc_auc": 0.8425,
+          "pr_auc": 0.785
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.4892072677612305,
+        0.5,
+        1.745227336883545,
+        3.0516700744628906
+      ],
+      "prior": [
+        -0.22693242132663727,
+        -0.8432195782661438,
+        -0.04198205843567848,
+        0.26891449093818665
+      ],
+      "val_f1s": [
+        0.7503745555877686,
+        0.8070754408836365,
+        0.8155592083930969,
+        0.8914763927459717
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_unsw_nb15_seed42",
+      "variant": "wo_Rel",
+      "dataset": "unsw_nb15",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_unsw_nb15_seed42.pt",
+      "archive": "results/final_ablations/wo_Rel_unsw_nb15_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841448,
+      "sha256": "a3f46eb9c6b23b50b895fb712209820c44a49bf7b9364f186d20b44d37e71fe6",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "1edc89f479c1eae837fdd2c6ad7b95b6c784d3b9c81ebd39b1bb836c7135dd65",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9978,
+          "acc": 0.9993,
+          "mal_f1": 0.996,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9650339484214783,
+        0.8752914667129517,
+        0.5,
+        0.5
+      ],
+      "prior": [
+        -0.3949124217033386,
+        0.1974562108516693,
+        -2.0,
+        0.1974562108516693
+      ],
+      "val_f1s": [
+        0.9988530278205872,
+        0.9999396204948425,
+        0.5630722641944885,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_unsw_nb15_seed100",
+      "variant": "wo_Rel",
+      "dataset": "unsw_nb15",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_unsw_nb15_seed100.pt",
+      "archive": "results/final_ablations/wo_Rel_unsw_nb15_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841542,
+      "sha256": "067ca807cef4442dd2573a1c3a6bb4b8dcbaad294755cbde1cc72bed740b0e9f",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "93bf7565dc6406233fb65474f6419ab2d36356ccd318da67e0cbd4cd7074c635",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9993,
+          "acc": 0.9998,
+          "mal_f1": 0.9987,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9838799238204956,
+        0.9446873664855957,
+        5.0,
+        0.5
+      ],
+      "prior": [
+        -0.3286435604095459,
+        0.16432178020477295,
+        -2.0,
+        0.16432178020477295
+      ],
+      "val_f1s": [
+        0.9992156624794006,
+        0.9999094605445862,
+        0.17937280237674713,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_unsw_nb15_seed202",
+      "variant": "wo_Rel",
+      "dataset": "unsw_nb15",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_unsw_nb15_seed202.pt",
+      "archive": "results/final_ablations/wo_Rel_unsw_nb15_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841542,
+      "sha256": "014bddad61ba2c3ad512c04413bf851a29f9cf14b5bb4c9a94dc5c18964ee610",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "1ae1518f42b1117c17a2d0c62377ead9e9dfafbbb0f4164887daf1bdae34c8c3",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9992,
+          "acc": 0.9997,
+          "mal_f1": 0.9985,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 1.0,
+          "acc": 1.0,
+          "mal_f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.0391708612442017,
+        0.9292798638343811,
+        0.5,
+        0.5
+      ],
+      "prior": [
+        -0.2617618441581726,
+        0.1308809220790863,
+        -2.0,
+        0.1308809220790863
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.9994869828224182,
+        0.5999098420143127,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_cic_infiltration_seed42",
+      "variant": "wo_Rel",
+      "dataset": "cic_infiltration",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_cic_infiltration_seed42.pt",
+      "archive": "results/final_ablations/wo_Rel_cic_infiltration_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842170,
+      "sha256": "1a3b4d36473f9199634fb6bf51dc53290ae89a83c43b6d772676834b9174b149",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "7a8c43733d257b0f158f9f9656c94ed76075554102036e57548199291990f839",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9787,
+          "acc": 0.9788,
+          "mal_f1": 0.9771,
+          "roc_auc": 0.9951,
+          "pr_auc": 0.9925
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9791,
+          "acc": 0.9792,
+          "mal_f1": 0.9776,
+          "roc_auc": 0.9944,
+          "pr_auc": 0.991
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9499,
+          "acc": 0.9504,
+          "mal_f1": 0.945,
+          "roc_auc": 0.9877,
+          "pr_auc": 0.9859
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9505,
+          "acc": 0.9509,
+          "mal_f1": 0.946,
+          "roc_auc": 0.9852,
+          "pr_auc": 0.9811
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9791,
+          "acc": 0.9792,
+          "mal_f1": 0.9776,
+          "roc_auc": 0.9943,
+          "pr_auc": 0.9909
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.7448680996894836,
+        1.4265648126602173,
+        0.7681571841239929,
+        1.1382639408111572
+      ],
+      "prior": [
+        -0.4922414720058441,
+        -0.010711107403039932,
+        -1.350582480430603,
+        0.5029525756835938
+      ],
+      "val_f1s": [
+        0.7642019987106323,
+        0.9099310636520386,
+        0.6333503723144531,
+        0.9685015678405762
+      ],
+      "router": {
+        "raw_lambda_g": 0.7827609181404114,
+        "tau_g": 1.1676115989685059,
+        "raw_eta_e": 0.1656331717967987,
+        "tau_e": 1.1678829193115234,
+        "raw_alpha_c": 1.3992503881454468
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_cic_infiltration_seed100",
+      "variant": "wo_Rel",
+      "dataset": "cic_infiltration",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_cic_infiltration_seed100.pt",
+      "archive": "results/final_ablations/wo_Rel_cic_infiltration_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "20618b1e1d26d28fe43eee0d08d5d45c734b973c211a0b480695629a0e6321d4",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "57ca9ae30cde5553d463262f7e751e906241c64fd1be18ca71765e6862585cd5",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9811,
+          "acc": 0.9812,
+          "mal_f1": 0.9798,
+          "roc_auc": 0.9951,
+          "pr_auc": 0.9926
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9793,
+          "acc": 0.9794,
+          "mal_f1": 0.9778,
+          "roc_auc": 0.9939,
+          "pr_auc": 0.9898
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9541,
+          "acc": 0.9546,
+          "mal_f1": 0.9497,
+          "roc_auc": 0.9877,
+          "pr_auc": 0.9859
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9499,
+          "acc": 0.9503,
+          "mal_f1": 0.9451,
+          "roc_auc": 0.9847,
+          "pr_auc": 0.9791
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9793,
+          "acc": 0.9794,
+          "mal_f1": 0.9779,
+          "roc_auc": 0.9935,
+          "pr_auc": 0.9893
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.441530466079712,
+        1.2482168674468994,
+        1.712896466255188,
+        1.0903303623199463
+      ],
+      "prior": [
+        -0.4800865352153778,
+        -0.015924226492643356,
+        -1.3952198028564453,
+        0.49601075053215027
+      ],
+      "val_f1s": [
+        0.7712067365646362,
+        0.9162243008613586,
+        0.5653371214866638,
+        0.9684374928474426
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_cic_infiltration_seed202",
+      "variant": "wo_Rel",
+      "dataset": "cic_infiltration",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_cic_infiltration_seed202.pt",
+      "archive": "results/final_ablations/wo_Rel_cic_infiltration_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "4fd57be389fa1af7a676ee69d697aff03566037e8c4a90f5812daf672811f91a",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "6f236012c3d94a516bb9d4381c6d4b8e688b871c522c2a0dd51bdd70bdfe5efa",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9785,
+          "acc": 0.9786,
+          "mal_f1": 0.9769,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9922
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9796,
+          "acc": 0.9797,
+          "mal_f1": 0.9782,
+          "roc_auc": 0.9943,
+          "pr_auc": 0.9904
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9547,
+          "acc": 0.9551,
+          "mal_f1": 0.9504,
+          "roc_auc": 0.9888,
+          "pr_auc": 0.9869
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.951,
+          "acc": 0.9514,
+          "mal_f1": 0.9466,
+          "roc_auc": 0.9847,
+          "pr_auc": 0.9793
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9796,
+          "acc": 0.9797,
+          "mal_f1": 0.9782,
+          "roc_auc": 0.9942,
+          "pr_auc": 0.9903
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.2123147249221802,
+        1.5197163820266724,
+        5.0,
+        1.031233549118042
+      ],
+      "prior": [
+        -0.4864140748977661,
+        0.005458657629787922,
+        -1.4148811101913452,
+        0.48095542192459106
+      ],
+      "val_f1s": [
+        0.7794437408447266,
+        0.9219035506248474,
+        0.3423159122467041,
+        0.9686434268951416
+      ],
+      "router": {
+        "raw_lambda_g": 0.2944749593734741,
+        "tau_g": 1.6920698881149292,
+        "raw_eta_e": 1.4494645595550537,
+        "tau_e": 0.5211107134819031,
+        "raw_alpha_c": 3.306363821029663
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_ton_iot_crossday_seed42",
+      "variant": "wo_Rel",
+      "dataset": "ton_iot_crossday",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_ton_iot_crossday_seed42.pt",
+      "archive": "results/final_ablations/wo_Rel_ton_iot_crossday_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842170,
+      "sha256": "21d2e74e6ab128034951a58e2a1a4f34fbb1dc6dc1527792af08394a226af06d",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "51fbeae5514b45af18594a9037e95abe03214b30a3b3dc466e0b0a8a18d8f6b4",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.4135,
+          "acc": 0.5609,
+          "mal_f1": 0.7076,
+          "roc_auc": 0.8601,
+          "pr_auc": 0.8228
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.5295,
+          "acc": 0.6211,
+          "mal_f1": 0.7371,
+          "roc_auc": 0.8707,
+          "pr_auc": 0.8265
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.4904,
+          "acc": 0.5749,
+          "mal_f1": 0.6979,
+          "roc_auc": 0.8232,
+          "pr_auc": 0.8003
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.6996,
+          "acc": 0.7173,
+          "mal_f1": 0.7724,
+          "roc_auc": 0.873,
+          "pr_auc": 0.8455
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.5627,
+          "acc": 0.6405,
+          "mal_f1": 0.7472,
+          "roc_auc": 0.88,
+          "pr_auc": 0.834
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.0610408782958984,
+        5.0,
+        5.0,
+        2.670679807662964
+      ],
+      "prior": [
+        -0.02953156642615795,
+        -0.41229715943336487,
+        -0.8490240573883057,
+        0.44182872772216797
+      ],
+      "val_f1s": [
+        0.7434208989143372,
+        0.5425679683685303,
+        0.22280117869377136,
+        0.8859307169914246
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_ton_iot_crossday_seed100",
+      "variant": "wo_Rel",
+      "dataset": "ton_iot_crossday",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_ton_iot_crossday_seed100.pt",
+      "archive": "results/final_ablations/wo_Rel_ton_iot_crossday_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "6d87bab53d02c79f4ef63328b6704abf43fc09fd3a0a5712fc60637afee2a8e6",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "e6f7bf5cd91d6b263311e2961c0822fc71141dccc9b5469f703d4b77e02c19e8",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.5374,
+          "acc": 0.6244,
+          "mal_f1": 0.738,
+          "roc_auc": 0.8768,
+          "pr_auc": 0.8288
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.6797,
+          "acc": 0.717,
+          "mal_f1": 0.7889,
+          "roc_auc": 0.8812,
+          "pr_auc": 0.8307
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.6083,
+          "acc": 0.6582,
+          "mal_f1": 0.748,
+          "roc_auc": 0.8712,
+          "pr_auc": 0.8036
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8323,
+          "acc": 0.8373,
+          "mal_f1": 0.8613,
+          "roc_auc": 0.8991,
+          "pr_auc": 0.841
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.7393,
+          "acc": 0.7621,
+          "mal_f1": 0.8164,
+          "roc_auc": 0.885,
+          "pr_auc": 0.8331
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        2.5475409030914307,
+        5.0,
+        5.0,
+        3.0846199989318848
+      ],
+      "prior": [
+        -0.04539690166711807,
+        -0.40812626481056213,
+        -0.8562186360359192,
+        0.4535231590270996
+      ],
+      "val_f1s": [
+        0.7421780824661255,
+        0.5448113679885864,
+        0.41438165307044983,
+        0.8882067799568176
+      ],
+      "router": {
+        "raw_lambda_g": 2.8303422927856445,
+        "tau_g": -0.5960683822631836,
+        "raw_eta_e": -1.234042763710022,
+        "tau_e": 2.3454501628875732,
+        "raw_alpha_c": 3.171013593673706
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Rel_ton_iot_crossday_seed202",
+      "variant": "wo_Rel",
+      "dataset": "ton_iot_crossday",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Rel_ton_iot_crossday_seed202.pt",
+      "archive": "results/final_ablations/wo_Rel_ton_iot_crossday_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "178d17bc4443a5f87303c8fb1c52444be8e64ac126a8eb6f89baff106bdc4e61",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "f6cedd284c6a98614b41cd8fb911913ec61c77958b7beaeef1f4f29fd9237543",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.5381,
+          "acc": 0.6261,
+          "mal_f1": 0.7397,
+          "roc_auc": 0.8957,
+          "pr_auc": 0.8477
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.6668,
+          "acc": 0.7086,
+          "mal_f1": 0.7848,
+          "roc_auc": 0.8988,
+          "pr_auc": 0.8561
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.6051,
+          "acc": 0.6544,
+          "mal_f1": 0.7446,
+          "roc_auc": 0.8775,
+          "pr_auc": 0.8234
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8051,
+          "acc": 0.8121,
+          "mal_f1": 0.8419,
+          "roc_auc": 0.9056,
+          "pr_auc": 0.8499
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.7324,
+          "acc": 0.7573,
+          "mal_f1": 0.8141,
+          "roc_auc": 0.901,
+          "pr_auc": 0.8589
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        2.863071918487549,
+        5.0,
+        5.0,
+        2.685955047607422
+      ],
+      "prior": [
+        -0.025639014318585396,
+        -0.39208531379699707,
+        -0.8872143030166626,
+        0.4177243411540985
+      ],
+      "val_f1s": [
+        0.7646165490150452,
+        0.566295862197876,
+        0.535276472568512,
+        0.8924511075019836
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_unsw_nb15_seed42",
+      "variant": "wo_Topo",
+      "dataset": "unsw_nb15",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_unsw_nb15_seed42.pt",
+      "archive": "results/final_ablations/wo_Topo_unsw_nb15_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841542,
+      "sha256": "e09eedce6843f9eda533ac92d8a928298031429e86b8f9d710b588b1ce9ebf3a",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "b871124ec173196cfb3382449365c2a79c6fa242a603d93d2cc7017cdb3d3185",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9994
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9994
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9994
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9995,
+          "acc": 0.9998,
+          "mal_f1": 0.9992,
+          "roc_auc": 1.0,
+          "pr_auc": 0.999
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9991
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9579960107803345,
+        1.1091541051864624,
+        1.0306241512298584,
+        5.0
+      ],
+      "prior": [
+        -0.37717559933662415,
+        0.18858779966831207,
+        0.18858779966831207,
+        -2.0
+      ],
+      "val_f1s": [
+        0.9989132881164551,
+        0.9997285008430481,
+        0.9998793005943298,
+        0.10673985630273819
+      ],
+      "router": {
+        "raw_lambda_g": 3.1158342361450195,
+        "tau_g": -0.938800573348999,
+        "raw_eta_e": -2.477813959121704,
+        "tau_e": 3.4090256690979004,
+        "raw_alpha_c": 2.3805110454559326
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_unsw_nb15_seed100",
+      "variant": "wo_Topo",
+      "dataset": "unsw_nb15",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_unsw_nb15_seed100.pt",
+      "archive": "results/final_ablations/wo_Topo_unsw_nb15_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "65256e5bcb52d72a00eb7107e15b36e03500b89b68ad9f98d8c18acaa0b37a99",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "348be893ab9d463c88a539cd25471de5b7feb9d1d558bb1d6dbdfb8bc019c019",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9999
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9995
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9994
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9992
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.986178457736969,
+        1.0335195064544678,
+        1.103369116783142,
+        0.5
+      ],
+      "prior": [
+        -0.3145008981227875,
+        0.15725044906139374,
+        0.15725044906139374,
+        -2.0
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.9997888207435608,
+        0.9998793005943298,
+        0.6697324514389038
+      ],
+      "router": {
+        "raw_lambda_g": 2.383978843688965,
+        "tau_g": -0.24702630937099457,
+        "raw_eta_e": -1.2907793521881104,
+        "tau_e": 1.791047215461731,
+        "raw_alpha_c": 1.770969033241272
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_unsw_nb15_seed202",
+      "variant": "wo_Topo",
+      "dataset": "unsw_nb15",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_unsw_nb15_seed202.pt",
+      "archive": "results/final_ablations/wo_Topo_unsw_nb15_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841636,
+      "sha256": "eaf2bfdbe1275a34e1373b6e418cd6b30b678356188920d3194e0416a1685dd9",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "63b3ba6e42bc6a3c334b6f9594ac8caeb3479e5d681a3e2b25757efaeb2e76b0",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9999
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9997
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9999
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9995,
+          "acc": 0.9998,
+          "mal_f1": 0.9992,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9998
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9995
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.0963611602783203,
+        1.2070434093475342,
+        1.1014941930770874,
+        5.0
+      ],
+      "prior": [
+        -0.23747393488883972,
+        0.11873696744441986,
+        0.11873696744441986,
+        -2.0
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.9997284412384033,
+        0.9998189806938171,
+        0.10902797430753708
+      ],
+      "router": {
+        "raw_lambda_g": 2.5288567543029785,
+        "tau_g": -0.4270036816596985,
+        "raw_eta_e": -1.179807186126709,
+        "tau_e": 1.7821775674819946,
+        "raw_alpha_c": 1.3875114917755127
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_cic_infiltration_seed42",
+      "variant": "wo_Topo",
+      "dataset": "cic_infiltration",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_cic_infiltration_seed42.pt",
+      "archive": "results/final_ablations/wo_Topo_cic_infiltration_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "94e0cc95d2e5da4cebbf6cae1ffddee711238a386a595c6d9ee22b47e79aed01",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "ad88ebcd4df26b18f9bbeeb2509af49578f45101f99850979b1b838349cd9934",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9209,
+          "acc": 0.9219,
+          "mal_f1": 0.9118,
+          "roc_auc": 0.9812,
+          "pr_auc": 0.9775
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8497,
+          "acc": 0.8526,
+          "mal_f1": 0.829,
+          "roc_auc": 0.9443,
+          "pr_auc": 0.9315
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8878,
+          "acc": 0.8897,
+          "mal_f1": 0.8735,
+          "roc_auc": 0.9638,
+          "pr_auc": 0.9582
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8347,
+          "acc": 0.8384,
+          "mal_f1": 0.8101,
+          "roc_auc": 0.9389,
+          "pr_auc": 0.9252
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8927,
+          "acc": 0.8943,
+          "mal_f1": 0.8794,
+          "roc_auc": 0.9692,
+          "pr_auc": 0.9616
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.7436150312423706,
+        1.5161854028701782,
+        1.1402610540390015,
+        1.856937050819397
+      ],
+      "prior": [
+        -0.345655620098114,
+        0.13538005948066711,
+        0.2102755457162857,
+        -1.2372080087661743
+      ],
+      "val_f1s": [
+        0.7734442949295044,
+        0.9076862335205078,
+        0.9262434244155884,
+        0.5623058676719666
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_cic_infiltration_seed100",
+      "variant": "wo_Topo",
+      "dataset": "cic_infiltration",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_cic_infiltration_seed100.pt",
+      "archive": "results/final_ablations/wo_Topo_cic_infiltration_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "11e39fd290bfc70d6380f37ad4ee75900c34c49a8ea6dd7d5b91b5d39fc18e5a",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "e0e90c3d8d8d3b43ff591c6ec9fddb447b78c4944cbe45868b4f70335d1b0947",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9297,
+          "acc": 0.9303,
+          "mal_f1": 0.9233,
+          "roc_auc": 0.9813,
+          "pr_auc": 0.9774
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.869,
+          "acc": 0.87,
+          "mal_f1": 0.8578,
+          "roc_auc": 0.9435,
+          "pr_auc": 0.9311
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8915,
+          "acc": 0.8927,
+          "mal_f1": 0.8798,
+          "roc_auc": 0.9655,
+          "pr_auc": 0.96
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8606,
+          "acc": 0.8621,
+          "mal_f1": 0.8464,
+          "roc_auc": 0.9411,
+          "pr_auc": 0.9294
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.902,
+          "acc": 0.9029,
+          "mal_f1": 0.8928,
+          "roc_auc": 0.967,
+          "pr_auc": 0.9588
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.3342071771621704,
+        1.4273170232772827,
+        1.139306664466858,
+        5.0
+      ],
+      "prior": [
+        -0.32584348320961,
+        0.16119301319122314,
+        0.16465047001838684,
+        -1.2425378561019897
+      ],
+      "val_f1s": [
+        0.7703375816345215,
+        0.9224212765693665,
+        0.9184203147888184,
+        0.5122404098510742
+      ],
+      "router": {
+        "raw_lambda_g": 0.4466862380504608,
+        "tau_g": 1.3742954730987549,
+        "raw_eta_e": -0.4921870827674866,
+        "tau_e": 1.7142491340637207,
+        "raw_alpha_c": 1.0867526531219482
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_cic_infiltration_seed202",
+      "variant": "wo_Topo",
+      "dataset": "cic_infiltration",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_cic_infiltration_seed202.pt",
+      "archive": "results/final_ablations/wo_Topo_cic_infiltration_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "7fff4836f4ac6c61e356386f75575e161caa77cfc4e3e190e229c12a5a98ee7e",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "68b9f04e51cd07f34502b611baa5591a9f86bc7e12d9c456ac37a5e86867f4b3",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9189,
+          "acc": 0.9198,
+          "mal_f1": 0.91,
+          "roc_auc": 0.9799,
+          "pr_auc": 0.9759
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8696,
+          "acc": 0.8705,
+          "mal_f1": 0.8591,
+          "roc_auc": 0.9429,
+          "pr_auc": 0.9315
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8768,
+          "acc": 0.8787,
+          "mal_f1": 0.8615,
+          "roc_auc": 0.9592,
+          "pr_auc": 0.9527
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8617,
+          "acc": 0.8629,
+          "mal_f1": 0.8487,
+          "roc_auc": 0.9392,
+          "pr_auc": 0.9285
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9036,
+          "acc": 0.9043,
+          "mal_f1": 0.8955,
+          "roc_auc": 0.9657,
+          "pr_auc": 0.9583
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.168496012687683,
+        1.5549331903457642,
+        1.2206292152404785,
+        2.2891218662261963
+      ],
+      "prior": [
+        -0.30066871643066406,
+        0.17640043795108795,
+        0.12426826357841492,
+        -1.2448430061340332
+      ],
+      "val_f1s": [
+        0.780585527420044,
+        0.9203556180000305,
+        0.908585786819458,
+        0.4971252679824829
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_ton_iot_crossday_seed42",
+      "variant": "wo_Topo",
+      "dataset": "ton_iot_crossday",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_ton_iot_crossday_seed42.pt",
+      "archive": "results/final_ablations/wo_Topo_ton_iot_crossday_seed42.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842648,
+      "sha256": "9817ebf752ab857bf97be5ec9b70f343fdf983d199525a995d4c75c58ec4e1ef",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "d70260c4a24ed5f8396c52424c3fc05c475cdaee32b27f674f3ec78c4eadb779",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.6075,
+          "acc": 0.6165,
+          "mal_f1": 0.5481,
+          "roc_auc": 0.8179,
+          "pr_auc": 0.7659
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.5349,
+          "acc": 0.5437,
+          "mal_f1": 0.4707,
+          "roc_auc": 0.6741,
+          "pr_auc": 0.6575
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.6184,
+          "acc": 0.6301,
+          "mal_f1": 0.5514,
+          "roc_auc": 0.8222,
+          "pr_auc": 0.756
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.5428,
+          "acc": 0.5549,
+          "mal_f1": 0.4681,
+          "roc_auc": 0.6781,
+          "pr_auc": 0.6522
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.5526,
+          "acc": 0.5593,
+          "mal_f1": 0.4978,
+          "roc_auc": 0.703,
+          "pr_auc": 0.6863
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.9171693325042725,
+        5.0,
+        2.548072338104248,
+        5.0
+      ],
+      "prior": [
+        0.09167824685573578,
+        -0.2865849733352661,
+        0.19490671157836914,
+        -0.7239959836006165
+      ],
+      "val_f1s": [
+        0.7502315044403076,
+        0.5406255722045898,
+        0.7804803252220154,
+        0.34924599528312683
+      ],
+      "router": {
+        "raw_lambda_g": 2.576115846633911,
+        "tau_g": -0.6364297866821289,
+        "raw_eta_e": -0.7405564785003662,
+        "tau_e": 1.6898736953735352,
+        "raw_alpha_c": 1.6990668773651123
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_ton_iot_crossday_seed100",
+      "variant": "wo_Topo",
+      "dataset": "ton_iot_crossday",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_ton_iot_crossday_seed100.pt",
+      "archive": "results/final_ablations/wo_Topo_ton_iot_crossday_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "0939e136a4ebc5bc7aa646e1e6695ab30a72891bd8b68a148d50cb01f757ace0",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "92fc121a6305715c55fb921443acf1ad1abf193896b1bd283452373381c92294",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.6812,
+          "acc": 0.684,
+          "mal_f1": 0.6514,
+          "roc_auc": 0.8608,
+          "pr_auc": 0.8057
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.6113,
+          "acc": 0.6116,
+          "mal_f1": 0.6008,
+          "roc_auc": 0.6604,
+          "pr_auc": 0.7011
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.6837,
+          "acc": 0.6883,
+          "mal_f1": 0.6453,
+          "roc_auc": 0.8579,
+          "pr_auc": 0.7909
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.6324,
+          "acc": 0.6339,
+          "mal_f1": 0.609,
+          "roc_auc": 0.6695,
+          "pr_auc": 0.6888
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.618,
+          "acc": 0.6183,
+          "mal_f1": 0.6072,
+          "roc_auc": 0.6728,
+          "pr_auc": 0.7179
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.4720852375030518,
+        2.3782362937927246,
+        1.632562518119812,
+        5.0
+      ],
+      "prior": [
+        -0.14120610058307648,
+        -0.02856181375682354,
+        0.16976791620254517,
+        -0.9554347991943359
+      ],
+      "val_f1s": [
+        0.744982898235321,
+        0.8098679780960083,
+        0.8460733294487,
+        0.4703875780105591
+      ],
+      "router": {
+        "raw_lambda_g": -0.7313851118087769,
+        "tau_g": 2.5759665966033936,
+        "raw_eta_e": -2.6569020748138428,
+        "tau_e": 3.947939157485962,
+        "raw_alpha_c": 3.464813470840454
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "wo_Topo_ton_iot_crossday_seed202",
+      "variant": "wo_Topo",
+      "dataset": "ton_iot_crossday",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "checkpoint": "results/final_ablations/ckpts/wo_Topo_ton_iot_crossday_seed202.pt",
+      "archive": "results/final_ablations/wo_Topo_ton_iot_crossday_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842742,
+      "sha256": "09ceb8fed2eb91ff53688f8c4b0d896cd45f29f248e926df7f94efdee8c1b237",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "43f42c44b39beded41ab8111ab290c9baafaacea39d33125dd9172f78553bddb",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.7679,
+          "acc": 0.7692,
+          "mal_f1": 0.7856,
+          "roc_auc": 0.8454,
+          "pr_auc": 0.7993
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.6378,
+          "acc": 0.6414,
+          "mal_f1": 0.6018,
+          "roc_auc": 0.7664,
+          "pr_auc": 0.7423
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.7753,
+          "acc": 0.7756,
+          "mal_f1": 0.784,
+          "roc_auc": 0.8459,
+          "pr_auc": 0.785
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.6665,
+          "acc": 0.6716,
+          "mal_f1": 0.6253,
+          "roc_auc": 0.7955,
+          "pr_auc": 0.7539
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.6715,
+          "acc": 0.6724,
+          "mal_f1": 0.6545,
+          "roc_auc": 0.8023,
+          "pr_auc": 0.7642
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        3.459994077682495,
+        5.0,
+        2.1476049423217773,
+        0.9153133630752563
+      ],
+      "prior": [
+        0.10630011558532715,
+        -0.2348969578742981,
+        0.12859684228897095,
+        -0.7659991979598999
+      ],
+      "val_f1s": [
+        0.7725479602813721,
+        0.5901888608932495,
+        0.7772648930549622,
+        0.6051666140556335
+      ],
+      "router": {
+        "raw_lambda_g": 2.0373318195343018,
+        "tau_g": -0.20680655539035797,
+        "raw_eta_e": -0.43425530195236206,
+        "tau_e": 1.5911067724227905,
+        "raw_alpha_c": 1.7842357158660889
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_unsw_nb15_seed42",
+      "variant": "SENSE_MoE",
+      "dataset": "unsw_nb15",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_unsw_nb15_seed42.pt",
+      "archive": "results/final_main/SENSE_MoE_unsw_nb15_seed42.json",
+      "alternatives": [
+        "results/invmoe_v3_1/ckpts/SENSE_MoE_unsw_nb15_seed42.pt",
+        "results/sense_final_cand/ckpts/SENSE_MoE_unsw_nb15_seed42.pt"
+      ],
+      "status": "loaded",
+      "bytes": 841122,
+      "sha256": "a536fda1be99a4d6509a9f517d814f5b4b86336c12c37d16c69e6114383c62c9",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "e9ffe6d4e83ff3759619113192f28efedaed6b6ac60d33df6e18c3d6854952ff",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 88,
+      "unused_missing": [
+        "ref_dg_mean",
+        "ref_dg_std"
+      ],
+      "temperatures": [
+        1.0543365478515625,
+        1.128438115119934,
+        0.8255636096000671,
+        0.5
+      ],
+      "prior": [
+        -0.4167400598526001,
+        0.1389133632183075,
+        0.1389133632183075,
+        0.1389133632183075
+      ],
+      "val_f1s": [
+        0.9994266629219055,
+        0.9998793005943298,
+        0.9999094605445862,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.537327766418457,
+        "tau_g": 0.35607701539993286,
+        "raw_eta_e": -1.1521447896957397,
+        "tau_e": 2.078287124633789,
+        "raw_alpha_c": 0.9834176898002625
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_unsw_nb15_seed100",
+      "variant": "SENSE_MoE",
+      "dataset": "unsw_nb15",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_unsw_nb15_seed100.pt",
+      "archive": "results/final_main/SENSE_MoE_unsw_nb15_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841888,
+      "sha256": "418ed3564d0a96ef4a97b5b91e6128258d037d8654d3be4f09a85fa9a7f8c670",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "4837851677d783c92f5551f0faec810cafddcc7bfa54322ff146b791aca96b97",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9995,
+          "acc": 0.9998,
+          "mal_f1": 0.9992,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        0.9842855930328369,
+        0.9345568418502808,
+        1.094091773033142,
+        0.5
+      ],
+      "prior": [
+        -0.3555430471897125,
+        0.11851434409618378,
+        0.11851434409618378,
+        0.11851434409618378
+      ],
+      "val_f1s": [
+        0.999366283416748,
+        0.9997283816337585,
+        0.9998189806938171,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.5446021556854248,
+        "tau_g": 0.33052971959114075,
+        "raw_eta_e": -0.9673731923103333,
+        "tau_e": 1.8337950706481934,
+        "raw_alpha_c": 1.026235818862915
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_unsw_nb15_seed202",
+      "variant": "SENSE_MoE",
+      "dataset": "unsw_nb15",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_unsw_nb15_seed202.pt",
+      "archive": "results/final_main/SENSE_MoE_unsw_nb15_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 841888,
+      "sha256": "b654d5c25c187fceca61a64ac239c5eb5032353de161ba3f92c013db77e9d898",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "87475eba7058ee6a89f13befc8dfe357c5eee3f2c871c416186e64017e8561c0",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9994,
+          "acc": 0.9998,
+          "mal_f1": 0.9989,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.029592514038086,
+        1.046042561531067,
+        1.003746747970581,
+        0.5
+      ],
+      "prior": [
+        -0.2955048382282257,
+        0.09850161522626877,
+        0.09850161522626877,
+        0.09850161522626877
+      ],
+      "val_f1s": [
+        0.9993663430213928,
+        0.999305784702301,
+        0.9998189806938171,
+        1.0
+      ],
+      "router": {
+        "raw_lambda_g": 1.722447395324707,
+        "tau_g": 0.1948084533214569,
+        "raw_eta_e": -0.869666576385498,
+        "tau_e": 1.777942419052124,
+        "raw_alpha_c": 0.8769701719284058
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_cic_infiltration_seed42",
+      "variant": "SENSE_MoE",
+      "dataset": "cic_infiltration",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_cic_infiltration_seed42.pt",
+      "archive": "results/final_main/SENSE_MoE_cic_infiltration_seed42.json",
+      "alternatives": [
+        "results/invmoe_v3_1/ckpts/SENSE_MoE_cic_infiltration_seed42.pt",
+        "results/sense_final_cand/ckpts/SENSE_MoE_cic_infiltration_seed42.pt"
+      ],
+      "status": "loaded",
+      "bytes": 842150,
+      "sha256": "a872ceab329fee2ab45219ed5a9cd9d2a3a996b14560244deb329a36d7fdd2e3",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "a598cee4810b5f24d919c4400a63549e3c49282b997bdfab1195af8d13197715",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9728,
+          "acc": 0.973,
+          "mal_f1": 0.9706,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9928
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9737,
+          "acc": 0.9739,
+          "mal_f1": 0.9716,
+          "roc_auc": 0.9944,
+          "pr_auc": 0.9916
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9438,
+          "acc": 0.9443,
+          "mal_f1": 0.9381,
+          "roc_auc": 0.9876,
+          "pr_auc": 0.9859
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9416,
+          "acc": 0.9422,
+          "mal_f1": 0.9356,
+          "roc_auc": 0.9851,
+          "pr_auc": 0.9828
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.973,
+          "acc": 0.9731,
+          "mal_f1": 0.9707,
+          "roc_auc": 0.9948,
+          "pr_auc": 0.9924
+        }
+      },
+      "state_tensors": 88,
+      "unused_missing": [
+        "ref_dg_mean",
+        "ref_dg_std"
+      ],
+      "temperatures": [
+        0.7529176473617554,
+        1.5018646717071533,
+        1.1287940740585327,
+        1.1446034908294678
+      ],
+      "prior": [
+        -0.49247169494628906,
+        -0.040091849863529205,
+        0.04109048470854759,
+        0.4914730489253998
+      ],
+      "val_f1s": [
+        0.7742351293563843,
+        0.9061279296875,
+        0.9247779846191406,
+        0.9683483839035034
+      ],
+      "router": {
+        "raw_lambda_g": -0.21970950067043304,
+        "tau_g": 1.770422339439392,
+        "raw_eta_e": 1.8620624542236328,
+        "tau_e": 0.6533477306365967,
+        "raw_alpha_c": 3.9088540077209473
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_cic_infiltration_seed100",
+      "variant": "SENSE_MoE",
+      "dataset": "cic_infiltration",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_cic_infiltration_seed100.pt",
+      "archive": "results/final_main/SENSE_MoE_cic_infiltration_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842930,
+      "sha256": "c43b6ab5efd03efe2a7d9e9c96ae9f6663d29f2e7738469c8dc661060c1c4a50",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "8835bfdda7be3fa6f28717cb8efd715385d2da1507fe737e0a6a18fbe4dff73d",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.975,
+          "acc": 0.9752,
+          "mal_f1": 0.9731,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9927
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9775,
+          "acc": 0.9777,
+          "mal_f1": 0.9759,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.9921
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9474,
+          "acc": 0.9478,
+          "mal_f1": 0.9423,
+          "roc_auc": 0.9875,
+          "pr_auc": 0.9858
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9508,
+          "acc": 0.9512,
+          "mal_f1": 0.9463,
+          "roc_auc": 0.9857,
+          "pr_auc": 0.9834
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9772,
+          "acc": 0.9773,
+          "mal_f1": 0.9755,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9926
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.423751950263977,
+        1.3613460063934326,
+        1.1385751962661743,
+        1.1347602605819702
+      ],
+      "prior": [
+        -0.48541730642318726,
+        -0.00880353432148695,
+        0.015617579221725464,
+        0.4786032736301422
+      ],
+      "val_f1s": [
+        0.7716314196586609,
+        0.9218460321426392,
+        0.920089066028595,
+        0.9679440259933472
+      ],
+      "router": {
+        "raw_lambda_g": 0.07573067396879196,
+        "tau_g": 1.8284330368041992,
+        "raw_eta_e": 1.8787283897399902,
+        "tau_e": 0.11227988451719284,
+        "raw_alpha_c": 3.2108864784240723
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_cic_infiltration_seed202",
+      "variant": "SENSE_MoE",
+      "dataset": "cic_infiltration",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_cic_infiltration_seed202.pt",
+      "archive": "results/final_main/SENSE_MoE_cic_infiltration_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842930,
+      "sha256": "9cf357cd1ffcee0afb7b9c78a81f1ed8692233c39c6b762c2ebd6eb06bc4f45b",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "c5b805750b66551be5edbdc78e0b8527cfb3f46e450e90004bddc2d56fa447e7",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.9765,
+          "acc": 0.9766,
+          "mal_f1": 0.9746,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9926
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9781,
+          "acc": 0.9783,
+          "mal_f1": 0.9765,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.992
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9482,
+          "acc": 0.9486,
+          "mal_f1": 0.9432,
+          "roc_auc": 0.9874,
+          "pr_auc": 0.9856
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9513,
+          "acc": 0.9517,
+          "mal_f1": 0.9468,
+          "roc_auc": 0.9854,
+          "pr_auc": 0.9832
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9778,
+          "acc": 0.9779,
+          "mal_f1": 0.9761,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9922
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        1.2196546792984009,
+        1.513429880142212,
+        1.2279062271118164,
+        1.0456570386886597
+      ],
+      "prior": [
+        -0.46386149525642395,
+        0.012049327604472637,
+        -0.030610214918851852,
+        0.4824223816394806
+      ],
+      "val_f1s": [
+        0.7802582383155823,
+        0.9222414493560791,
+        0.9108062982559204,
+        0.9683660268783569
+      ],
+      "router": {
+        "raw_lambda_g": -0.04100233316421509,
+        "tau_g": 1.7565232515335083,
+        "raw_eta_e": 1.8888534307479858,
+        "tau_e": 0.6463156342506409,
+        "raw_alpha_c": 3.9437410831451416
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_ton_iot_crossday_seed42",
+      "variant": "SENSE_MoE",
+      "dataset": "ton_iot_crossday",
+      "seed": 42,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_ton_iot_crossday_seed42.pt",
+      "archive": "results/final_main/SENSE_MoE_ton_iot_crossday_seed42.json",
+      "alternatives": [
+        "results/invmoe_v3_1/ckpts/SENSE_MoE_ton_iot_crossday_seed42.pt",
+        "results/sense_final_cand/ckpts/SENSE_MoE_ton_iot_crossday_seed42.pt"
+      ],
+      "status": "loaded",
+      "bytes": 842150,
+      "sha256": "297e767fa0d8deeef71bf2074651c4d157602e2ee1168beb94eff74e9d7a22cc",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "1afb10aacb422062adf774be00d915d1c179ccbdefac50b8f6915a26f44baa66",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.862,
+          "acc": 0.8673,
+          "mal_f1": 0.889,
+          "roc_auc": 0.8666,
+          "pr_auc": 0.8174
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8504,
+          "acc": 0.8566,
+          "mal_f1": 0.8808,
+          "roc_auc": 0.8469,
+          "pr_auc": 0.7907
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8658,
+          "acc": 0.8687,
+          "mal_f1": 0.8856,
+          "roc_auc": 0.861,
+          "pr_auc": 0.7958
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8541,
+          "acc": 0.8564,
+          "mal_f1": 0.8724,
+          "roc_auc": 0.8655,
+          "pr_auc": 0.7972
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8564,
+          "acc": 0.8621,
+          "mal_f1": 0.8851,
+          "roc_auc": 0.852,
+          "pr_auc": 0.8023
+        }
+      },
+      "state_tensors": 88,
+      "unused_missing": [
+        "ref_dg_mean",
+        "ref_dg_std"
+      ],
+      "temperatures": [
+        2.9904937744140625,
+        5.0,
+        2.332958936691284,
+        2.5696909427642822
+      ],
+      "prior": [
+        -0.06602754443883896,
+        -0.44874438643455505,
+        0.09273216128349304,
+        0.42203977704048157
+      ],
+      "val_f1s": [
+        0.7462618947029114,
+        0.5457973480224609,
+        0.8136206865310669,
+        0.8886258602142334
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_ton_iot_crossday_seed100",
+      "variant": "SENSE_MoE",
+      "dataset": "ton_iot_crossday",
+      "seed": 100,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_ton_iot_crossday_seed100.pt",
+      "archive": "results/final_main/SENSE_MoE_ton_iot_crossday_seed100.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842930,
+      "sha256": "47e677daa5d1bb8a54ac019043e0ea067aefa0fbbbbbc737134accbb5afc29ce",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "40ac36233445b54db53d05437d8ee7262ff617f2f686bc88bf9c0fbc1131a4b6",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8561,
+          "acc": 0.8619,
+          "mal_f1": 0.8851,
+          "roc_auc": 0.8706,
+          "pr_auc": 0.8348
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8102,
+          "acc": 0.821,
+          "mal_f1": 0.8554,
+          "roc_auc": 0.8362,
+          "pr_auc": 0.7959
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8535,
+          "acc": 0.8574,
+          "mal_f1": 0.8772,
+          "roc_auc": 0.8639,
+          "pr_auc": 0.8078
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8192,
+          "acc": 0.8251,
+          "mal_f1": 0.8518,
+          "roc_auc": 0.8525,
+          "pr_auc": 0.7953
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8181,
+          "acc": 0.8281,
+          "mal_f1": 0.8608,
+          "roc_auc": 0.8454,
+          "pr_auc": 0.8133
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        2.9343984127044678,
+        5.0,
+        1.27105712890625,
+        2.741403579711914
+      ],
+      "prior": [
+        -0.09703245759010315,
+        -0.41030535101890564,
+        0.17795707285404205,
+        0.32938072085380554
+      ],
+      "val_f1s": [
+        0.7701360583305359,
+        0.608896017074585,
+        0.8629762530326843,
+        0.887582004070282
+      ],
+      "router": {
+        "raw_lambda_g": 0.7035307884216309,
+        "tau_g": 1.3371577262878418,
+        "raw_eta_e": -0.9840801954269409,
+        "tau_e": 1.9363782405853271,
+        "raw_alpha_c": 3.380319595336914
+      },
+      "parameters": 199693
+    },
+    {
+      "id": "SENSE_MoE_ton_iot_crossday_seed202",
+      "variant": "SENSE_MoE",
+      "dataset": "ton_iot_crossday",
+      "seed": 202,
+      "active_experts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checkpoint": "results/final_main/ckpts/SENSE_MoE_ton_iot_crossday_seed202.pt",
+      "archive": "results/final_main/SENSE_MoE_ton_iot_crossday_seed202.json",
+      "alternatives": [],
+      "status": "loaded",
+      "bytes": 842930,
+      "sha256": "d89d8f622d61b85cb42dbcf62d65ce3a9768944cb0d5885b5e2abf9087db20b9",
+      "crc_ok": true,
+      "reason": "",
+      "archive_sha256": "15bbb17b198bd603a219815020d4eb17005c0d2934bfead08f158020f3ae6065",
+      "historical": {
+        "P0_IID": {
+          "macro_f1": 0.8141,
+          "acc": 0.8247,
+          "mal_f1": 0.8584,
+          "roc_auc": 0.8447,
+          "pr_auc": 0.8093
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.801,
+          "acc": 0.8127,
+          "mal_f1": 0.8493,
+          "roc_auc": 0.8203,
+          "pr_auc": 0.781
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8417,
+          "acc": 0.8464,
+          "mal_f1": 0.869,
+          "roc_auc": 0.8405,
+          "pr_auc": 0.7809
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.7962,
+          "acc": 0.8018,
+          "mal_f1": 0.8301,
+          "roc_auc": 0.8314,
+          "pr_auc": 0.7767
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8101,
+          "acc": 0.821,
+          "mal_f1": 0.8556,
+          "roc_auc": 0.8261,
+          "pr_auc": 0.7885
+        }
+      },
+      "state_tensors": 90,
+      "unused_missing": [],
+      "temperatures": [
+        5.0,
+        5.0,
+        1.4496541023254395,
+        2.5592024326324463
+      ],
+      "prior": [
+        -0.13660238683223724,
+        -0.47961723804473877,
+        0.24923531711101532,
+        0.3669843077659607
+      ],
+      "val_f1s": [
+        0.7402659058570862,
+        0.5500898957252502,
+        0.8816075325012207,
+        0.889319658279419
+      ],
+      "router": {
+        "raw_lambda_g": 0.5,
+        "tau_g": 1.2999999523162842,
+        "raw_eta_e": -0.800000011920929,
+        "tau_e": 2.0,
+        "raw_alpha_c": 0.0
+      },
+      "parameters": 199693
+    }
+  ],
+  "exp9_full": {
+    "SENSE_MoE_unsw_nb15_seed42": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_unsw_nb15_seed42.json",
+      "sha256": "fea54b8c766e7c449af2eb71879df0c4e51a8dc389893f6d154c77a0cca224ad",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9998,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9994,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.9991,
+          "acc": 0.9997,
+          "mal_f1": 0.9984,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9998
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.8078,
+          "acc": 0.9527,
+          "mal_f1": 0.641,
+          "roc_auc": 0.9173,
+          "pr_auc": 0.695
+        }
+      }
+    },
+    "SENSE_MoE_unsw_nb15_seed100": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_unsw_nb15_seed100.json",
+      "sha256": "6127d6732f22304d40492f346fcc273647580717c1a55c8131dcbb723ecbfe4b",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9998,
+          "acc": 0.9999,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9995,
+          "acc": 0.9998,
+          "mal_f1": 0.9992,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.9996,
+          "acc": 0.9999,
+          "mal_f1": 0.9992,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9998
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.8629,
+          "acc": 0.9636,
+          "mal_f1": 0.7455,
+          "roc_auc": 0.9477,
+          "pr_auc": 0.7973
+        }
+      }
+    },
+    "SENSE_MoE_unsw_nb15_seed202": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_unsw_nb15_seed202.json",
+      "sha256": "a8606a2ccb33e62c2dd719ac0137ff99e50d92c33ee2c125ef9f675a869d8472",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9997,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9997,
+          "acc": 0.9999,
+          "mal_f1": 0.9995,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9994,
+          "acc": 0.9998,
+          "mal_f1": 0.9989,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9999,
+          "acc": 1.0,
+          "mal_f1": 0.9999,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.9996,
+          "acc": 0.9999,
+          "mal_f1": 0.9993,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9998
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.7197,
+          "acc": 0.9382,
+          "mal_f1": 0.4721,
+          "roc_auc": 0.8897,
+          "pr_auc": 0.6098
+        }
+      }
+    },
+    "SENSE_MoE_cic_infiltration_seed42": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_cic_infiltration_seed42.json",
+      "sha256": "68283e5e2d6064f6204f5111536d7451ed5ba3f8de955027b42a10040d6d2eb1",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.9728,
+          "acc": 0.973,
+          "mal_f1": 0.9706,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9928
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9737,
+          "acc": 0.9739,
+          "mal_f1": 0.9716,
+          "roc_auc": 0.9944,
+          "pr_auc": 0.9916
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9438,
+          "acc": 0.9443,
+          "mal_f1": 0.9381,
+          "roc_auc": 0.9876,
+          "pr_auc": 0.9859
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9416,
+          "acc": 0.9422,
+          "mal_f1": 0.9356,
+          "roc_auc": 0.9851,
+          "pr_auc": 0.9828
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.973,
+          "acc": 0.9731,
+          "mal_f1": 0.9707,
+          "roc_auc": 0.9948,
+          "pr_auc": 0.9924
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.864,
+          "acc": 0.8692,
+          "mal_f1": 0.8376,
+          "roc_auc": 0.9761,
+          "pr_auc": 0.973
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.9171,
+          "acc": 0.9176,
+          "mal_f1": 0.9108,
+          "roc_auc": 0.9815,
+          "pr_auc": 0.9775
+        }
+      }
+    },
+    "SENSE_MoE_cic_infiltration_seed100": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_cic_infiltration_seed100.json",
+      "sha256": "0e0a065f0fe1d783f7ad9b81fb98677df77ee8341b9615c5d8b062e124c536b2",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.975,
+          "acc": 0.9752,
+          "mal_f1": 0.9731,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9927
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9775,
+          "acc": 0.9777,
+          "mal_f1": 0.9759,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.9921
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9474,
+          "acc": 0.9478,
+          "mal_f1": 0.9423,
+          "roc_auc": 0.9875,
+          "pr_auc": 0.9858
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9508,
+          "acc": 0.9512,
+          "mal_f1": 0.9463,
+          "roc_auc": 0.9857,
+          "pr_auc": 0.9834
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9772,
+          "acc": 0.9773,
+          "mal_f1": 0.9755,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9926
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.8852,
+          "acc": 0.8886,
+          "mal_f1": 0.8652,
+          "roc_auc": 0.9833,
+          "pr_auc": 0.9796
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.9286,
+          "acc": 0.9289,
+          "mal_f1": 0.9242,
+          "roc_auc": 0.9847,
+          "pr_auc": 0.9802
+        }
+      }
+    },
+    "SENSE_MoE_cic_infiltration_seed202": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_cic_infiltration_seed202.json",
+      "sha256": "cd76c0776a82b34f46559ad174553f62d78ae173f07d80d8f8ce9ea3f49d28d4",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.9765,
+          "acc": 0.9766,
+          "mal_f1": 0.9746,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9926
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.9781,
+          "acc": 0.9783,
+          "mal_f1": 0.9765,
+          "roc_auc": 0.9946,
+          "pr_auc": 0.992
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.9482,
+          "acc": 0.9486,
+          "mal_f1": 0.9432,
+          "roc_auc": 0.9874,
+          "pr_auc": 0.9856
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.9513,
+          "acc": 0.9517,
+          "mal_f1": 0.9468,
+          "roc_auc": 0.9854,
+          "pr_auc": 0.9832
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.9778,
+          "acc": 0.9779,
+          "mal_f1": 0.9761,
+          "roc_auc": 0.9947,
+          "pr_auc": 0.9922
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.8258,
+          "acc": 0.8348,
+          "mal_f1": 0.7861,
+          "roc_auc": 0.9695,
+          "pr_auc": 0.9649
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.8291,
+          "acc": 0.8335,
+          "mal_f1": 0.8018,
+          "roc_auc": 0.976,
+          "pr_auc": 0.9697
+        }
+      }
+    },
+    "SENSE_MoE_ton_iot_crossday_seed42": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_ton_iot_crossday_seed42.json",
+      "sha256": "5be8142735f39cf629727dc7414c7ceef3a28fc84507e0a2e7102eec1226a852",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.862,
+          "acc": 0.8673,
+          "mal_f1": 0.889,
+          "roc_auc": 0.8666,
+          "pr_auc": 0.8174
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8504,
+          "acc": 0.8566,
+          "mal_f1": 0.8808,
+          "roc_auc": 0.8469,
+          "pr_auc": 0.7907
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8658,
+          "acc": 0.8687,
+          "mal_f1": 0.8856,
+          "roc_auc": 0.861,
+          "pr_auc": 0.7958
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8541,
+          "acc": 0.8564,
+          "mal_f1": 0.8724,
+          "roc_auc": 0.8655,
+          "pr_auc": 0.7972
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8564,
+          "acc": 0.8621,
+          "mal_f1": 0.8851,
+          "roc_auc": 0.852,
+          "pr_auc": 0.8023
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.7416,
+          "acc": 0.7423,
+          "mal_f1": 0.7557,
+          "roc_auc": 0.7018,
+          "pr_auc": 0.7355
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.6077,
+          "acc": 0.6166,
+          "mal_f1": 0.667,
+          "roc_auc": 0.7041,
+          "pr_auc": 0.718
+        }
+      }
+    },
+    "SENSE_MoE_ton_iot_crossday_seed100": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_ton_iot_crossday_seed100.json",
+      "sha256": "4352560ae8694f41a34353ddbb17170ea6ef0204e2aa35f8d9a3a8cd416f372a",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.8561,
+          "acc": 0.8619,
+          "mal_f1": 0.8851,
+          "roc_auc": 0.8706,
+          "pr_auc": 0.8348
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.8102,
+          "acc": 0.821,
+          "mal_f1": 0.8554,
+          "roc_auc": 0.8362,
+          "pr_auc": 0.7959
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8535,
+          "acc": 0.8574,
+          "mal_f1": 0.8772,
+          "roc_auc": 0.8639,
+          "pr_auc": 0.8078
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.8192,
+          "acc": 0.8251,
+          "mal_f1": 0.8518,
+          "roc_auc": 0.8525,
+          "pr_auc": 0.7953
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8181,
+          "acc": 0.8281,
+          "mal_f1": 0.8608,
+          "roc_auc": 0.8454,
+          "pr_auc": 0.8133
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.4909,
+          "acc": 0.5492,
+          "mal_f1": 0.6631,
+          "roc_auc": 0.7226,
+          "pr_auc": 0.7574
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.5792,
+          "acc": 0.6185,
+          "mal_f1": 0.7078,
+          "roc_auc": 0.7275,
+          "pr_auc": 0.724
+        }
+      }
+    },
+    "SENSE_MoE_ton_iot_crossday_seed202": {
+      "file": "results/supplementary/exp7_decisive_routing/exp7_ton_iot_crossday_seed202.json",
+      "sha256": "a43f5be83a6a7f761bb7f8ef37793f666139f2bb2e82e0c3d29bafc11fc54ebc",
+      "key": "routers/SENSE_Router",
+      "metrics": {
+        "P0_IID": {
+          "macro_f1": 0.8141,
+          "acc": 0.8247,
+          "mal_f1": 0.8584,
+          "roc_auc": 0.8447,
+          "pr_auc": 0.8093
+        },
+        "P1_StatDrift": {
+          "macro_f1": 0.801,
+          "acc": 0.8127,
+          "mal_f1": 0.8493,
+          "roc_auc": 0.8203,
+          "pr_auc": 0.781
+        },
+        "P2_ScaleDown": {
+          "macro_f1": 0.8417,
+          "acc": 0.8464,
+          "mal_f1": 0.869,
+          "roc_auc": 0.8405,
+          "pr_auc": 0.7809
+        },
+        "P3_JointDrift": {
+          "macro_f1": 0.7962,
+          "acc": 0.8018,
+          "mal_f1": 0.8301,
+          "roc_auc": 0.8314,
+          "pr_auc": 0.7767
+        },
+        "P4_Unseen_MultScale": {
+          "macro_f1": 0.8101,
+          "acc": 0.821,
+          "mal_f1": 0.8556,
+          "roc_auc": 0.8261,
+          "pr_auc": 0.7885
+        },
+        "P5_IndepBG": {
+          "macro_f1": 0.3334,
+          "acc": 0.3878,
+          "mal_f1": 0.5239,
+          "roc_auc": 0.5018,
+          "pr_auc": 0.6233
+        },
+        "P6_IndepBG": {
+          "macro_f1": 0.4602,
+          "acc": 0.4871,
+          "mal_f1": 0.5808,
+          "roc_auc": 0.5241,
+          "pr_auc": 0.5969
+        }
+      }
+    }
+  },
+  "torch": "2.3.1+cu118"
+}

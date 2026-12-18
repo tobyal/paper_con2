@@ -1,0 +1,16 @@
+dataset,Variant,Original,Seen Drift,Flow Statistic Drift,Graph Expansion,Combined Drift
+unsw_nb15,w/o Flow,0.9999,0.9998,0.9999,0.9460,0.8920
+unsw_nb15,w/o Phys,0.9999,0.9998,0.9999,0.9995,0.8858
+unsw_nb15,w/o Rel,0.9999,0.9995,1.0000,0.9993,0.7865
+unsw_nb15,w/o Topo,0.9999,0.9997,0.9999,0.9995,0.8812
+unsw_nb15,SENSE-MoE,0.9999,0.9997,0.9999,0.9994,0.7968
+cic_infiltration,w/o Flow,0.9771,0.9587,0.9763,0.8589,0.8954
+cic_infiltration,w/o Phys,0.9741,0.9570,0.9750,0.9121,0.9389
+cic_infiltration,w/o Rel,0.9794,0.9609,0.9793,0.8334,0.8599
+cic_infiltration,w/o Topo,0.9232,0.8668,0.8994,0.6801,0.7201
+cic_infiltration,SENSE-MoE,0.9748,0.9569,0.9760,0.8583,0.8916
+ton_iot_crossday,w/o Flow,0.7957,0.8242,0.8214,0.5556,0.6013
+ton_iot_crossday,w/o Phys,0.8204,0.8225,0.8266,0.4718,0.5500
+ton_iot_crossday,w/o Rel,0.4963,0.6574,0.6781,0.6728,0.6260
+ton_iot_crossday,w/o Topo,0.6855,0.6337,0.6140,0.5455,0.5287
+ton_iot_crossday,SENSE-MoE,0.8441,0.8325,0.8282,0.5220,0.5490
